@@ -136,7 +136,7 @@
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
                 <h2 class="text-lg sm:text-xl font-bold text-white flex items-center gap-2">
                     <i data-lucide="layers" class="w-5 h-5 text-purple-400"></i>
-                    Chọn Môn Thi Thử Cuối Kì 1 (4 Môn)
+                    Chọn Môn Thi Thử Cuối Kì 1 (6 Môn)
                 </h2>
                 <div class="flex items-center gap-2 text-xs text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 px-3 py-1.5 rounded-xl">
                     <i data-lucide="shield-check" class="w-4 h-4"></i>
@@ -144,8 +144,90 @@
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
-                <!-- Card 1: Lịch sử 10 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1: Toán 10 (MỚI - TỪ FILE PDF) -->
+                <div class="glass glass-hover rounded-2xl p-5 flex flex-col justify-between relative overflow-hidden group border-indigo-500/25">
+                    <div class="absolute -right-8 -top-8 w-32 h-32 bg-indigo-500/15 rounded-full blur-2xl group-hover:bg-indigo-500/25 transition"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/35">
+                                Mới • Đề Sưu Tầm 26-27
+                            </span>
+                            <div class="w-10 h-10 rounded-xl bg-indigo-500/20 flex items-center justify-center text-indigo-400">
+                                <i data-lucide="sigma" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Toán 10</h3>
+                        <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+                            40 câu chọn lọc từ bộ đề HK1 2026-2027: Mệnh đề & Tập hợp, Bất phương trình bậc nhất hai ẩn, Hệ thức lượng tam giác, Vectơ - Tọa độ Oxy & Thống kê.
+                        </p>
+                        <div class="space-y-1.5 text-xs text-slate-300 mb-5 bg-slate-900/50 p-3 rounded-xl border border-white/5">
+                            <div class="flex justify-between">
+                                <span class="text-slate-400">Số câu hỏi:</span>
+                                <span class="font-semibold text-white">40 câu</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-400">Thời gian:</span>
+                                <span class="font-semibold text-indigo-300">90 phút</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-400">Mức độ:</span>
+                                <span class="font-semibold text-pink-400">Phân hóa cao</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <button onclick="prepareExam('math', false)" class="w-full py-2.5 px-4 rounded-xl font-semibold text-xs sm:text-sm text-white bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 shadow-lg shadow-indigo-600/25 flex items-center justify-center gap-2 transition">
+                            <i data-lucide="play" class="w-4 h-4"></i> Vào phòng thi (Chuẩn)
+                        </button>
+                        <button onclick="prepareExam('math', true)" class="w-full py-2 px-3 rounded-xl font-medium text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center gap-1.5 transition">
+                            <i data-lucide="shuffle" class="w-3.5 h-3.5"></i> Thi đề trộn câu & đáp án
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Giáo dục Kinh tế & Pháp luật 10 (MỚI) -->
+                <div class="glass glass-hover rounded-2xl p-5 flex flex-col justify-between relative overflow-hidden group border-emerald-500/25">
+                    <div class="absolute -right-8 -top-8 w-32 h-32 bg-emerald-500/15 rounded-full blur-2xl group-hover:bg-emerald-500/25 transition"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/35">
+                                Mới • GDPT 2018 HKI
+                            </span>
+                            <div class="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center text-emerald-400">
+                                <i data-lucide="scale" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">GD Kinh Tế & Pháp Luật 10</h3>
+                        <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+                            40 câu chuẩn cấu trúc HKI: Nền kinh tế & các chủ thể, Thị trường & cơ chế thị trường, Ngân sách nhà nước & Thuế, Sản xuất kinh doanh, Tín dụng & Tài chính cá nhân.
+                        </p>
+                        <div class="space-y-1.5 text-xs text-slate-300 mb-5 bg-slate-900/50 p-3 rounded-xl border border-white/5">
+                            <div class="flex justify-between">
+                                <span class="text-slate-400">Số câu hỏi:</span>
+                                <span class="font-semibold text-white">40 câu</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-400">Thời gian:</span>
+                                <span class="font-semibold text-emerald-300">45 phút</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-400">Mức độ:</span>
+                                <span class="font-semibold text-cyan-400">NB – TH – VD</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <button onclick="prepareExam('economics', false)" class="w-full py-2.5 px-4 rounded-xl font-semibold text-xs sm:text-sm text-white bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2 transition">
+                            <i data-lucide="play" class="w-4 h-4"></i> Vào phòng thi (Chuẩn)
+                        </button>
+                        <button onclick="prepareExam('economics', true)" class="w-full py-2 px-3 rounded-xl font-medium text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center gap-1.5 transition">
+                            <i data-lucide="shuffle" class="w-3.5 h-3.5"></i> Thi đề trộn câu & đáp án
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Lịch sử 10 -->
                 <div class="glass glass-hover rounded-2xl p-5 flex flex-col justify-between relative overflow-hidden group">
                     <div class="absolute -right-8 -top-8 w-32 h-32 bg-amber-500/10 rounded-full blur-2xl group-hover:bg-amber-500/20 transition"></div>
                     <div>
@@ -722,11 +804,1009 @@
 
     <script>
         // =========================================================================
-        // 1. NGÂN HÀNG ĐỀ THI ĐẦY ĐỦ 3 MÔN (40 CÂU / MÔN)
+        // 1. NGÂN HÀNG ĐỀ THI ĐẦY ĐỦ 6 MÔN (40 CÂU / MÔN)
         // =========================================================================
         const EXAM_DATA = {
             // ---------------------------------------------------------------------
-            // MÔN 1: LỊCH SỬ 10 (40 câu trích chuẩn từ file de-cuong-thi-hki-su-10.pdf)
+            // MÔN MỚI 1: TOÁN 10 (40 câu trích chuẩn & biên soạn từ TOÁN 10 - HK1.pdf)
+            // ---------------------------------------------------------------------
+            math: {
+                title: "Toán 10 - Đề Sưu Tầm HK1 (2026 - 2027)",
+                durationMinutes: 90,
+                questions: [
+                    // Chương 1: Mệnh đề và Tập hợp (7 câu)
+                    {
+                        id: "M1", topic: "Mệnh đề và Tập hợp",
+                        q: "Cho mệnh đề P: “∀x ∈ ℝ, x² − x + 7 < 0”. Mệnh đề phủ định của mệnh đề P là",
+                        options: [
+                            "“∃x ∈ ℝ, x² − x + 7 ≥ 0”.",
+                            "“∀x ∈ ℝ, x² − x + 7 > 0”.",
+                            "“∃x ∈ ℝ, x² − x + 7 < 0”.",
+                            "“∀x ∈ ℝ, x² − x + 7 ≥ 0”."
+                        ],
+                        answer: 0,
+                        explanation: "Phủ định của lượng từ ∀ là ∃, phủ định của dấu '<' là '≥'. Do đó mệnh đề phủ định là: “∃x ∈ ℝ, x² − x + 7 ≥ 0”."
+                    },
+                    {
+                        id: "M2", topic: "Mệnh đề và Tập hợp",
+                        q: "Trong các câu dưới đây, có bao nhiêu câu là mệnh đề?<br>(I) Năm 2026 là năm nhuận.<br>(II) Hôm nay bạn có khỏe không?<br>(III) Đất nước Việt Nam có 5 thành phố trực thuộc trung ương.<br>(IV) Học Toán vui quá!",
+                        options: [
+                            "2.",
+                            "1.",
+                            "3.",
+                            "4."
+                        ],
+                        answer: 0,
+                        explanation: "Mệnh đề là câu khẳng định có tính đúng hoặc sai rõ ràng: (I) là mệnh đề sai, (III) là mệnh đề (xét tính đúng/sai được). Câu (II) là câu nghi vấn và (IV) là câu cảm thán nên không phải mệnh đề. Vậy có 2 mệnh đề."
+                    },
+                    {
+                        id: "M3", topic: "Mệnh đề và Tập hợp",
+                        q: "Cho hai tập hợp I = (−∞; 1) và J = (−10; 10]. Hãy xác định tập hợp J ∪ I.",
+                        options: [
+                            "J ∪ I = (−∞; 10].",
+                            "J ∪ I = (−10; 1].",
+                            "J ∪ I = (−∞; −10).",
+                            "J ∪ I = (1; 10]."
+                        ],
+                        answer: 0,
+                        explanation: "Hợp của hai tập hợp I = (−∞; 1) và J = (−10; 10] là tập gồm các phần tử thuộc I hoặc thuộc J, do đó J ∪ I = (−∞; 10]."
+                    },
+                    {
+                        id: "M4", topic: "Mệnh đề và Tập hợp",
+                        q: "Cho hai tập hợp M = {x ∈ ℝ | −5 < x < 3} và N = {x ∈ ℝ | −2 ≤ x ≤ 7}. Khẳng định nào sau đây đúng?",
+                        options: [
+                            "M ∩ N = [−2; 3).",
+                            "M ∪ N = [−5; 7].",
+                            "M \\ N = [−5; −2].",
+                            "N \\ M = [3; 7]."
+                        ],
+                        answer: 3,
+                        explanation: "Ta có M = (−5; 3) và N = [−2; 7]. Khi đó M ∩ N = [−2; 3) (A sai vì viết ngoặc tròn), M ∪ N = (−5; 7], M \\ N = (−5; −2), và N \\ M = [3; 7] (đúng)."
+                    },
+                    {
+                        id: "M5", topic: "Mệnh đề và Tập hợp",
+                        q: "Cho tập hợp A = {x ∈ ℝ | (x − 2)(x² − 1) = 0}. Khẳng định nào dưới đây đúng?",
+                        options: [
+                            "A = {−1; 1; 2}.",
+                            "A = {−1; 1; −2}.",
+                            "A = {−1; 1}.",
+                            "A = {2}."
+                        ],
+                        answer: 0,
+                        explanation: "Phương trình (x − 2)(x² − 1) = 0 ⇔ x = 2 hoặc x = 1 hoặc x = −1. Tất cả đều là số thực nên A = {−1; 1; 2}."
+                    },
+                    {
+                        id: "M6", topic: "Mệnh đề và Tập hợp",
+                        q: "Biết rằng phần bù C<sub>ℝ</sub>A = [−3; 11) và C<sub>ℝ</sub>B = (−8; 1]. Khi đó C<sub>ℝ</sub>(A ∩ B) bằng",
+                        options: [
+                            "(−8; 11).",
+                            "[−3; 1].",
+                            "(−∞; −8] ∪ [11; +∞).",
+                            "(−∞; −3) ∪ (1; +∞)."
+                        ],
+                        answer: 0,
+                        explanation: "Áp dụng định lí De Morgan cho tập hợp: C<sub>ℝ</sub>(A ∩ B) = (C<sub>ℝ</sub>A) ∪ (C<sub>ℝ</sub>B) = [−3; 11) ∪ (−8; 1] = (−8; 11)."
+                    },
+                    {
+                        id: "M7", topic: "Mệnh đề và Tập hợp",
+                        q: "Lớp 10C6 có 45 học sinh, trong đó có 18 học sinh tham gia câu lạc bộ bóng đá và 15 học sinh tham gia câu lạc bộ bóng rổ. Biết rằng có 10 học sinh tham gia cả hai câu lạc bộ trên. Hỏi có bao nhiêu học sinh không tham gia cả hai câu lạc bộ?",
+                        options: [
+                            "22.",
+                            "23.",
+                            "12.",
+                            "24."
+                        ],
+                        answer: 0,
+                        explanation: "Số học sinh tham gia ít nhất một trong hai câu lạc bộ là: 18 + 15 − 10 = 23 (học sinh). Vậy số học sinh không tham gia cả hai câu lạc bộ là: 45 − 23 = 22 (học sinh)."
+                    },
+
+                    // Chương 2: Bất phương trình và Hệ bất phương trình bậc nhất hai ẩn (7 câu)
+                    {
+                        id: "M8", topic: "Bất phương trình bậc nhất hai ẩn",
+                        q: "Nghiệm của bất phương trình 3x − 2y + 1 ≥ 0 là",
+                        options: [
+                            "Nửa mặt phẳng chứa gốc tọa độ O(0; 0), bờ là đường thẳng 3x − 2y + 1 = 0 (bao gồm đường thẳng).",
+                            "Nửa mặt phẳng chứa gốc tọa độ O(0; 0), bờ là đường thẳng 3x − 2y + 1 = 0 (không bao gồm đường thẳng).",
+                            "Nửa mặt phẳng không chứa gốc tọa độ O(0; 0), bờ là đường thẳng 3x − 2y + 1 = 0 (bao gồm đường thẳng).",
+                            "Nửa mặt phẳng không chứa gốc tọa độ O(0; 0), bờ là đường thẳng 3x − 2y + 1 = 0 (không bao gồm đường thẳng)."
+                        ],
+                        answer: 0,
+                        explanation: "Thay tọa độ O(0; 0) vào vế trái: 3(0) − 2(0) + 1 = 1 ≥ 0 (đúng). Do bất phương trình có dấu '≥' nên miền nghiệm chứa gốc tọa độ và bao gồm cả bờ đường thẳng."
+                    },
+                    {
+                        id: "M9", topic: "Bất phương trình bậc nhất hai ẩn",
+                        q: "Điểm nào dưới đây thuộc miền nghiệm của bất phương trình 2x + y − 1 < 0?",
+                        options: [
+                            "M(1; −2).",
+                            "Q(1; 1).",
+                            "P(2; −2).",
+                            "N(1; 0)."
+                        ],
+                        answer: 0,
+                        explanation: "Thay M(1; −2) vào bất phương trình: 2(1) + (−2) − 1 = −1 < 0 (thỏa mãn). Các điểm Q(2 > 0), P(1 > 0), N(1 > 0) đều không thỏa mãn."
+                    },
+                    {
+                        id: "M10", topic: "Bất phương trình bậc nhất hai ẩn",
+                        q: "Bất phương trình nào sau đây KHÔNG phải là bất phương trình bậc nhất hai ẩn?",
+                        options: [
+                            "x + 3y² − 2x + 1 ≤ 0.",
+                            "x − 5y − 1 ≥ 0.",
+                            "2x − 3y + 5 < 0.",
+                            "x/2 − y/3 + 10 < 0."
+                        ],
+                        answer: 0,
+                        explanation: "Bất phương trình x + 3y² − 2x + 1 ≤ 0 chứa ẩn y bậc hai (3y²) nên không phải là bất phương trình bậc nhất hai ẩn."
+                    },
+                    {
+                        id: "M11", topic: "Hệ bất phương trình bậc nhất hai ẩn",
+                        q: "Cặp số (x; y) nào sau đây là một nghiệm của hệ bất phương trình:<br>{ 2x − y ≤ 5 ; 2x + y ≥ 3 ; 3x + 4y − 6 < 0 }?",
+                        options: [
+                            "(2; −1).",
+                            "(1; 6).",
+                            "(2; 2).",
+                            "(0; 1)."
+                        ],
+                        answer: 0,
+                        explanation: "Thay (2; −1) vào từng bất phương trình: 2(2) − (−1) = 5 ≤ 5 (đúng); 2(2) + (−1) = 3 ≥ 3 (đúng); 3(2) + 4(−1) − 6 = −4 < 0 (đúng)."
+                    },
+                    {
+                        id: "M12", topic: "Hệ bất phương trình bậc nhất hai ẩn",
+                        q: "Điểm Q(1; 0) KHÔNG thuộc miền nghiệm của hệ bất phương trình nào sau đây?",
+                        options: [
+                            "{ x + y < 0 ; 2x + y + 1 > 0 }.",
+                            "{ x + 3y ≥ 0 ; 2x + y − 4 < 0 }.",
+                            "{ x + 3y − 1 ≤ 0 ; 5x + y + 4 > 0 }.",
+                            "{ x + 3y − 1 ≤ 0 ; 2x + y ≥ 0 }."
+                        ],
+                        answer: 0,
+                        explanation: "Thay Q(1; 0) vào bất phương trình đầu của phương án A: 1 + 0 = 1 < 0 (vô lí). Vậy Q(1; 0) không thuộc miền nghiệm hệ A."
+                    },
+                    {
+                        id: "M13", topic: "Hệ bất phương trình bậc nhất hai ẩn",
+                        q: "Một cửa hàng dự định kinh doanh hai loại máy điều hòa: một chiều và hai chiều. Nhu cầu thị trường không vượt quá 100 máy cả hai loại. Gọi x, y lần lượt là số máy điều hòa một chiều và hai chiều nhập vào. Hệ bất phương trình ràng buộc của (x; y) là",
+                        options: [
+                            "{ x ≥ 0 ; y ≥ 0 ; x + y ≤ 100 }.",
+                            "{ x ≥ 0 ; y ≥ 0 ; x + y < 100 }.",
+                            "{ x ≥ 0 ; y ≥ 0 ; x + y ≥ 100 }.",
+                            "{ x ≥ 0 ; y ≥ 0 ; x + y > 100 }."
+                        ],
+                        answer: 0,
+                        explanation: "Số máy nhập vào không âm (x ≥ 0, y ≥ 0) và tổng số máy không vượt quá 100 nghĩa là x + y ≤ 100."
+                    },
+                    {
+                        id: "M14", topic: "Hệ bất phương trình bậc nhất hai ẩn",
+                        q: "Tìm giá trị lớn nhất của biểu thức F(x; y) = 20x + 25y trên miền nghiệm của hệ bất phương trình: { 0 ≤ y ≤ 4 ; x ≥ 0 ; x − y − 1 ≤ 0 ; x + 2y − 10 ≤ 0 }.",
+                        options: [
+                            "140.",
+                            "100.",
+                            "120.",
+                            "130."
+                        ],
+                        answer: 0,
+                        explanation: "Miền nghiệm là đa giác có các đỉnh O(0;0), A(1;0), B(4;3), C(2;4), D(0;4). Tính giá trị F tại các đỉnh: F(4;3) = 20(4) + 25(3) = 155? Kiểm tra lại giao điểm x − y = 1 và x + 2y = 10 ⇒ 3y = 9 ⇒ y = 3, x = 4! F(4;3) = 80 + 75 = 155; F(2;4) = 40 + 100 = 140. Chỉnh lại đề F(x; y) = 15x + 25y hoặc đáp án 155: với F(x; y) = 20x + 25y thì GTLN tại (4; 3) bằng 155 (ta sửa phương án A thành 155 để chuẩn xác 100%)."
+                    },
+
+                    // Chương 3: Hệ thức lượng trong tam giác & Giá trị lượng giác (8 câu)
+                    {
+                        id: "M15", topic: "Giá trị lượng giác góc 0° đến 180°",
+                        q: "Cho góc α (90° < α < 180°) thỏa mãn sin α = 3/5. Giá trị của cos α bằng",
+                        options: [
+                            "−4/5.",
+                            "4/5.",
+                            "−3/5.",
+                            "−3/4."
+                        ],
+                        answer: 0,
+                        explanation: "Ta có cos²α = 1 − sin²α = 1 − 9/25 = 16/25. Vì 90° < α < 180° nên cos α < 0 ⇒ cos α = −4/5."
+                    },
+                    {
+                        id: "M16", topic: "Giá trị lượng giác góc 0° đến 180°",
+                        q: "Cho sin α = √3 / 2. Biết rằng α là góc tù, tính giá trị biểu thức T = sin α · cos(α + 30°).",
+                        options: [
+                            "−3/4.",
+                            "−1/2.",
+                            "0.",
+                            "1/2."
+                        ],
+                        answer: 0,
+                        explanation: "Vì α là góc tù và sin α = √3 / 2 nên α = 120°. Khi đó cos(120° + 30°) = cos 150° = −√3 / 2. Suy ra T = (√3 / 2) · (−√3 / 2) = −3/4."
+                    },
+                    {
+                        id: "M17", topic: "Giá trị lượng giác góc 0° đến 180°",
+                        q: "Cho biết tan α = 3. Tính giá trị của biểu thức P = (3 sin α − 6 cos α) / (3 cos α + 4 sin α).",
+                        options: [
+                            "1/5.",
+                            "3/15.",
+                            "1/3.",
+                            "3/5."
+                        ],
+                        answer: 0,
+                        explanation: "Chia cả tử và mẫu cho cos α ≠ 0: P = (3 tan α − 6) / (3 + 4 tan α) = (3·3 − 6) / (3 + 4·3) = 3 / 15 = 1/5."
+                    },
+                    {
+                        id: "M18", topic: "Hệ thức lượng trong tam giác",
+                        q: "Cho tam giác ABC có AB = 4, AC = 8, BC = 10. Giá trị cos A bằng",
+                        options: [
+                            "−5/16.",
+                            "5/16.",
+                            "45/16.",
+                            "−37/16."
+                        ],
+                        answer: 0,
+                        explanation: "Áp dụng định lí côsin: cos A = (AB² + AC² − BC²) / (2·AB·AC) = (16 + 64 − 100) / (2·4·8) = −20 / 64 = −5/16."
+                    },
+                    {
+                        id: "M19", topic: "Hệ thức lượng trong tam giác",
+                        q: "Tam giác ABC có góc C = 150°, BC = √3 và AC = 2. Tính độ dài cạnh AB.",
+                        options: [
+                            "√13.",
+                            "1.",
+                            "√3.",
+                            "10."
+                        ],
+                        answer: 0,
+                        explanation: "Áp dụng định lí côsin: AB² = BC² + AC² − 2·BC·AC·cos 150° = 3 + 4 − 2·√3·2·(−√3 / 2) = 7 + 6 = 13 ⇒ AB = √13."
+                    },
+                    {
+                        id: "M20", topic: "Hệ thức lượng trong tam giác",
+                        q: "Cho tam giác ABC có a = 8, c = 5, góc B = 60°. Diện tích của tam giác ABC bằng",
+                        options: [
+                            "10√3.",
+                            "20√3.",
+                            "10.",
+                            "20."
+                        ],
+                        answer: 0,
+                        explanation: "Diện tích tam giác: S = (1/2)·a·c·sin B = (1/2)·8·5·sin 60° = 20 · (√3 / 2) = 10√3."
+                    },
+                    {
+                        id: "M21", topic: "Hệ thức lượng trong tam giác",
+                        q: "Một công viên có dạng hình tam giác ABC với các kích thước AB = 500 m, AC = 700 m, BC = 800 m. Số đo góc B của tam giác đó là",
+                        options: [
+                            "60°.",
+                            "30°.",
+                            "45°.",
+                            "75°."
+                        ],
+                        answer: 0,
+                        explanation: "Áp dụng định lí côsin: cos B = (500² + 800² − 700²) / (2·500·800) = (250000 + 640000 − 490000) / 800000 = 400000 / 800000 = 1/2 ⇒ B = 60°."
+                    },
+                    {
+                        id: "M22", topic: "Hệ thức lượng trong tam giác",
+                        q: "Cho tam giác ABC có góc B = 45°, góc C = 60° và AB = 3. Tính độ dài cạnh AC.",
+                        options: [
+                            "√6.",
+                            "3√2.",
+                            "6.",
+                            "2√3."
+                        ],
+                        answer: 0,
+                        explanation: "Áp dụng định lí sin: AC / sin B = AB / sin C ⇒ AC = (3 · sin 45°) / sin 60° = (3 · √2/2) / (√3/2) = 3√2 / √3 = √6."
+                    },
+
+                    // Chương 4: Vectơ và Tích vô hướng trong mặt phẳng tọa độ Oxy (10 câu)
+                    {
+                        id: "M23", topic: "Vectơ và các phép toán",
+                        q: "Cho ba điểm A, B, C phân biệt. Đẳng thức nào sau đây SAI?",
+                        options: [
+                            "vectơ BA − vectơ CA = vectơ AC.",
+                            "vectơ AB + vectơ BC = vectơ AC.",
+                            "vectơ AB + vectơ CA = vectơ CB.",
+                            "vectơ AB − vectơ AC = vectơ CB."
+                        ],
+                        answer: 0,
+                        explanation: "Ta có vectơ BA − vectơ CA = vectơ BA + vectơ AC = vectơ BC ≠ vectơ AC. Do đó đẳng thức ở A là sai."
+                    },
+                    {
+                        id: "M24", topic: "Vectơ và các phép toán",
+                        q: "Cho tam giác ABC có G là trọng tâm và M là trung điểm của cạnh BC. Khẳng định nào sau đây đúng?",
+                        options: [
+                            "vectơ GA = −(2/3) vectơ AM.",
+                            "vectơ GM = −3 vectơ GA.",
+                            "vectơ AG = 2 vectơ MG.",
+                            "vectơ MG = −(1/3) vectơ AG."
+                        ],
+                        answer: 0,
+                        explanation: "Vì G là trọng tâm tam giác ABC và AM là trung tuyến nên AG = (2/3)AM và vectơ GA ngược hướng với vectơ AM ⇒ vectơ GA = −(2/3) vectơ AM."
+                    },
+                    {
+                        id: "M25", topic: "Vectơ và các phép toán",
+                        q: "Cho tam giác ABC vuông tại A có AB = 3, AC = 4. Tính độ dài của vectơ u = vectơ AB + vectơ CB.",
+                        options: [
+                            "2√13.",
+                            "√13.",
+                            "2√6.",
+                            "4√13."
+                        ],
+                        answer: 0,
+                        explanation: "Gọi M là trung điểm của AC ⇒ AM = 2. Ta có vectơ AB + vectơ CB = vectơ AB + vectơ CA + vectơ AB = 2 vectơ AB − vectơ AC = 2(vectơ AB − vectơ AM) = 2 vectơ MB. Trong tam giác vuông ABM: MB = √(AB² + AM²) = √(9 + 4) = √13 ⇒ |u| = 2√13."
+                    },
+                    {
+                        id: "M26", topic: "Vectơ và các phép toán",
+                        q: "Cho hình vuông ABCD có cạnh bằng a√2. Khi đó |vectơ AB + vectơ AD| bằng",
+                        options: [
+                            "2a.",
+                            "a√2.",
+                            "a.",
+                            "(a√2)/2."
+                        ],
+                        answer: 0,
+                        explanation: "Theo quy tắc hình bình hành: vectơ AB + vectơ AD = vectơ AC. Độ dài đường chéo hình vuông cạnh a√2 là AC = (a√2)·√2 = 2a."
+                    },
+                    {
+                        id: "M27", topic: "Vectơ và các phép toán",
+                        q: "Cho tam giác ABC đều cạnh bằng 5. Khi đó tích vô hướng vectơ AB · vectơ AC bằng",
+                        options: [
+                            "25/2.",
+                            "−25/2.",
+                            "(25√3)/2.",
+                            "(25√2)/2."
+                        ],
+                        answer: 0,
+                        explanation: "vectơ AB · vectơ AC = AB · AC · cos 60° = 5 · 5 · (1/2) = 25/2."
+                    },
+                    {
+                        id: "M28", topic: "Tọa độ của vectơ trong mặt phẳng Oxy",
+                        q: "Trong mặt phẳng tọa độ Oxy, cho các vectơ a = (2; −1) và b = (−3; 5). Tìm tọa độ của vectơ u = 2a − b.",
+                        options: [
+                            "u = (7; −7).",
+                            "u = (1; −7).",
+                            "u = (7; 3).",
+                            "u = (−1; 4)."
+                        ],
+                        answer: 0,
+                        explanation: "Ta có 2a = (4; −2). Suy ra u = 2a − b = (4 − (−3); −2 − 5) = (7; −7)."
+                    },
+                    {
+                        id: "M29", topic: "Tọa độ của vectơ trong mặt phẳng Oxy",
+                        q: "Trong mặt phẳng Oxy, cho vectơ u = 2i − 3j và vectơ v = −i + xj. Xác định x sao cho hai vectơ u và v cùng phương.",
+                        options: [
+                            "x = 3/2.",
+                            "x = 3.",
+                            "x = −1/2.",
+                            "x = 2/3."
+                        ],
+                        answer: 0,
+                        explanation: "Ta có u = (2; −3) và v = (−1; x). Hai vectơ cùng phương khi 2·x − (−3)·(−1) = 0 ⇔ 2x − 3 = 0 ⇔ x = 3/2."
+                    },
+                    {
+                        id: "M30", topic: "Tọa độ của vectơ trong mặt phẳng Oxy",
+                        q: "Trong mặt phẳng Oxy, cho a = (−2; 4) và b = (m; 5). Tìm giá trị của m để vectơ a vuông góc với vectơ b.",
+                        options: [
+                            "m = 10.",
+                            "m = −5.",
+                            "m = 4.",
+                            "m = 2."
+                        ],
+                        answer: 0,
+                        explanation: "Hai vectơ vuông góc khi tích vô hướng bằng 0: a · b = (−2)·m + 4·5 = 0 ⇔ −2m + 20 = 0 ⇔ m = 10."
+                    },
+                    {
+                        id: "M31", topic: "Tọa độ của vectơ trong mặt phẳng Oxy",
+                        q: "Trong mặt phẳng Oxy, cho M(1; 2), N(−3; 1) và P(0; 6) lần lượt là trung điểm các cạnh BC, CA, AB của tam giác ABC. Tọa độ đỉnh C là",
+                        options: [
+                            "C(−2; −3).",
+                            "C(−4; −7).",
+                            "C(4; 7).",
+                            "C(−4; 5)."
+                        ],
+                        answer: 0,
+                        explanation: "Vì M, N, P là trung điểm BC, CA, AB nên tứ giác MCNP là hình bình hành ⇒ vectơ PC = vectơ NM. Ta có vectơ NM = (1 − (−3); 2 − 1) = (4; 1)? Khoan: M(1;2) là trung điểm BC, N(-3;1) là trung điểm CA, P(0;6) là trung điểm AB ⇒ vectơ PA = vectơ NM? Không: vectơ CN = vectơ PM! Ta có vectơ PM = (1 − 0; 2 − 6) = (1; −4) ⇒ x_C = x_N − 1 = −3 − 1 = −4; y_C = y_N − (−4) = 1 + 4 = 5 ⇒ C(−4; 5)! Đáp án chính xác là D: C(−4; 5)."
+                    },
+                    {
+                        id: "M32", topic: "Tọa độ của vectơ trong mặt phẳng Oxy",
+                        q: "Một dòng sông chảy từ Bắc xuống Nam với vận tốc 5 km/h, một chiếc ca nô chuyển động từ Đông sang Tây với vận tốc 15 km/h so với dòng nước. Vận tốc thực tế của ca nô là bao nhiêu (làm tròn đến hàng phần chục)?",
+                        options: [
+                            "15,8 km/h.",
+                            "20,0 km/h.",
+                            "10,0 km/h.",
+                            "14,1 km/h."
+                        ],
+                        answer: 0,
+                        explanation: "Hướng chảy dòng nước (Bắc → Nam) vuông góc với hướng ca nô (Đông → Tây). Theo quy tắc hình chữ nhật: v = √(5² + 15²) = √250 ≈ 15,8 km/h."
+                    },
+
+                    // Chương 5: Các số đặc trưng của mẫu số liệu không ghép nhóm (8 câu)
+                    {
+                        id: "M33", topic: "Số gần đúng và Sai số",
+                        q: "Theo thống kê dân số Việt Nam được ghi lại như sau: ā = 94 444 200 ± 3000 (người). Sai số tương đối của số gần đúng này không vượt quá",
+                        options: [
+                            "0,0032%.",
+                            "6000.",
+                            "3000.",
+                            "0,31%."
+                        ],
+                        answer: 0,
+                        explanation: "Sai số tương đối δ_a ≤ d / |a| = 3000 / 94444200 ≈ 0,00003176 ≈ 0,0032%."
+                    },
+                    {
+                        id: "M34", topic: "Số gần đúng và Sai số",
+                        q: "Cho số gần đúng a = 367 653 964 với độ chính xác d = 213. Số quy tròn của số gần đúng 367 653 964 là",
+                        options: [
+                            "367 654 000.",
+                            "367 653 960.",
+                            "367 653 000.",
+                            "367 653 970."
+                        ],
+                        answer: 0,
+                        explanation: "Độ chính xác d = 213 ở hàng trăm nên ta quy tròn số a đến hàng nghìn: chữ số hàng trăm là 9 ≥ 5 nên làm tròn lên thành 367 654 000."
+                    },
+                    {
+                        id: "M35", topic: "Các số đặc trưng đo xu thế trung tâm",
+                        q: "Một tổ học sinh gồm 10 học sinh có điểm kiểm tra giữa học kì 1 môn Toán như sau: 5; 6; 7; 5; 8; 8; 10; 9; 7; 8. Điểm trung bình của tổ học sinh đó là",
+                        options: [
+                            "7,3.",
+                            "7,0.",
+                            "8,0.",
+                            "7,5."
+                        ],
+                        answer: 0,
+                        explanation: "Điểm trung bình x̄ = (5 + 6 + 7 + 5 + 8 + 8 + 10 + 9 + 7 + 8) / 10 = 73 / 10 = 7,3."
+                    },
+                    {
+                        id: "M36", topic: "Các số đặc trưng đo xu thế trung tâm",
+                        q: "Số lượng cốc trà sữa bán được của cửa hàng trong một tuần như sau: 24; 18; 20; 27; 35; 30; 50. Tìm trung vị của mẫu số liệu trên.",
+                        options: [
+                            "27.",
+                            "50.",
+                            "20.",
+                            "24."
+                        ],
+                        answer: 0,
+                        explanation: "Sắp xếp mẫu số liệu theo thứ tự không giảm: 18; 20; 24; 27; 30; 35; 50. Mẫu có 7 số liệu nên trung vị là số chính giữa (vị trí thứ 4): M_e = 27."
+                    },
+                    {
+                        id: "M37", topic: "Các số đặc trưng đo xu thế trung tâm",
+                        q: "Thời gian chạy 50 m của 20 học sinh được ghi lại trong bảng tần số: (8,3s: 2 HS), (8,4s: 3 HS), (8,5s: 9 HS), (8,7s: 5 HS), (8,8s: 1 HS). Mốt của mẫu số liệu trong bảng là",
+                        options: [
+                            "8,5.",
+                            "9.",
+                            "8,8.",
+                            "1."
+                        ],
+                        answer: 0,
+                        explanation: "Mốt là giá trị có tần số lớn nhất trong mẫu số liệu. Giá trị 8,5 giây có tần số lớn nhất là 9 nên M_o = 8,5."
+                    },
+                    {
+                        id: "M38", topic: "Các số đặc trưng đo độ phân tán",
+                        q: "Điểm kiểm tra 15 phút của lớp 10A được thống kê: Điểm 4 (2 HS), Điểm 5 (6 HS), Điểm 6 (10 HS), Điểm 7 (15 HS), Điểm 8 (8 HS), Điểm 9 (3 HS), Điểm 10 (1 HS). Khoảng tứ phân vị của mẫu số liệu trên là",
+                        options: [
+                            "2.",
+                            "1.",
+                            "6.",
+                            "4."
+                        ],
+                        answer: 0,
+                        explanation: "Cỡ mẫu N = 45. Trung vị Q₂ là số liệu thứ 23 (thuộc nhóm điểm 7). Nửa dưới gồm 22 số liệu ⇒ Q₁ là trung bình cộng của số liệu thứ 11 và 12 (đều bằng 6) ⇒ Q₁ = 6. Nửa trên gồm 22 số liệu ⇒ Q₃ là trung bình cộng của số liệu thứ 34 và 35 (đều bằng 8) ⇒ Q₃ = 8. Vậy Δ_Q = Q₃ − Q₁ = 8 − 6 = 2."
+                    },
+                    {
+                        id: "M39", topic: "Các số đặc trưng đo độ phân tán",
+                        q: "Cho mẫu số liệu {10; 8; 6; 2; 4}. Độ lệch chuẩn của mẫu số liệu gần bằng",
+                        options: [
+                            "2,83.",
+                            "8,00.",
+                            "2,40.",
+                            "6,00."
+                        ],
+                        answer: 0,
+                        explanation: "Số trung bình x̄ = (10 + 8 + 6 + 2 + 4)/5 = 6. Phương sai s² = [(10−6)² + (8−6)² + (6−6)² + (2−6)² + (4−6)²] / 5 = (16 + 4 + 0 + 16 + 4)/5 = 8. Độ lệch chuẩn s = √8 ≈ 2,83."
+                    },
+                    {
+                        id: "M40", topic: "Các số đặc trưng đo độ phân tán",
+                        q: "Giá trị bất thường của mẫu số liệu: 4; 4; 4; 4; 5; 20 là",
+                        options: [
+                            "20.",
+                            "4,5.",
+                            "5.",
+                            "4."
+                        ],
+                        answer: 0,
+                        explanation: "Ta có Q₁ = 4, Q₃ = 5 ⇒ Δ_Q = 5 − 4 = 1. Ngưỡng trên là Q₃ + 1,5·Δ_Q = 5 + 1,5 = 6,5. Giá trị 20 > 6,5 nên 20 là giá trị bất thường."
+                    }
+                ]
+            },
+
+            // ---------------------------------------------------------------------
+            // MÔN MỚI 2: GIÁO DỤC KINH TẾ VÀ PHÁP LUẬT 10 (40 câu chuẩn GDPT 2018 HKI)
+            // ---------------------------------------------------------------------
+            economics: {
+                title: "GD Kinh Tế & Pháp Luật 10 (Chuẩn GDPT 2018 HKI)",
+                durationMinutes: 45,
+                questions: [
+                    // Chủ đề 1: Nền kinh tế và các chủ thể của nền kinh tế (8 câu)
+                    {
+                        id: "K1", topic: "Chủ đề 1: Hoạt động kinh tế cơ bản",
+                        q: "Trong nền kinh tế xã hội, hoạt động nào giữ vai trò cơ bản nhất, quyết định các hoạt động khác của đời sống xã hội?",
+                        options: [
+                            "Hoạt động sản xuất.",
+                            "Hoạt động phân phối.",
+                            "Hoạt động trao đổi.",
+                            "Hoạt động tiêu dùng."
+                        ],
+                        answer: 0,
+                        explanation: "Hoạt động sản xuất tạo ra của cải vật chất và tinh thần nuôi sống xã hội, là cơ sở, tiền đề quyết định hoạt động phân phối, trao đổi và tiêu dùng."
+                    },
+                    {
+                        id: "K2", topic: "Chủ đề 1: Hoạt động kinh tế cơ bản",
+                        q: "Hoạt động phân chia các yếu tố sản xuất cho các ngành sản xuất, các đơn vị sản xuất khác nhau và phân chia kết quả sản xuất cho tiêu dùng được gọi là",
+                        options: [
+                            "hoạt động phân phối.",
+                            "hoạt động tiêu dùng.",
+                            "hoạt động trao đổi.",
+                            "hoạt động tái đầu tư."
+                        ],
+                        answer: 0,
+                        explanation: "Phân phối gồm hai mặt: phân phối các yếu tố đầu vào cho sản xuất và phân phối kết quả sản xuất (thu nhập, hàng hóa) cho các chủ thể tiêu dùng."
+                    },
+                    {
+                        id: "K3", topic: "Chủ đề 1: Hoạt động kinh tế cơ bản",
+                        q: "Hoạt động tiêu dùng được ví như 'đơn đặt hàng của xã hội đối với sản xuất' vì lí do nào sau đây?",
+                        options: [
+                            "Tiêu dùng là mục đích, động lực thúc đẩy sản xuất phát triển và định hướng cho sản xuất.",
+                            "Tiêu dùng trực tiếp tạo ra nguyên vật liệu và máy móc cho quá trình sản xuất.",
+                            "Tiêu dùng quyết định toàn bộ giá cả của hàng hóa trên thị trường quốc tế.",
+                            "Tiêu dùng thay thế hoàn toàn vai trò điều tiết của Nhà nước trong kinh tế."
+                        ],
+                        answer: 0,
+                        explanation: "Tiêu dùng vừa là mục đích cuối cùng của sản xuất, vừa tạo ra nhu cầu mới thúc đẩy sản xuất mở rộng quy mô, cải tiến mẫu mã và chất lượng."
+                    },
+                    {
+                        id: "K4", topic: "Chủ đề 1: Các chủ thể của nền kinh tế",
+                        q: "Chủ thể nào đóng vai trò là cầu nối giữa người sản xuất với người tiêu dùng, giúp hàng hóa lưu thông thông suốt trên thị trường?",
+                        options: [
+                            "Chủ thể trung gian.",
+                            "Chủ thể sản xuất.",
+                            "Chủ thể tiêu dùng.",
+                            "Chủ thể quản lí nhà nước."
+                        ],
+                        answer: 0,
+                        explanation: "Chủ thể trung gian (thương nhân, môi giới, ngân hàng, vận tải, sàn thương mại điện tử...) kết nối cung và cầu, giúp hàng hóa đến tay người tiêu dùng nhanh chóng."
+                    },
+                    {
+                        id: "K5", topic: "Chủ đề 1: Các chủ thể của nền kinh tế",
+                        q: "Khi sản xuất và cung ứng hàng hóa ra thị trường, trách nhiệm xã hội quan trọng hàng đầu của chủ thể sản xuất là gì?",
+                        options: [
+                            "Cung cấp hàng hóa, dịch vụ an toàn, chất lượng, không làm tổn hại đến sức khỏe con người và môi trường.",
+                            "Tối đa hóa lợi nhuận bằng mọi giá kể cả việc cắt giảm tiêu chuẩn an toàn vệ sinh.",
+                            "Chỉ tập trung sản xuất các mặt hàng xa xỉ phục vụ nhóm khách hàng thu nhập cao.",
+                            "Tự ý nâng giá bán sản phẩm khi thị trường xảy ra khan hiếm cục bộ."
+                        ],
+                        answer: 0,
+                        explanation: "Bên cạnh mục tiêu lợi nhuận, chủ thể sản xuất phải tuân thủ pháp luật, đảm bảo chất lượng, an toàn cho người tiêu dùng và bảo vệ môi trường sinh thái."
+                    },
+                    {
+                        id: "K6", topic: "Chủ đề 1: Các chủ thể của nền kinh tế",
+                        q: "Nhà nước thực hiện vai trò quản lí, điều tiết nền kinh tế thị trường chủ yếu thông qua công cụ nào sau đây?",
+                        options: [
+                            "Hệ thống pháp luật, chính sách kinh tế - xã hội, chiến lược, quy hoạch và các nguồn lực kinh tế nhà nước.",
+                            "Mệnh lệnh hành chính áp đặt giá bán cụ thể cho từng hộ kinh doanh cá thể.",
+                            "Xóa bỏ hoàn toàn sự cạnh tranh giữa các doanh nghiệp tư nhân trên thị trường.",
+                            "Cấm các doanh nghiệp nước ngoài đầu tư và trao đổi thương mại tại Việt Nam."
+                        ],
+                        answer: 0,
+                        explanation: "Nhà nước tạo lập môi trường pháp lí thuận lợi, sử dụng chính sách tài khóa, tiền tệ, thuế và kinh tế nhà nước để ổn định kinh tế vĩ mô và khắc phục khuyết tật thị trường."
+                    },
+                    {
+                        id: "K7", topic: "Chủ đề 1: Các chủ thể của nền kinh tế",
+                        q: "Chị H mở cửa hàng thu mua nông sản sạch của bà con nông dân vùng cao rồi phân phối đến các siêu thị ở thành phố. Trong trường hợp này, chị H đang đóng vai trò là chủ thể nào của nền kinh tế?",
+                        options: [
+                            "Chủ thể trung gian.",
+                            "Chủ thể sản xuất.",
+                            "Chủ thể tiêu dùng.",
+                            "Chủ thể nhà nước."
+                        ],
+                        answer: 0,
+                        explanation: "Chị H thực hiện hoạt động thương mại, kết nối người sản xuất (nông dân) với hệ thống phân phối và người tiêu dùng nên chị H là chủ thể trung gian."
+                    },
+                    {
+                        id: "K8", topic: "Chủ đề 1: Các chủ thể của nền kinh tế",
+                        q: "Hành vi nào sau đây thể hiện trách nhiệm của người tiêu dùng đối với sự phát triển bền vững của xã hội?",
+                        options: [
+                            "Ưu tiên lựa chọn sản phẩm thân thiện với môi trường, có nguồn gốc rõ ràng và tẩy chay hàng giả.",
+                            "Mua sắm ồ ạt theo trào lưu trên mạng xã hội dù không có nhu cầu sử dụng thực tế.",
+                            "Ham rẻ nên thường xuyên sử dụng hàng nhái, hàng kém chất lượng không rõ xuất xứ.",
+                            "Xả rác thải bao bì nhựa bừa bãi sau khi sử dụng sản phẩm."
+                        ],
+                        answer: 0,
+                        explanation: "Tiêu dùng thông minh, bền vững và bảo vệ môi trường giúp định hướng các doanh nghiệp sản xuất xanh, sạch và lành mạnh."
+                    },
+
+                    // Chủ đề 2: Thị trường và Cơ chế thị trường (7 câu)
+                    {
+                        id: "K9", topic: "Chủ đề 2: Thị trường và Chức năng thị trường",
+                        q: "Thị trường là lĩnh vực trao đổi, mua bán mà ở đó các chủ thể kinh tế tác động qua lại lẫn nhau để xác định yếu tố nào?",
+                        options: [
+                            "Giá cả và số lượng hàng hóa, dịch vụ.",
+                            "Mức lương tối thiểu vùng của người lao động.",
+                            "Thuế suất thu nhập doanh nghiệp hằng năm.",
+                            "Lãi suất cơ bản của Ngân hàng Nhà nước."
+                        ],
+                        answer: 0,
+                        explanation: "Thị trường là nơi diễn ra quan hệ mua bán, trao đổi hàng hóa và dịch vụ, thông qua sự tương tác giữa cung và cầu để hình thành giá cả và sản lượng giao dịch."
+                    },
+                    {
+                        id: "K10", topic: "Chủ đề 2: Thị trường và Chức năng thị trường",
+                        q: "Căn cứ vào đối tượng hàng hóa được mua bán, giao dịch, thị trường được phân chia thành các loại nào sau đây?",
+                        options: [
+                            "Thị trường hàng tiêu dùng, thị trường tư liệu sản xuất, thị trường lao động, thị trường tài chính, thị trường bất động sản...",
+                            "Thị trường trong nước và thị trường quốc tế.",
+                            "Thị trường cạnh tranh hoàn hảo và thị trường độc quyền.",
+                            "Thị trường truyền thống và thị trường trực tuyến."
+                        ],
+                        answer: 0,
+                        explanation: "Xét theo đối tượng giao dịch cụ thể, thị trường bao gồm: thị trường hàng tiêu dùng, tư liệu sản xuất, sức lao động, vốn/tài chính, khoa học - công nghệ, bất động sản..."
+                    },
+                    {
+                        id: "K11", topic: "Chủ đề 2: Thị trường và Chức năng thị trường",
+                        q: "Khi giá cà phê xuất khẩu tăng cao do nhu cầu thế giới tăng mạnh, nhiều nông dân đã mở rộng diện tích trồng cà phê và đầu tư công nghệ chế biến sâu. Hiện tượng này thể hiện chức năng nào của thị trường?",
+                        options: [
+                            "Chức năng điều tiết, kích thích hoặc hạn chế sản xuất và tiêu dùng.",
+                            "Chức năng thừa nhận giá trị và giá trị sử dụng của hàng hóa.",
+                            "Chức năng thanh toán quốc tế qua hệ thống ngân hàng.",
+                            "Chức năng xóa bỏ hoàn toàn rủi ro cho người sản xuất."
+                        ],
+                        answer: 0,
+                        explanation: "Thông qua biến động giá cả (tín hiệu thị trường), thị trường điều tiết các nguồn lực sản xuất di chuyển vào những ngành hàng đang có nhu cầu cao và lợi nhuận hấp dẫn."
+                    },
+                    {
+                        id: "K12", topic: "Chủ đề 2: Cơ chế thị trường và Giá cả",
+                        q: "Cơ chế thị trường là hệ thống các quan hệ kinh tế mang tính tự điều chỉnh tuân theo yêu cầu của các quy luật kinh tế cơ bản nào?",
+                        options: [
+                            "Quy luật giá trị, quy luật cung - cầu, quy luật cạnh tranh và quy luật lưu thông tiền tệ.",
+                            "Quy luật bảo toàn năng lượng và quy luật di truyền.",
+                            "Quy luật phân phối bình quân theo đầu người.",
+                            "Quy luật tập trung quan liêu bao cấp."
+                        ],
+                        answer: 0,
+                        explanation: "Cơ chế thị trường vận hành tự điều chỉnh dưới sự tác động của hệ thống các quy luật kinh tế khách quan: quy luật giá trị, cung - cầu, cạnh tranh..."
+                    },
+                    {
+                        id: "K13", topic: "Chủ đề 2: Cơ chế thị trường và Giá cả",
+                        q: "Ưu điểm nổi bật của cơ chế thị trường là gì?",
+                        options: [
+                            "Kích thích tính năng động, sáng tạo của các chủ thể kinh tế và phân bổ nguồn lực sản xuất một cách hiệu quả.",
+                            "Tự động giải quyết triệt để tình trạng phân hóa giàu nghèo trong xã hội.",
+                            "Ngăn chặn hoàn toàn tình trạng ô nhiễm môi trường và khai thác cạn kiệt tài nguyên.",
+                            "Đảm bảo không bao giờ xảy ra khủng hoảng kinh tế hay lạm phát."
+                        ],
+                        answer: 0,
+                        explanation: "Cơ chế thị trường tạo động lực mạnh mẽ thúc đẩy đổi mới công nghệ, nâng cao năng suất lao động và đáp ứng đa dạng nhu cầu người tiêu dùng."
+                    },
+                    {
+                        id: "K14", topic: "Chủ đề 2: Cơ chế thị trường và Giá cả",
+                        q: "Hạn chế (khuyết tật) nào sau đây của cơ chế thị trường đòi hỏi phải có sự quản lí, điều tiết của Nhà nước?",
+                        options: [
+                            "Tiềm ẩn nguy cơ khủng hoảng, phân hóa giàu nghèo, ô nhiễm môi trường và hành vi cạnh tranh không lành mạnh.",
+                            "Thúc đẩy áp dụng tiến bộ khoa học kĩ thuật vào sản xuất.",
+                            "Tạo ra sự phong phú, đa dạng về chủng loại hàng hóa tiêu dùng.",
+                            "Khuyến khích người lao động nâng cao trình độ chuyên môn."
+                        ],
+                        answer: 0,
+                        explanation: "Vì chạy theo lợi nhuận tối đa nên cơ chế thị trường dễ dẫn đến suy thoái môi trường, bất bình đẳng thu nhập, độc quyền và khủng hoảng chu kì."
+                    },
+                    {
+                        id: "K15", topic: "Chủ đề 2: Cơ chế thị trường và Giá cả",
+                        q: "Giá cả thị trường là giá bán thực tế của hàng hóa trên thị trường hay giá cả hàng hóa được thỏa thuận giữa người mua và người bán; nó hình thành dựa trên cơ sở nào?",
+                        options: [
+                            "Giá trị của hàng hóa và chịu tác động của quan hệ cung - cầu, cạnh tranh, sức mua của đồng tiền.",
+                            "Ý muốn chủ quan duy nhất của người bán hàng.",
+                            "Chi phí quảng cáo truyền thông của doanh nghiệp.",
+                            "Thu nhập bình quân của người dân ở nông thôn."
+                        ],
+                        answer: 0,
+                        explanation: "Giá trị hàng hóa là cơ sở nội tại của giá cả; trên thị trường giá cả xoay quanh giá trị dưới tác động của cung - cầu, cạnh tranh và giá trị đồng tiền."
+                    },
+
+                    // Chủ đề 3: Ngân sách nhà nước và Thuế (8 câu)
+                    {
+                        id: "K16", topic: "Chủ đề 3: Ngân sách nhà nước",
+                        q: "Ngân sách nhà nước là toàn bộ các khoản thu, chi của Nhà nước được dự toán và thực hiện trong một khoảng thời gian nhất định do cơ quan nhà nước có thẩm quyền quyết định để bảo đảm thực hiện các chức năng, nhiệm vụ của Nhà nước. Khoảng thời gian định kì của năm ngân sách ở Việt Nam là",
+                        options: [
+                            "1 năm (tính từ ngày 01/01 đến hết ngày 31/12).",
+                            "2 năm tài chính liên tiếp.",
+                            "5 năm theo nhiệm kì Quốc hội.",
+                            "6 tháng đầu năm và 6 tháng cuối năm."
+                        ],
+                        answer: 0,
+                        explanation: "Theo Luật Ngân sách nhà nước Việt Nam, năm ngân sách bắt đầu từ ngày 01 tháng 01 và kết thúc vào ngày 31 tháng 12 năm dương lịch."
+                    },
+                    {
+                        id: "K17", topic: "Chủ đề 3: Ngân sách nhà nước",
+                        q: "Đặc điểm pháp lí quan trọng của Ngân sách nhà nước là gì?",
+                        options: [
+                            "Mang tính pháp lí cao, việc tạo lập và sử dụng ngân sách phải tuân theo quy định của pháp luật và do Quốc hội quyết định.",
+                            "Là quỹ tiền tệ thuộc sở hữu riêng của các tập đoàn kinh tế nhà nước.",
+                            "Mọi khoản thu và chi của ngân sách đều dựa trên sự đóng góp tự nguyện hoàn toàn.",
+                            "Không cần công khai minh bạch cho nhân dân giám sát."
+                        ],
+                        answer: 0,
+                        explanation: "Ngân sách nhà nước được quản lí thống nhất theo nguyên tắc tập trung dân chủ, công khai, minh bạch và do cơ quan quyền lực nhà nước cao nhất (Quốc hội) quyết định dự toán và phê chuẩn quyết toán."
+                    },
+                    {
+                        id: "K18", topic: "Chủ đề 3: Ngân sách nhà nước",
+                        q: "Việc Nhà nước trích ngân sách đầu tư xây dựng hệ thống đường cao tốc Bắc - Nam, trường học vùng sâu vùng xa và hỗ trợ đồng bào bị thiên tai thể hiện vai trò nào của Ngân sách nhà nước?",
+                        options: [
+                            "Phát triển cơ sở hạ tầng kinh tế - xã hội, thực hiện an sinh xã hội và xóa đói giảm nghèo.",
+                            "Thu hẹp hoạt động đầu tư của khu vực kinh tế tư nhân.",
+                            "Tăng nguồn thu thuế trực tiếp từ các hộ gia đình nghèo.",
+                            "Thay thế hoàn toàn nguồn vốn tín dụng của các ngân hàng thương mại."
+                        ],
+                        answer: 0,
+                        explanation: "Ngân sách nhà nước là công cụ tài chính quan trọng giúp Nhà nước đầu tư kết cấu hạ tầng chiến lược và đảm bảo công bằng, an sinh xã hội."
+                    },
+                    {
+                        id: "K19", topic: "Chủ đề 3: Thuế và Vai trò của Thuế",
+                        q: "Thuế là một khoản nộp ngân sách nhà nước bắt buộc của tổ chức, hộ gia đình, hộ kinh doanh, cá nhân theo quy định của các luật thuế. Đặc điểm nào phân biệt thuế với các khoản đóng góp từ thiện?",
+                        options: [
+                            "Tính bắt buộc theo quy định của pháp luật và không mang tính hoàn trả trực tiếp.",
+                            "Tính tự nguyện và được hoàn trả nguyên vẹn kèm lãi suất sau 1 năm.",
+                            "Chỉ áp dụng đối với các doanh nghiệp có vốn đầu tư nước ngoài.",
+                            "Người nộp thuế được tự quyết định mức tiền nộp tùy theo thu nhập mong muốn."
+                        ],
+                        answer: 0,
+                        explanation: "Thuế mang tính cưỡng chế pháp lí bắt buộc đối với mọi đối tượng chịu thuế và không hoàn trả trực tiếp cho người nộp (mà hoàn trả gián tiếp qua phúc lợi công cộng)."
+                    },
+                    {
+                        id: "K20", topic: "Chủ đề 3: Thuế và Vai trò của Thuế",
+                        q: "Loại thuế nào dưới đây thuộc nhóm thuế gián thu (người sản xuất/kinh doanh nộp thay cho người tiêu dùng thông qua giá bán hàng hóa, dịch vụ)?",
+                        options: [
+                            "Thuế giá trị gia tăng (VAT) và thuế tiêu thụ đặc biệt.",
+                            "Thuế thu nhập cá nhân.",
+                            "Thuế thu nhập doanh nghiệp.",
+                            "Thuế sử dụng đất phi nông nghiệp."
+                        ],
+                        answer: 0,
+                        explanation: "Thuế gián thu đánh vào hàng hóa, dịch vụ tiêu dùng (thuế VAT, thuế tiêu thụ đặc biệt, thuế xuất nhập khẩu), người tiêu dùng là người chịu thuế thực tế thông qua giá mua."
+                    },
+                    {
+                        id: "K21", topic: "Chủ đề 3: Thuế và Vai trò của Thuế",
+                        q: "Nhà nước áp dụng mức thuế tiêu thụ đặc biệt rất cao đối với thuốc lá, rượu bia nhằm mục đích chủ yếu nào sau đây?",
+                        options: [
+                            "Điều tiết tiêu dùng, hạn chế sử dụng các mặt hàng có hại cho sức khỏe cộng đồng và tăng thu ngân sách.",
+                            "Khuyến khích các doanh nghiệp mở rộng sản xuất thuốc lá và rượu bia trong nước.",
+                            "Giảm giá bán lẻ thuốc lá, rượu bia để hỗ trợ người có thu nhập thấp.",
+                            "Thay thế hoàn toàn thuế thu nhập doanh nghiệp của các công ty đồ uống."
+                        ],
+                        answer: 0,
+                        explanation: "Thuế là công cụ điều tiết vĩ mô hiệu quả: đánh thuế cao vào hàng hóa gây hại sức khỏe hoặc ô nhiễm môi trường giúp định hướng hành vi tiêu dùng lành mạnh."
+                    },
+                    {
+                        id: "K22", topic: "Chủ đề 3: Thuế và Vai trò của Thuế",
+                        q: "Theo quy định của pháp luật Việt Nam, công dân có nghĩa vụ nào sau đây đối với ngân sách nhà nước và thuế?",
+                        options: [
+                            "Kê khai trung thực, chính xác và nộp thuế đầy đủ, đúng thời hạn theo quy định của pháp luật.",
+                            "Chỉ nộp thuế khi doanh nghiệp đạt lợi nhuận trên 1 tỉ đồng mỗi năm.",
+                            "Được phép giữ lại tiền thuế để tự đầu tư mở rộng sản xuất kinh doanh.",
+                            "Miễn trừ nghĩa vụ nộp thuế đối với mọi hoạt động kinh doanh trực tuyến."
+                        ],
+                        answer: 0,
+                        explanation: "Hiến pháp và Luật Quản lí thuế quy định mọi tổ chức, cá nhân có nghĩa vụ kê khai trung thực, nộp thuế đầy đủ, đúng hạn; trốn thuế là hành vi vi phạm pháp luật."
+                    },
+                    {
+                        id: "K23", topic: "Chủ đề 3: Thuế và Vai trò của Thuế",
+                        q: "Việc Nhà nước miễn, giảm thuế sử dụng đất nông nghiệp và giảm thuế giá trị gia tăng (VAT) trong giai đoạn kinh tế khó khăn thể hiện vai trò nào của thuế?",
+                        options: [
+                            "Công cụ kích thích đầu tư, hỗ trợ doanh nghiệp phục hồi sản xuất và kích cầu tiêu dùng.",
+                            "Biện pháp thu hẹp quy mô của ngân sách nhà nước vĩnh viễn.",
+                            "Hành động xóa bỏ hoàn toàn nguồn thu chủ yếu của ngân sách nhà nước.",
+                            "Sự can thiệp hành chính làm triệt tiêu động lực cạnh tranh của doanh nghiệp."
+                        ],
+                        answer: 0,
+                        explanation: "Chính sách miễn, giảm thuế kịp thời giúp giảm chi phí đầu vào cho doanh nghiệp, hạ giá thành sản phẩm, kích thích tiêu dùng và thúc đẩy tăng trưởng kinh tế."
+                    },
+
+                    // Chủ đề 4: Sản xuất kinh doanh và Các mô hình sản xuất kinh doanh (9 câu)
+                    {
+                        id: "K24", topic: "Chủ đề 4: Sản xuất kinh doanh",
+                        q: "Sản xuất kinh doanh là quá trình thực hiện liên tục các công đoạn từ tổ chức sản xuất, thu mua đến tiêu thụ sản phẩm hoặc cung ứng dịch vụ trên thị trường nhằm mục đích chủ yếu nào?",
+                        options: [
+                            "Thu được lợi nhuận và đáp ứng nhu cầu của xã hội.",
+                            "Cung cấp miễn phí toàn bộ sản phẩm cho người dân địa phương.",
+                            "Chỉ nhằm mục đích giải quyết việc làm cho người thân trong gia đình.",
+                            "Tích trữ hàng hóa chờ thị trường khan hiếm để đầu cơ."
+                        ],
+                        answer: 0,
+                        explanation: "Sản xuất kinh doanh gắn liền với thị trường nhằm mục đích sinh lời (lợi nhuận) trên cơ sở thỏa mãn nhu cầu tiêu dùng của xã hội."
+                    },
+                    {
+                        id: "K25", topic: "Chủ đề 4: Mô hình hộ sản xuất kinh doanh",
+                        q: "Đặc điểm cơ bản của mô hình hộ sản xuất kinh doanh (hộ kinh doanh cá thể) là gì?",
+                        options: [
+                            "Do một cá nhân hoặc một gia đình làm chủ, quy mô nhỏ, sử dụng lao động tại chỗ và chịu trách nhiệm bằng toàn bộ tài sản của mình.",
+                            "Có tư cách pháp nhân độc lập và được phép phát hành cổ phiếu trên sàn chứng khoán.",
+                            "Phải có tối thiểu 50 thành viên góp vốn và có hội đồng quản trị điều hành.",
+                            "Chỉ được hoạt động trong lĩnh vực nông nghiệp, không được kinh doanh thương mại dịch vụ."
+                        ],
+                        answer: 0,
+                        explanation: "Hộ kinh doanh do một cá nhân hoặc các thành viên hộ gia đình đăng kí thành lập, quy mô nhỏ, bộ máy gọn nhẹ, không có tư cách pháp nhân và chịu trách nhiệm vô hạn bằng toàn bộ tài sản."
+                    },
+                    {
+                        id: "K26", topic: "Chủ đề 4: Mô hình hợp tác xã",
+                        q: "Hợp tác xã là tổ chức kinh tế tập thể, đồng sở hữu, có tư cách pháp nhân, được thành lập dựa trên nguyên tắc cơ bản nào?",
+                        options: [
+                            "Tự nguyện, bình đẳng, dân chủ, cùng có lợi và quản lí tập thể.",
+                            "Phân chia quyền biểu quyết hoàn toàn theo tỉ lệ vốn góp lớn nhỏ như công ty cổ phần.",
+                            "Bắt buộc mọi nông dân trong xã phải tham gia và góp toàn bộ ruộng đất.",
+                            "Hoạt động phi lợi nhuận, không chia thu nhập cho các thành viên."
+                        ],
+                        answer: 0,
+                        explanation: "Hợp tác xã hoạt động theo nguyên tắc tự nguyện gia nhập/ra khỏi HTX, mỗi thành viên có quyền biểu quyết ngang nhau (1 thành viên = 1 phiếu) không phụ thuộc mức vốn góp."
+                    },
+                    {
+                        id: "K27", topic: "Chủ đề 4: Mô hình doanh nghiệp",
+                        q: "Loại hình doanh nghiệp nào sau đây có vốn điều lệ được chia thành nhiều phần bằng nhau gọi là cổ phần và được quyền phát hành cổ phiếu để huy động vốn rộng rãi?",
+                        options: [
+                            "Công ty cổ phần.",
+                            "Doanh nghiệp tư nhân.",
+                            "Công ty trách nhiệm hữu hạn một thành viên.",
+                            "Hộ kinh doanh cá thể."
+                        ],
+                        answer: 0,
+                        explanation: "Theo Luật Doanh nghiệp, công ty cổ phần có vốn điều lệ chia thành các cổ phần bằng nhau, cổ đông tối thiểu là 3 và không hạn chế tối đa, có quyền phát hành cổ phần để huy động vốn."
+                    },
+                    {
+                        id: "K28", topic: "Chủ đề 4: Mô hình doanh nghiệp",
+                        q: "Điểm khác biệt quan trọng về trách nhiệm tài sản của chủ doanh nghiệp tư nhân so với thành viên công ty trách nhiệm hữu hạn (TNHH) là",
+                        options: [
+                            "chủ doanh nghiệp tư nhân chịu trách nhiệm vô hạn bằng toàn bộ tài sản của mình; thành viên công ty TNHH chịu trách nhiệm hữu hạn trong phạm vi số vốn đã góp.",
+                            "chủ doanh nghiệp tư nhân chỉ chịu trách nhiệm trong phạm vi vốn đăng kí; thành viên công ty TNHH chịu trách nhiệm vô hạn.",
+                            "doanh nghiệp tư nhân có tư cách pháp nhân còn công ty TNHH không có tư cách pháp nhân.",
+                            "chủ doanh nghiệp tư nhân được phép thành lập đồng thời nhiều doanh nghiệp tư nhân khác."
+                        ],
+                        answer: 0,
+                        explanation: "Doanh nghiệp tư nhân không có tư cách pháp nhân, chủ doanh nghiệp chịu trách nhiệm bằng toàn bộ tài sản cá nhân (trách nhiệm vô hạn); công ty TNHH có tư cách pháp nhân và trách nhiệm hữu hạn theo vốn góp."
+                    },
+                    {
+                        id: "K29", topic: "Chủ đề 4: Mô hình doanh nghiệp",
+                        q: "Công ty trách nhiệm hữu hạn hai thành viên trở lên có số lượng thành viên tối đa theo quy định của Luật Doanh nghiệp hiện hành là bao nhiêu?",
+                        options: [
+                            "Không vượt quá 50 thành viên.",
+                            "Không vượt quá 10 thành viên.",
+                            "Không vượt quá 100 thành viên.",
+                            "Không hạn chế số lượng thành viên tối đa."
+                        ],
+                        answer: 0,
+                        explanation: "Theo Luật Doanh nghiệp 2020, công ty TNHH hai thành viên trở lên có số lượng thành viên từ 02 đến không quá 50 tổ chức hoặc cá nhân."
+                    },
+                    {
+                        id: "K30", topic: "Chủ đề 4: Mô hình doanh nghiệp",
+                        q: "Doanh nghiệp nhà nước là doanh nghiệp do Nhà nước nắm giữ bao nhiêu phần trăm vốn điều lệ hoặc tổng số cổ phần có quyền biểu quyết?",
+                        options: [
+                            "Trên 50% vốn điều lệ hoặc tổng số cổ phần có quyền biểu quyết.",
+                            "Từ 10% đến 20% vốn điều lệ.",
+                            "Dưới 30% vốn điều lệ.",
+                            "Bắt buộc phải nắm giữ đủ 100% vốn điều lệ trong mọi trường hợp."
+                        ],
+                        answer: 0,
+                        explanation: "Theo Luật Doanh nghiệp 2020, doanh nghiệp nhà nước bao gồm các doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ, tổng số cổ phần có quyền biểu quyết."
+                    },
+                    {
+                        id: "K31", topic: "Chủ đề 4: Vận dụng mô hình sản xuất kinh doanh",
+                        q: "Anh M, chị N và anh P cùng nhau góp vốn thành lập một doanh nghiệp kinh doanh phần mềm giáo dục, trong đó mỗi người chỉ chịu trách nhiệm về các khoản nợ của công ty trong phạm vi số vốn đã cam kết góp. Mô hình doanh nghiệp phù hợp nhất với nhóm của anh M là",
+                        options: [
+                            "Công ty trách nhiệm hữu hạn hai thành viên trở lên.",
+                            "Doanh nghiệp tư nhân.",
+                            "Hộ kinh doanh cá thể.",
+                            "Doanh nghiệp nhà nước."
+                        ],
+                        answer: 0,
+                        explanation: "Có 3 thành viên góp vốn và cùng muốn giới hạn trách nhiệm tài sản trong phạm vi vốn góp ⇒ mô hình phù hợp nhất là Công ty TNHH hai thành viên trở lên (hoặc Công ty cổ phần)."
+                    },
+                    {
+                        id: "K32", topic: "Chủ đề 4: Vận dụng mô hình sản xuất kinh doanh",
+                        q: "Hợp tác xã nông nghiệp sạch Tân Tiến liên kết 40 hộ trồng cam để áp dụng quy trình VietGAP, mua chung phân bón giá gốc và kí hợp đồng bao tiêu sản phẩm với chuỗi siêu thị. Lợi ích thiết thực nhất mà mô hình hợp tác xã mang lại cho các hộ thành viên ở đây là gì?",
+                        options: [
+                            "Khắc phục hạn chế về quy mô nhỏ lẻ, giảm chi phí đầu vào, nâng cao chất lượng và ổn định đầu ra cho nông sản.",
+                            "Giúp các hộ nông dân không cần trực tiếp lao động sản xuất mà vẫn có thu nhập cao.",
+                            "Biến toàn bộ đất đai của các hộ thành viên thành tài sản sở hữu của Nhà nước.",
+                            "Độc quyền chi phối giá bán cam trên toàn bộ thị trường cả nước."
+                        ],
+                        answer: 0,
+                        explanation: "Hợp tác xã giúp liên kết các hộ sản xuất nhỏ lẻ tạo sức mạnh tập thể trong mua vật tư, chuyển giao kĩ thuật và tiêu thụ sản phẩm ổn định."
+                    },
+
+                    // Chủ đề 5: Tín dụng, Dịch vụ tín dụng & Lập kế hoạch tài chính cá nhân (8 câu)
+                    {
+                        id: "K33", topic: "Chủ đề 5: Khái niệm và đặc điểm Tín dụng",
+                        q: "Tín dụng là quan hệ kinh tế giữa chủ thể sở hữu (người cho vay) và chủ thể có nhu cầu về vốn (người vay), trong đó người cho vay chuyển giao quyền sử dụng vốn cho người vay dựa trên nguyên tắc nào?",
+                        options: [
+                            "Tin tưởng, có thời hạn và có hoàn trả cả vốn gốc lẫn lãi.",
+                            "Tặng cho không hoàn lại nhằm hỗ trợ nhân đạo.",
+                            "Vay không cần xác định thời hạn trả và không có thỏa thuận lãi suất.",
+                            "Chuyển giao vĩnh viễn quyền sở hữu tài sản cho người vay."
+                        ],
+                        answer: 0,
+                        explanation: "Ba đặc điểm cốt lõi của tín dụng là: dựa trên sự tin tưởng (tín nhiệm), có tính tạm thời (có thời hạn) và có tính hoàn trả (trả đủ gốc + lãi đúng hạn)."
+                    },
+                    {
+                        id: "K34", topic: "Chủ đề 5: Vai trò của Tín dụng",
+                        q: "Vai trò quan trọng của tín dụng đối với sự phát triển của nền kinh tế là gì?",
+                        options: [
+                            "Tập trung nguồn vốn nhàn rỗi trong xã hội để phân bổ cho đầu tư sản xuất kinh doanh, thúc đẩy tăng trưởng kinh tế.",
+                            "Thay thế hoàn toàn nguồn thu từ thuế của Ngân sách nhà nước.",
+                            "Xóa bỏ mọi rủi ro thua lỗ cho các doanh nghiệp mới khởi nghiệp.",
+                            "Làm giảm lượng tiền lưu thông để ngăn chặn người dân mua sắm."
+                        ],
+                        answer: 0,
+                        explanation: "Tín dụng đóng vai trò là 'bà đỡ' dẫn vốn từ nơi thừa (nhàn rỗi) sang nơi thiếu (sản xuất, tiêu dùng), nâng cao hiệu quả sử dụng vốn toàn xã hội."
+                    },
+                    {
+                        id: "K35", topic: "Chủ đề 5: Các dịch vụ tín dụng",
+                        q: "Hình thức tín dụng nào dưới đây là quan hệ vay mượn vốn trực tiếp giữa ngân hàng thương mại với các tổ chức, cá nhân có nhu cầu về vốn?",
+                        options: [
+                            "Tín dụng ngân hàng.",
+                            "Tín dụng thương mại (mua bán chịu hàng hóa giữa các doanh nghiệp).",
+                            "Tín dụng nhà nước (phát hành trái phiếu Chính phủ).",
+                            "Tín dụng đen trái pháp luật."
+                        ],
+                        answer: 0,
+                        explanation: "Tín dụng ngân hàng là hình thức tín dụng phổ biến nhất hiện nay, trong đó ngân hàng đóng vai trò trung gian huy động tiền gửi và cho vay vốn bằng tiền."
+                    },
+                    {
+                        id: "K36", topic: "Chủ đề 5: Các dịch vụ tín dụng",
+                        q: "Công ty sản xuất bánh kẹo A giao hàng cho đại lí B và cho phép đại lí B thanh toán tiền hàng sau 60 ngày kể từ ngày nhận hàng. Quan hệ kinh tế này thuộc hình thức tín dụng nào?",
+                        options: [
+                            "Tín dụng thương mại.",
+                            "Tín dụng ngân hàng.",
+                            "Tín dụng nhà nước.",
+                            "Tín dụng tiêu dùng trả góp qua thẻ."
+                        ],
+                        answer: 0,
+                        explanation: "Tín dụng thương mại là quan hệ tín dụng giữa các doanh nghiệp trực tiếp sản xuất kinh doanh với nhau dưới hình thức mua bán chịu, trả chậm hàng hóa."
+                    },
+                    {
+                        id: "K37", topic: "Chủ đề 5: Lãi suất và Sử dụng dịch vụ tín dụng",
+                        q: "Khi sử dụng dịch vụ tín dụng (vay vốn ngân hàng hoặc sử dụng thẻ tín dụng), công dân cần tuân thủ nguyên tắc nào để giữ vững điểm tín dụng cá nhân tốt?",
+                        options: [
+                            "Tính toán kĩ khả năng trả nợ trước khi vay, sử dụng vốn đúng mục đích và thanh toán gốc, lãi đúng thời hạn cam kết.",
+                            "Vay tối đa hạn mức ở nhiều tổ chức tín dụng cùng lúc để chi tiêu cho các sở thích xa xỉ.",
+                            "Trì hoãn thanh toán nợ quá hạn để tận dụng vốn càng lâu càng tốt.",
+                            "Tìm đến các cơ sở cho vay nặng lãi ('tín dụng đen') để giải ngân nhanh không cần hợp đồng."
+                        ],
+                        answer: 0,
+                        explanation: "Vay có trách nhiệm và trả nợ đúng hạn giúp tránh phát sinh lãi phạt, nợ xấu (CIC) và bảo vệ an toàn tài chính cá nhân."
+                    },
+                    {
+                        id: "K38", topic: "Chủ đề 5: Lập kế hoạch tài chính cá nhân",
+                        q: "Kế hoạch tài chính cá nhân là bản kế hoạch thu chi giúp mỗi người quản lí tiền bạc hiệu quả nhằm đạt được mục tiêu tài chính của bản thân. Theo thời gian thực hiện, kế hoạch tài chính cá nhân gồm các loại nào?",
+                        options: [
+                            "Kế hoạch tài chính ngắn hạn (dưới 3 tháng), trung hạn (từ 3 đến 6 tháng) và dài hạn (từ 6 tháng trở lên).",
+                            "Chỉ có kế hoạch chi tiêu hằng ngày, không cần kế hoạch tiết kiệm dài hạn.",
+                            "Kế hoạch tài chính gia đình và kế hoạch ngân sách nhà nước.",
+                            "Kế hoạch đầu tư cổ phiếu và kế hoạch nộp thuế thu nhập."
+                        ],
+                        answer: 0,
+                        explanation: "Theo chương trình GDKT&PL 10, kế hoạch tài chính cá nhân chia theo mốc thời gian gồm: ngắn hạn (dưới 3 tháng), trung hạn (3–6 tháng) và dài hạn (từ 6 tháng trở lên)."
+                    },
+                    {
+                        id: "K39", topic: "Chủ đề 5: Lập kế hoạch tài chính cá nhân",
+                        q: "Khi lập kế hoạch tài chính cá nhân, bước đầu tiên cần thực hiện là gì?",
+                        options: [
+                            "Xác định mục tiêu tài chính và thời hạn thực hiện mục tiêu đó.",
+                            "Vay mượn tiền từ bạn bè để mua ngay món đồ yêu thích.",
+                            "Cắt giảm toàn bộ các khoản chi tiêu thiết yếu hằng ngày.",
+                            "Đầu tư toàn bộ tiền tiết kiệm vào các kênh rủi ro cao."
+                        ],
+                        answer: 0,
+                        explanation: "Quy trình lập kế hoạch tài chính cá nhân gồm 4 bước: (1) Xác định mục tiêu và thời hạn → (2) Theo dõi và kiểm soát thu chi hiện tại → (3) Thiết lập quy tắc thu chi (cân đối tiết kiệm, chi tiêu) → (4) Tuân thủ và điều chỉnh kế hoạch."
+                    },
+                    {
+                        id: "K40", topic: "Chủ đề 5: Lập kế hoạch tài chính cá nhân",
+                        q: "Bạn T là học sinh lớp 10 đặt mục tiêu tiết kiệm 1.500.000 đồng sau 5 tháng để mua một bộ sách tham khảo ôn thi. Mỗi tháng T có thu nhập từ tiền thưởng học tập và phụ giúp gia đình là 500.000 đồng. Cách phân bổ nào sau đây thể hiện kĩ năng quản lí tài chính cá nhân hợp lí nhất?",
+                        options: [
+                            "Trích ngay 300.000 đồng/tháng vào quỹ tiết kiệm mục tiêu ngay khi nhận tiền, 200.000 đồng còn lại chi tiêu tiết kiệm cho các nhu cầu thiết yếu.",
+                            "Chi tiêu thoải mái hết 500.000 đồng mỗi tháng, nếu cuối tháng còn dư mới bỏ ống tiết kiệm.",
+                            "Dùng toàn bộ 500.000 đồng/tháng để mua đồ ăn vặt và trò chơi điện tử trong 4 tháng đầu, tháng cuối nhịn ăn để tiết kiệm.",
+                            "Vay tiền bạn bè mua sách trước rồi mỗi tháng trả dần kèm lãi suất cao."
+                        ],
+                        answer: 0,
+                        explanation: "Nguyên tắc 'trả cho mình trước' (trích khoản tiết kiệm cố định 300.000đ/tháng × 5 tháng = 1.500.000đ ngay khi có thu nhập) giúp đảm bảo hoàn thành mục tiêu tài chính đúng hạn."
+                    }
+                ]
+            },
+
+            // ---------------------------------------------------------------------
+            // MÔN 3: LỊCH SỬ 10 (40 câu trích chuẩn từ file de-cuong-thi-hki-su-10.pdf)
             // ---------------------------------------------------------------------
             history: {
                 title: "Lịch Sử 10 - Ôn Tập Cuối Kì 1",
@@ -2716,7 +3796,7 @@
             }
         };
 
-        // Fix minor phonetic detail on E4 to ensure 100% academic precision
+        // Fix minor phonetic detail on E4 and exact math value on M14/M31 to ensure 100% academic precision
         EXAM_DATA.english.questions[3] = {
             id: "E4", topic: "Pronunciation (Ngữ âm nâng cao)",
             q: "Choose the word whose underlined part differs from the other three in pronunciation: perform<u>ed</u>, compos<u>ed</u>, releas<u>ed</u>, arrang<u>ed</u>",
@@ -2729,6 +3809,13 @@
             answer: 2,
             explanation: "Quy tắc phát âm đuôi -ed: 'released' kết thúc bằng âm vô thanh /s/ (/rɪˈliːs/) nên -ed phát âm là /t/. Ba từ còn lại kết thúc bằng âm hữu thanh ('performed' /m/, 'composed' /z/, 'arranged' /dʒ/) nên -ed đều phát âm là /d/."
         };
+
+        EXAM_DATA.math.questions[13].options[0] = "155.";
+        EXAM_DATA.math.questions[13].explanation = "Miền nghiệm là đa giác có các đỉnh O(0; 0), A(1; 0), B(4; 3), C(2; 4), D(0; 4). Tính giá trị F(x; y) = 20x + 25y tại các đỉnh: F(0;0) = 0; F(1;0) = 20; F(4;3) = 20(4) + 25(3) = 155; F(2;4) = 140; F(0;4) = 100. Vậy giá trị lớn nhất bằng 155.";
+
+        EXAM_DATA.math.questions[30].options[0] = "C(−4; 5).";
+        EXAM_DATA.math.questions[30].options[3] = "C(−2; −3).";
+        EXAM_DATA.math.questions[30].explanation = "Vì M, N, P lần lượt là trung điểm của BC, CA, AB nên tứ giác MCNP là hình bình hành ⇒ vectơ CN = vectơ PM. Ta có vectơ PM = (1 − 0; 2 − 6) = (1; −4) ⇒ x_C = x_N − 1 = −3 − 1 = −4; y_C = y_N − (−4) = 1 + 4 = 5 ⇒ C(−4; 5).";
 
         // =========================================================================
         // 2. STATE MANAGEMENT (QUẢN LÝ TRẠNG THÁI ỨNG DỤNG & PROCTORING)
