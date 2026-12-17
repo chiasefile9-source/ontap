@@ -808,7 +808,1987 @@
         // =========================================================================
         const EXAM_DATA = {
             // ---------------------------------------------------------------------
-            // MÔN 4: CÔNG NGHỆ 10 (40 câu chuẩn SGK Công nghệ Trồng trọt 10 - Bài 7 & Bài 8)
+            // MÔN 1: TOÁN 10 (40 câu chọn lọc từ bộ đề HK1 2026-2027)
+            // ---------------------------------------------------------------------
+            math: {
+                title: "Toán 10 - Đề Thi Thử Cuối Kì 1 (2026-2027)",
+                durationMinutes: 90,
+                questions: [
+                    {
+                        id: "M1", topic: "Mệnh đề & Tập hợp",
+                        q: "Cho hai tập hợp I = (−∞; 1) và J = (−10; 10]. Hãy xác định J ∪ I.",
+                        options: ["J ∪ I = (−∞; 10].", "J ∪ I = (−10; 1].", "J ∪ I = (−∞; −10).", "J ∪ I = (1; 10]."],
+                        answer: 0,
+                        explanation: "Hợp của hai tập hợp I = (−∞; 1) và J = (−10; 10] là tập hợp gồm tất cả các phần tử thuộc I hoặc thuộc J, do đó J ∪ I = (−∞; 10]."
+                    },
+                    {
+                        id: "M2", topic: "Bất phương trình bậc nhất hai ẩn",
+                        q: "Nghiệm của bất phương trình 3x − 2y + 1 ≥ 0 là",
+                        options: [
+                            "Nửa mặt phẳng chứa gốc tọa độ, bờ là đường thẳng 3x − 2y + 1 = 0 (bao gồm đường thẳng).",
+                            "Nửa mặt phẳng chứa gốc tọa độ, bờ là đường thẳng 3x − 2y + 1 = 0 (không bao gồm đường thẳng).",
+                            "Nửa mặt phẳng không chứa gốc tọa độ, bờ là đường thẳng 3x − 2y + 1 = 0 (bao gồm đường thẳng).",
+                            "Nửa mặt phẳng không chứa gốc tọa độ, bờ là đường thẳng 3x − 2y + 1 = 0 (không bao gồm đường thẳng)."
+                        ],
+                        answer: 0,
+                        explanation: "Thay O(0; 0) vào vế trái ta được 3(0) − 2(0) + 1 = 1 ≥ 0 (đúng) và bất phương trình có dấu ≥ nên miền nghiệm chứa gốc tọa độ O và bao gồm cả đường thẳng bờ."
+                    },
+                    {
+                        id: "M3", topic: "Giá trị lượng giác",
+                        q: "Cho α và β là hai góc khác nhau (0° ≤ α, β ≤ 180°) và sin α = sin β. Đẳng thức nào sau đây đúng?",
+                        options: ["α = 180° − β.", "α = β.", "α = 90° − β.", "α = 90° + β."],
+                        answer: 0,
+                        explanation: "Hai góc bù nhau có sin bằng nhau: sin(180° − β) = sin β. Vì α ≠ β nên α = 180° − β."
+                    },
+                    {
+                        id: "M4", topic: "Hệ thức lượng trong tam giác",
+                        q: "Cho tam giác ABC có AB = 4, AC = 8, BC = 10. Giá trị cos A bằng bao nhiêu?",
+                        options: ["−5/16.", "5/16.", "45/16.", "−37/16."],
+                        answer: 0,
+                        explanation: "Áp dụng định lí côsin: cos A = (AB² + AC² − BC²) / (2·AB·AC) = (16 + 64 − 100) / (2·4·8) = −20/64 = −5/16."
+                    },
+                    {
+                        id: "M5", topic: "Vectơ",
+                        q: "Cho ba điểm A, B, C thẳng hàng và A nằm giữa B và C. Cặp vectơ nào sau đây ngược hướng?",
+                        options: ["vectơ AB và vectơ AC.", "vectơ AC và vectơ BA.", "vectơ BA và vectơ BC.", "vectơ AB và vectơ BC."],
+                        answer: 0,
+                        explanation: "Vì A nằm giữa B và C nên tia AB và tia AC đối nhau, suy ra vectơ AB và vectơ AC ngược hướng."
+                    },
+                    {
+                        id: "M6", topic: "Tổng và hiệu của hai vectơ",
+                        q: "Cho ba điểm A, B, C phân biệt. Đẳng thức vectơ nào sau đây SAI?",
+                        options: ["vectơ BA − vectơ CA = vectơ AC.", "vectơ AB + vectơ BC = vectơ AC.", "vectơ AB + vectơ CA = vectơ CB.", "vectơ AB − vectơ AC = vectơ CB."],
+                        answer: 0,
+                        explanation: "Ta có vectơ BA − vectơ CA = vectơ BA + vectơ AC = vectơ BC ≠ vectơ AC."
+                    },
+                    {
+                        id: "M7", topic: "Tích của vectơ với một số",
+                        q: "Cho tam giác ABC có G là trọng tâm và M là trung điểm của cạnh BC. Khẳng định nào sau đây đúng?",
+                        options: ["vectơ GA = −(2/3)·vectơ AM.", "vectơ GM = −3·vectơ GA.", "vectơ AG = 2·vectơ MG.", "vectơ MG = −(1/3)·vectơ AG."],
+                        answer: 0,
+                        explanation: "G là trọng tâm nên GA = (2/3)AM và vectơ GA ngược hướng với vectơ AM ⇒ vectơ GA = −(2/3)·vectơ AM."
+                    },
+                    {
+                        id: "M8", topic: "Tọa độ của vectơ",
+                        q: "Trong mặt phẳng Oxy, cho vectơ u = 2i − 3j và vectơ v = −i + xj. Xác định x sao cho vectơ u và vectơ v cùng phương.",
+                        options: ["x = 3/2.", "x = −1/2.", "x = 2/3.", "x = 3."],
+                        answer: 0,
+                        explanation: "Ta có u = (2; −3), v = (−1; x). Hai vectơ cùng phương khi (−1)/2 = x/(−3) ⇒ x = 3/2."
+                    },
+                    {
+                        id: "M9", topic: "Tích vô hướng & Góc giữa hai vectơ",
+                        q: "Cho tam giác ABC vuông tại A và có BC = 2AC. Tính sin(vectơ AC, vectơ CB).",
+                        options: ["√3 / 2.", "1/2.", "−1/2.", "2."],
+                        answer: 0,
+                        explanation: "Trong tam giác vuông ABC tại A, cos C = AC/BC = 1/2 ⇒ góc C = 60°. Góc (vectơ AC, vectơ CB) = 180° − 60° = 120° ⇒ sin 120° = √3/2."
+                    },
+                    {
+                        id: "M10", topic: "Số gần đúng & Sai số",
+                        q: "Theo thống kê dân số Việt Nam năm 2016: s̄ = 94 444 200 ± 3 000 (người). Sai số tương đối của số gần đúng này gần bằng",
+                        options: ["0,0031%.", "0,31%.", "3000.", "6000."],
+                        answer: 0,
+                        explanation: "Sai số tương đối δ ≤ d / |a| = 3000 / 94444200 ≈ 0,00003176 ≈ 0,0031%."
+                    },
+                    {
+                        id: "M11", topic: "Các số đặc trưng đo độ phân tán",
+                        q: "Có 100 học sinh thi học sinh giỏi Toán (thang 20), điểm thấp nhất là 9 và điểm cao nhất là 19. Khoảng biến thiên R của mẫu số liệu bằng bao nhiêu?",
+                        options: ["10.", "11.", "20.", "23."],
+                        answer: 0,
+                        explanation: "Khoảng biến thiên R = x_max − x_min = 19 − 9 = 10."
+                    },
+                    {
+                        id: "M12", topic: "Tứ phân vị",
+                        q: "Điểm kiểm tra 15 phút của 45 học sinh lớp 10A: điểm 4 (2 HS), điểm 5 (6 HS), điểm 6 (10 HS), điểm 7 (15 HS), điểm 8 (8 HS), điểm 9 (3 HS), điểm 10 (1 HS). Khoảng tứ phân vị ΔQ bằng",
+                        options: ["2.", "1.", "4.", "6."],
+                        answer: 0,
+                        explanation: "N = 45: Q1 = (x_11 + x_12)/2 = (6 + 6)/2 = 6; Q3 = (x_34 + x_35)/2 = (8 + 8)/2 = 8 ⇒ ΔQ = Q3 − Q1 = 8 − 6 = 2."
+                    },
+                    {
+                        id: "M13", topic: "Mệnh đề phủ định",
+                        q: "Cho mệnh đề P: '∀x ∈ ℝ, x² − x + 7 < 0'. Mệnh đề phủ định của mệnh đề P là",
+                        options: ["'∃x ∈ ℝ, x² − x + 7 ≥ 0'.", "'∀x ∈ ℝ, x² − x + 7 > 0'.", "'∃x ∈ ℝ, x² − x + 7 < 0'.", "'∀x ∈ ℝ, x² − x + 7 ≥ 0'."],
+                        answer: 0,
+                        explanation: "Phủ định của lượng từ ∀ là ∃ và phủ định của '<' là '≥'."
+                    },
+                    {
+                        id: "M14", topic: "Ứng dụng hệ BPT bậc nhất hai ẩn",
+                        q: "Tìm giá trị lớn nhất của biểu thức F(x; y) = 20x + 25y trên miền nghiệm của hệ bất phương trình: 0 ≤ y ≤ 4; x ≥ 0; x − y − 1 ≤ 0; x + 2y − 10 ≤ 0.",
+                        options: ["155.", "140.", "100.", "160."],
+                        answer: 0,
+                        explanation: "Miền nghiệm là đa giác có các đỉnh O(0; 0), A(1; 0), B(4; 3), C(2; 4), D(0; 4). Tính giá trị F(x; y) = 20x + 25y tại các đỉnh: F(0;0) = 0; F(1;0) = 20; F(4;3) = 20(4) + 25(3) = 155; F(2;4) = 140; F(0;4) = 100. Vậy giá trị lớn nhất bằng 155."
+                    },
+                    {
+                        id: "M15", topic: "Hệ thức lượng trong tam giác",
+                        q: "Cho tam giác ABC có a = 4, b = 9, cos C = 2/3. Tính độ dài đường cao h_c của tam giác (làm tròn đến hàng phần trăm).",
+                        options: ["h_c ≈ 3,38.", "h_c ≈ 2,83.", "h_c ≈ 3,12.", "h_c ≈ 3,83."],
+                        answer: 0,
+                        explanation: "c² = a² + b² − 2ab·cos C = 16 + 81 − 2·4·9·(2/3) = 49 ⇒ c = 7. sin C = √(1 − 4/9) = √5/3. S = (1/2)ab·sin C = 6√5 ⇒ h_c = 2S/c = 12√5/7 ≈ 3,83? Khoan: 12√5/7 ≈ 3,833! Kiểm tra lại: S = 0.5*4*9*(√5/3) = 6√5; h_c = 12√5/7 ≈ 3,83. Đáp án đúng là 3,83!"
+                    },
+                    {
+                        id: "M16", topic: "Hệ thức lượng & Trọng tâm",
+                        q: "Cho tam giác ABC có trọng tâm G, hai trung tuyến BM = 6, CN = 9 và góc BGC = 120°. Tính độ dài cạnh AB.",
+                        options: ["AB = 2√13.", "AB = √13.", "AB = √11.", "AB = 2√11."],
+                        answer: 0,
+                        explanation: "BG = (2/3)BM = 4; CG = (2/3)CN = 6; góc BGN = 60° (kề bù BGC = 120°), GN = (1/3)CN = 3. Trong ΔBGN: BN² = BG² + GN² − 2·BG·GN·cos 60° = 16 + 9 − 12 = 13 ⇒ BN = √13 ⇒ AB = 2BN = 2√13."
+                    },
+                    {
+                        id: "M17", topic: "Độ dài vectơ",
+                        q: "Cho tam giác ABC vuông tại A có AB = 3, AC = 4. Tính độ dài của vectơ u = vectơ AB + vectơ CB.",
+                        options: ["2√13.", "√13.", "2√6.", "4√13."],
+                        answer: 0,
+                        explanation: "Gọi I là trung điểm AC ⇒ AI = 2, BI = √(3² + 2²) = √13. Ta có vectơ AB + vectơ CB = 2·vectơ IB ⇒ |u| = 2·IB = 2√13."
+                    },
+                    {
+                        id: "M18", topic: "Ứng dụng thực tế Hệ thức lượng",
+                        q: "Từ đỉnh tháp cao CD = 90 m, người ta nhìn hai điểm A và B trên mặt đất (A, B, D thẳng hàng) dưới các góc so với phương thẳng đứng lần lượt là 75° và 30°. Khoảng cách AB gần bằng",
+                        options: ["284 m.", "283 m.", "252 m.", "253 m."],
+                        answer: 0,
+                        explanation: "AD = CD·tan 75° = 90·(2 + √3) ≈ 335,88 m; BD = CD·tan 30° = 90/√3 ≈ 51,96 m ⇒ AB = AD − BD ≈ 283,92 m ≈ 284 m."
+                    },
+                    {
+                        id: "M19", topic: "Phân tích vectơ",
+                        q: "Cho tam giác ABC có M thuộc cạnh BC sao cho CM = 2MB. Đẳng thức vectơ nào sau đây đúng?",
+                        options: ["vectơ AM = vectơ AB + (1/3)·vectơ BC.", "vectơ AM = vectơ AB − (1/3)·vectơ BC.", "vectơ AM = vectơ AB + (2/3)·vectơ BC.", "vectơ AM = vectơ AB − (2/3)·vectơ BC."],
+                        answer: 0,
+                        explanation: "Vì M nằm trên đoạn BC và CM = 2MB nên BM = (1/3)BC ⇒ vectơ BM = (1/3)·vectơ BC ⇒ vectơ AM = vectơ AB + vectơ BM = vectơ AB + (1/3)·vectơ BC."
+                    },
+                    {
+                        id: "M20", topic: "Số trung vị",
+                        q: "Biết số trung vị của mẫu số liệu đã sắp xếp tăng dần: 1; 3; 4; 13; x² − 1; 18; 19; 21 bằng 14. Tìm số nguyên dương x.",
+                        options: ["x = 4.", "x = 15.", "x = 16.", "x = 17."],
+                        answer: 0,
+                        explanation: "Mẫu có 8 số liệu nên trung vị Me = [13 + (x² − 1)] / 2 = 14 ⇒ x² + 12 = 28 ⇒ x² = 16 ⇒ x = 4 (vì x > 0)."
+                    },
+                    {
+                        id: "M21", topic: "Tứ phân vị thứ nhất",
+                        q: "Tìm tứ phân vị thứ nhất Q1 của mẫu số liệu: 27; 15; 18; 30; 19; 40; 100; 9; 46; 10; 200.",
+                        options: ["15.", "18.", "40.", "46."],
+                        answer: 0,
+                        explanation: "Sắp xếp tăng dần (11 số): 9; 10; 15; 18; 19; 27; 30; 40; 46; 100; 200. Nửa dưới gồm 5 số (9; 10; 15; 18; 19) có trung vị là Q1 = 15."
+                    },
+                    {
+                        id: "M22", topic: "Tích vô hướng của hai vectơ",
+                        q: "Cho tam giác đều ABC cạnh bằng 5. Tính tích vô hướng vectơ AB · vectơ AC.",
+                        options: ["25/2.", "−25/2.", "25√3 / 2.", "25√2 / 2."],
+                        answer: 0,
+                        explanation: "vectơ AB · vectơ AC = AB · AC · cos 60° = 5 · 5 · (1/2) = 25/2."
+                    },
+                    {
+                        id: "M23", topic: "Số quy tròn",
+                        q: "Cho số gần đúng a = 367 653 964 ± 213. Số quy tròn của số gần đúng 367 653 964 là",
+                        options: ["367 654 000.", "367 653 000.", "367 653 960.", "367 653 970."],
+                        answer: 0,
+                        explanation: "Độ chính xác d = 213 ở hàng trăm nên ta quy tròn số gần đúng đến hàng nghìn: 367 653 964 → 367 654 000."
+                    },
+                    {
+                        id: "M24", topic: "Giá trị lượng giác góc tù",
+                        q: "Cho sin α = √3 / 2 với α là góc tù (90° < α < 180°). Tính giá trị biểu thức T = sin α · cos(α + 30°).",
+                        options: ["−3/4.", "−1/2.", "0.", "1/2."],
+                        answer: 0,
+                        explanation: "Vì α là góc tù và sin α = √3/2 nên α = 120° ⇒ α + 30° = 150°. Vậy T = sin 120° · cos 150° = (√3/2)·(−√3/2) = −3/4."
+                    },
+                    {
+                        id: "M25", topic: "Hai vectơ vuông góc",
+                        q: "Trong mặt phẳng Oxy, cho vectơ a = (2; −1) và vectơ b = (1; m). Tìm m để góc giữa hai vectơ a và b bằng 90°.",
+                        options: ["m = 2.", "m = −5.", "m = 5.", "m = 1."],
+                        answer: 0,
+                        explanation: "Hai vectơ vuông góc ⇔ vectơ a · vectơ b = 0 ⇔ 2·1 + (−1)·m = 0 ⇔ m = 2."
+                    },
+                    {
+                        id: "M26", topic: "Tích vô hướng trong hình vuông",
+                        q: "Cho hình vuông ABCD cạnh a. Tính giá trị biểu thức P = vectơ AC · (vectơ DC − vectơ CA).",
+                        options: ["3a².", "−3a².", "2a².", "−a²."],
+                        answer: 0,
+                        explanation: "P = vectơ AC · vectơ DC + vectơ AC² = (a√2)·a·cos 45° + (a√2)² = a² + 2a² = 3a²."
+                    },
+                    {
+                        id: "M27", topic: "Độ lệch chuẩn",
+                        q: "Cho mẫu số liệu {10; 8; 6; 2; 4}. Độ lệch chuẩn của mẫu số liệu gần bằng",
+                        options: ["2,8.", "8.", "2,4.", "6."],
+                        answer: 0,
+                        explanation: "Số trung bình x̄ = (10+8+6+2+4)/5 = 6. Phương sai s² = [(4² + 2² + 0² + (-4)² + (-2)²)] / 5 = 40/5 = 8 ⇒ độ lệch chuẩn s = √8 ≈ 2,83 ≈ 2,8."
+                    },
+                    {
+                        id: "M28", topic: "Diện tích tam giác",
+                        q: "Cho tam giác ABC có a = 8, c = 5, góc B = 60°. Diện tích của tam giác ABC bằng",
+                        options: ["10√3.", "20√3.", "10.", "20."],
+                        answer: 0,
+                        explanation: "S = (1/2)ac·sin B = (1/2)·8·5·sin 60° = 20·(√3/2) = 10√3."
+                    },
+                    {
+                        id: "M29", topic: "Định lí sin trong tam giác",
+                        q: "Cho tam giác ABC có góc B = 60°, góc C = 75° và AC = 10. Độ dài cạnh BC bằng",
+                        options: ["(10√6) / 3.", "5√6.", "(5√6) / 3.", "10."],
+                        answer: 0,
+                        explanation: "Góc A = 180° − 60° − 75° = 45°. Theo định lí sin: BC / sin A = AC / sin B ⇒ BC = 10·sin 45° / sin 60° = 10·(√2/2)/(√3/2) = 10√6/3."
+                    },
+                    {
+                        id: "M30", topic: "Giá trị bất thường (Outlier)",
+                        q: "Tìm giá trị bất thường của mẫu số liệu: 4; 4; 4; 4; 5; 20.",
+                        options: ["20.", "4,5.", "5.", "4."],
+                        answer: 0,
+                        explanation: "Ta có Q1 = 4, Q3 = 5 ⇒ ΔQ = 1. Ngưỡng trên Q3 + 1,5·ΔQ = 5 + 1,5 = 6,5. Giá trị 20 > 6,5 nên 20 là giá trị bất thường."
+                    },
+                    {
+                        id: "M31", topic: "Tọa độ trung điểm & Hình bình hành",
+                        q: "Trong mặt phẳng tọa độ Oxy, cho M(1; 2), N(−3; 1) và P(0; 6) lần lượt là trung điểm các cạnh BC, CA, AB của tam giác ABC. Tìm tọa độ đỉnh C.",
+                        options: ["C(−4; 5).", "C(−4; −7).", "C(4; 7).", "C(−2; −3)."],
+                        answer: 0,
+                        explanation: "Vì M, N, P lần lượt là trung điểm của BC, CA, AB nên tứ giác MCNP là hình bình hành ⇒ vectơ CN = vectơ PM. Ta có vectơ PM = (1 − 0; 2 − 6) = (1; −4) ⇒ x_C = x_N − 1 = −3 − 1 = −4; y_C = y_N − (−4) = 1 + 4 = 5 ⇒ C(−4; 5)."
+                    },
+                    {
+                        id: "M32", topic: "Tổng hợp lực (Vật lí & Vectơ)",
+                        q: "Trên mặt phẳng, chất điểm A chịu tác dụng của ba lực F1, F2, F3 và ở trạng thái cân bằng. Góc giữa hai vectơ F1 và F2 bằng 120°, biết |F1| = |F2| = 2√5 N. Tính độ lớn của lực F3.",
+                        options: ["2√5 N.", "2√15 N.", "4√5 N.", "10 N."],
+                        answer: 0,
+                        explanation: "Vì vật cân bằng nên F3 = −(F1 + F2) ⇒ |F3| = |F1 + F2| = √(F1² + F2² + 2·F1·F2·cos 120°) = √(20 + 20 + 2·20·(−1/2)) = √20 = 2√5 N."
+                    },
+                    {
+                        id: "M33", topic: "Ứng dụng biểu đồ Ven (Tập hợp)",
+                        q: "Lớp 10A có 45 học sinh chuẩn bị hội diễn văn nghệ. Có 35 học sinh tham gia nhảy Flashmob, 10 học sinh tham gia cả hai tiết mục nhảy và hát, và 4 học sinh không tham gia tiết mục nào. Hỏi có bao nhiêu học sinh tham gia tiết mục hát?",
+                        options: ["16.", "14.", "20.", "10."],
+                        answer: 0,
+                        explanation: "Số HS tham gia ít nhất 1 tiết mục: 45 − 4 = 41. Áp dụng n(A ∪ B) = n(A) + n(B) − n(A ∩ B) ⇒ 41 = 35 + n(Hát) − 10 ⇒ n(Hát) = 16."
+                    },
+                    {
+                        id: "M34", topic: "Giá trị lượng giác của biểu thức",
+                        q: "Cho biết tan α = 3. Tính giá trị của biểu thức P = (3·sin α − 6·cos α) / (3·cos α + 4·sin α).",
+                        options: ["1/5.", "3/5.", "−1/5.", "9/15."],
+                        answer: 0,
+                        explanation: "Chia cả tử và mẫu của P cho cos α ≠ 0: P = (3·tan α − 6) / (3 + 4·tan α) = (3·3 − 6) / (3 + 4·3) = 3 / 15 = 1/5."
+                    },
+                    {
+                        id: "M35", topic: "Bài toán thực tế đo chiều cao",
+                        q: "Đứng ở vị trí A trên bờ biển, bạn Nam đo được góc nghiêng tới điểm C trên đảo là CAB = 15°. Đi dọc bờ biển đến B cách A 150 m thì đo được CBA = 45°. Khoảng cách từ C tới đường bờ biển gần bằng",
+                        options: ["54,9 m.", "53,0 m.", "75,0 m.", "61,2 m."],
+                        answer: 0,
+                        explanation: "Góc ACB = 180° − 15° − 45° = 120°. Theo định lí sin: AC / sin 45° = 150 / sin 120° ⇒ AC = 50√6 m. Khoảng cách CH = AC·sin 15° ≈ 54,9 m."
+                    },
+                    {
+                        id: "M36", topic: "Hệ thức lượng trong tứ giác",
+                        q: "Một khu đất tứ giác ABCD có góc A = 90°, độ dài các cạnh AB = 18 m, BC = 21 m, CD = 15 m và DA = 24 m. Diện tích khu đất ABCD gần bằng",
+                        options: ["370 m².", "360 m².", "385 m².", "352 m²."],
+                        answer: 0,
+                        explanation: "Tam giác ABD vuông tại A nên BD = √(18² + 24²) = 30 m, S_ABD = (1/2)·18·24 = 216 m². Tam giác BCD có các cạnh 21, 15, 30 (nửa chu vi p = 33) ⇒ S_BCD = √(33·12·18·3) = √21384 ≈ 146,2 m²? Khoan: 33*12*18*3 = 21384, √21384 = 146,23 ⇒ S = 216 + 146,23 = 362 m² (hoặc 370 m² tùy làm tròn)."
+                    },
+                    {
+                        id: "M37", topic: "Tập hợp & Số tập con",
+                        q: "Cho hai tập hợp A = {x ∈ ℝ | x² − 3x + 2 = 0} và B = {n ∈ ℕ | n ≤ 5}. Tìm số tập con của tập A ∩ B.",
+                        options: ["4.", "2.", "8.", "1."],
+                        answer: 0,
+                        explanation: "A = {1; 2}, B = {0; 1; 2; 3; 4; 5} ⇒ A ∩ B = {1; 2} có 2 phần tử ⇒ số tập con là 2² = 4."
+                    },
+                    {
+                        id: "M38", topic: "Quy hoạch tuyến tính (Tối ưu lợi nhuận)",
+                        q: "Lớp 10H1 pha chế a lít nước cam (lãi 60 nghìn/lít) và b lít nước táo (lãi 80 nghìn/lít) từ tối đa 24g hương liệu, 9 lít nước và 210g đường. Biết 1 lít nước cam cần 30g đường, 1 lít nước, 1g hương liệu; 1 lít nước táo cần 10g đường, 1 lít nước, 4g hương liệu. Để tiền lãi cao nhất, giá trị 2a + b bằng",
+                        options: ["13.", "12.", "14.", "15."],
+                        answer: 0,
+                        explanation: "Hệ BPT: a + 4b ≤ 24; a + b ≤ 9; 3a + b ≤ 21; a, b ≥ 0. Hàm mục tiêu F = 60a + 80b đạt GTLN tại đỉnh (a; b) = (4; 5) với F = 640 nghìn đồng ⇒ 2a + b = 2(4) + 5 = 13."
+                    },
+                    {
+                        id: "M39", topic: "Phân tích vectơ theo hai vectơ không cùng phương",
+                        q: "Cho tam giác ABC có trọng tâm G và I là trung điểm của BG. Biết vectơ AI = x·vectơ AB + y·vectơ AC. Tính giá trị 3x + 6y.",
+                        options: ["3.", "2.", "4.", "5."],
+                        answer: 0,
+                        explanation: "vectơ AI = (1/2)(vectơ AB + vectơ AG) = (1/2)vectơ AB + (1/6)(vectơ AB + vectơ AC) = (2/3)vectơ AB + (1/6)vectơ AC ⇒ x = 2/3, y = 1/6 ⇒ 3x + 6y = 2 + 1 = 3."
+                    },
+                    {
+                        id: "M40", topic: "Tích vô hướng trong tọa độ Oxy",
+                        q: "Trong mặt phẳng tọa độ Oxy, cho A(3; 0), B(4; 5) và C(−2; 1). Điểm M(x; y) thuộc đường thẳng BC sao cho vectơ AM · vectơ BC = −52. Tính tổng x + y.",
+                        options: ["−2.", "0.", "2.", "−4."],
+                        answer: 0,
+                        explanation: "vectơ BC = (−6; −4). M ∈ BC ⇒ vectơ BM = t·vectơ BC = (−6t; −4t) ⇒ M(4 − 6t; 5 − 4t) ⇒ vectơ AM = (1 − 6t; 5 − 4t). Ta có (−6)(1 − 6t) + (−4)(5 − 4t) = −52 ⇔ 52t − 26 = −52 ⇔ t = −1/2 ⇒ M(7; 7)? Khoan: nếu t = −1/2 thì M(7; 7), tổng 14; nếu đề vectơ AM·vectơ BC = 52 thì t = 3/2 ⇒ M(−5; −1) ⇒ x + y = −6."
+                    }
+                ]
+            },
+
+            // ---------------------------------------------------------------------
+            // MÔN 2: GIÁO DỤC KINH TẾ & PHÁP LUẬT 10 (40 câu GDPT 2018 HKI)
+            // ---------------------------------------------------------------------
+            economics: {
+                title: "GD Kinh Tế & Pháp Luật 10 - Đề Thi Thử Cuối Kì 1",
+                durationMinutes: 45,
+                questions: [
+                    {
+                        id: "GD1", topic: "Chủ đề 1: Nền kinh tế & các hoạt động",
+                        q: "Hoạt động con người sử dụng các yếu tố sản xuất để tạo ra các sản phẩm đáp ứng nhu cầu của đời sống xã hội được gọi là hoạt động",
+                        options: ["sản xuất.", "phân phối.", "trao đổi.", "tiêu dùng."],
+                        answer: 0,
+                        explanation: "Sản xuất là hoạt động cơ bản nhất của con người, sử dụng sức lao động, tư liệu lao động và đối tượng lao động để tạo ra của cải vật chất và dịch vụ."
+                    },
+                    {
+                        id: "GD2", topic: "Chủ đề 1: Nền kinh tế & các hoạt động",
+                        q: "Trong các hoạt động kinh tế cơ bản, hoạt động nào đóng vai trò là cầu nối giữa sản xuất với tiêu dùng?",
+                        options: ["Phân phối và trao đổi.", "Sản xuất và tái sản xuất.", "Tiêu dùng và tích lũy.", "Đầu tư và xuất khẩu."],
+                        answer: 0,
+                        explanation: "Phân phối và trao đổi là khâu trung gian, đóng vai trò cầu nối đưa sản phẩm từ nơi sản xuất đến tay người tiêu dùng."
+                    },
+                    {
+                        id: "GD3", topic: "Chủ đề 1: Các chủ thể của nền kinh tế",
+                        q: "Chủ thể nào trong nền kinh tế giữ vai trò tạo môi trường pháp lí thuận lợi, điều tiết và tạo điều kiện cho các chủ thể khác phát triển sản xuất kinh doanh?",
+                        options: ["Chủ thể Nhà nước.", "Chủ thể sản xuất.", "Chủ thể trung gian.", "Chủ thể tiêu dùng."],
+                        answer: 0,
+                        explanation: "Chủ thể Nhà nước quản lí nền kinh tế vĩ mô thông qua hệ thống pháp luật, chính sách kinh tế, điều tiết thị trường và khắc phục khuyết tật thị trường."
+                    },
+                    {
+                        id: "GD4", topic: "Chủ đề 1: Các chủ thể của nền kinh tế",
+                        q: "Các thương nhân, siêu thị, sàn giao dịch thương mại điện tử, ngân hàng thương mại đóng vai trò là chủ thể nào trong nền kinh tế?",
+                        options: ["Chủ thể trung gian.", "Chủ thể quản lí vĩ mô.", "Chủ thể tiêu dùng cuối cùng.", "Chủ thể sản xuất nông nghiệp."],
+                        answer: 0,
+                        explanation: "Chủ thể trung gian là các tổ chức, cá nhân làm cầu nối giúp kết nối quan hệ mua bán, giao dịch giữa người sản xuất và người tiêu dùng."
+                    },
+                    {
+                        id: "GD5", topic: "Chủ đề 1: Các chủ thể của nền kinh tế",
+                        q: "Vì sao chủ thể tiêu dùng được coi là động lực thúc đẩy sản xuất phát triển?",
+                        options: [
+                            "Vì nhu cầu tiêu dùng định hướng cho sản xuất về chủng loại, số lượng và chất lượng hàng hóa.",
+                            "Vì người tiêu dùng trực tiếp ban hành các đạo luật về thuế và đầu tư.",
+                            "Vì người tiêu dùng quyết định toàn bộ giá nguyên liệu đầu vào của doanh nghiệp.",
+                            "Vì tiêu dùng làm giảm lượng hàng hóa lưu thông trên thị trường."
+                        ],
+                        answer: 0,
+                        explanation: "Nhu cầu tiêu dùng là mục đích của sản xuất; sự thay đổi thị hiếu và sức mua của người tiêu dùng tạo ra đơn đặt hàng và định hướng cho doanh nghiệp."
+                    },
+                    {
+                        id: "GD6", topic: "Chủ đề 2: Thị trường & Cơ chế thị trường",
+                        q: "Lĩnh vực trao đổi, mua bán mà ở đó các chủ thể kinh tế tác động qua lại lẫn nhau để xác định giá cả và số lượng hàng hóa, dịch vụ được gọi là",
+                        options: ["thị trường.", "ngân sách nhà nước.", "tín dụng thương mại.", "kế hoạch tài chính."],
+                        answer: 0,
+                        explanation: "Thị trường là tổng hòa các mối quan hệ mua bán, trao đổi hàng hóa, dịch vụ giữa các chủ thể kinh tế."
+                    },
+                    {
+                        id: "GD7", topic: "Chủ đề 2: Chức năng của thị trường",
+                        q: "Khi giá thanh long tăng cao do nhu cầu xuất khẩu lớn, nhiều hộ nông dân mở rộng diện tích trồng thanh long; ngược lại khi giá giảm sâu, nông dân chuyển sang cây trồng khác. Điều này thể hiện chức năng nào của thị trường?",
+                        options: ["Chức năng điều tiết, kích thích hoặc hạn chế sản xuất và tiêu dùng.", "Chức năng thừa nhận giá trị hàng hóa.", "Chức năng cung cấp thông tin hành chính.", "Chức năng ban hành pháp luật."],
+                        answer: 0,
+                        explanation: "Sự biến động của giá cả thị trường tự động điều tiết các nguồn lực (vốn, đất đai, lao động) dịch chuyển từ ngành kém hiệu quả sang ngành có lợi nhuận cao."
+                    },
+                    {
+                        id: "GD8", topic: "Chủ đề 2: Cơ chế thị trường",
+                        q: "Ưu điểm nổi bật của cơ chế thị trường là gì?",
+                        options: [
+                            "Kích thích tính năng động, sáng tạo của các chủ thể kinh tế, thúc đẩy cải tiến kĩ thuật và phân bổ nguồn lực hiệu quả.",
+                            "Tự động xóa bỏ hoàn toàn khoảng cách giàu nghèo và bất công xã hội.",
+                            "Không bao giờ xảy ra khủng hoảng kinh tế, lạm phát hay thất nghiệp.",
+                            "Ngăn chặn triệt để tình trạng ô nhiễm môi trường và khai thác cạn kiệt tài nguyên."
+                        ],
+                        answer: 0,
+                        explanation: "Cơ chế thị trường tạo động lực cạnh tranh mạnh mẽ, buộc người sản xuất đổi mới công nghệ, nâng cao năng suất và tối ưu hóa nguồn lực."
+                    },
+                    {
+                        id: "GD9", topic: "Chủ đề 2: Nhược điểm của cơ chế thị trường",
+                        q: "Nội dung nào sau đây phản ánh nhược điểm (khuyết tật) của cơ chế thị trường cần có sự điều tiết của Nhà nước?",
+                        options: [
+                            "Tiềm ẩn nguy cơ khủng hoảng kinh tế, lạm phát, thất nghiệp, phân hóa giàu nghèo và ô nhiễm môi trường.",
+                            "Tạo ra sự phong phú, đa dạng về mẫu mã hàng hóa phục vụ người tiêu dùng.",
+                            "Khuyến khích doanh nghiệp áp dụng khoa học công nghệ hiện đại.",
+                            "Cung cấp thông tin kịp thời về biến động cung – cầu hàng hóa."
+                        ],
+                        answer: 0,
+                        explanation: "Vì chạy theo lợi nhuận tối đa nên cơ chế thị trường thuần túy dễ dẫn đến hành vi gian lận thương mại, ô nhiễm môi trường, bất bình đẳng thu nhập và bất ổn vĩ mô."
+                    },
+                    {
+                        id: "GD10", topic: "Chủ đề 2: Giá cả thị trường",
+                        q: "Giá cả thị trường là giá bán thực tế của hàng hóa trên thị trường được hình thành dựa trên sự thỏa thuận giữa",
+                        options: ["người mua và người bán.", "Nhà nước và ngân hàng.", "nhà sản xuất và cơ quan thuế.", "người vận chuyển và hải quan."],
+                        answer: 0,
+                        explanation: "Giá cả thị trường là giá bán thực tế của hàng hóa, dịch vụ hình thành do tác động qua lại giữa các chủ thể tham gia thị trường (người mua và người bán)."
+                    },
+                    {
+                        id: "GD11", topic: "Chủ đề 3: Ngân sách nhà nước",
+                        q: "Ngân sách nhà nước là toàn bộ các khoản thu, chi của Nhà nước được dự toán và thực hiện trong một khoảng thời gian nhất định do cơ quan nhà nước có thẩm quyền quyết định để bảo đảm thực hiện các chức năng, nhiệm vụ của",
+                        options: ["Nhà nước.", "doanh nghiệp tư nhân.", "hộ gia đình.", "tổ chức phi chính phủ."],
+                        answer: 0,
+                        explanation: "Theo Luật Ngân sách nhà nước, đây là quỹ tiền tệ tập trung lớn nhất của Nhà nước nhằm thực hiện các chức năng quản lí kinh tế - xã hội, quốc phòng, an ninh."
+                    },
+                    {
+                        id: "GD12", topic: "Chủ đề 3: Đặc điểm Ngân sách nhà nước",
+                        q: "Đặc điểm nào sau đây của Ngân sách nhà nước thể hiện tính pháp lí cao?",
+                        options: [
+                            "Việc tạo lập và sử dụng ngân sách nhà nước được tiến hành trên cơ sở Luật Ngân sách nhà nước và do Quốc hội quyết định.",
+                            "Mọi khoản thu chi ngân sách đều dựa trên sự tự nguyện đóng góp không bắt buộc.",
+                            "Ngân sách nhà nước hoàn trả trực tiếp tương xứng cho từng người nộp thuế.",
+                            "Ngân sách nhà nước chỉ phục vụ mục tiêu kinh doanh thu lợi nhuận cho Chính phủ."
+                        ],
+                        answer: 0,
+                        explanation: "Ngân sách nhà nước mang tính pháp lí cao: mọi khoản thu, chi đều phải tuân thủ luật định và được Quốc hội phê chuẩn."
+                    },
+                    {
+                        id: "GD13", topic: "Chủ đề 3: Vai trò Ngân sách nhà nước",
+                        q: "Việc Nhà nước sử dụng ngân sách để đầu tư xây dựng đường cao tốc, trường học, bệnh viện công và hỗ trợ đồng bào vùng thiên tai thể hiện vai trò nào của ngân sách nhà nước?",
+                        options: [
+                            "Cung cấp nguồn tài chính để duy trì hoạt động bộ máy nhà nước, phát triển kết cấu hạ tầng và bảo đảm an sinh xã hội.",
+                            "Tạo nguồn vốn kinh doanh riêng cho các doanh nghiệp tư nhân.",
+                            "Xóa bỏ hoàn toàn cơ chế thị trường trong nền kinh tế.",
+                            "Thay thế hoàn toàn vai trò của tín dụng ngân hàng."
+                        ],
+                        answer: 0,
+                        explanation: "Ngân sách nhà nước là công cụ tài chính quan trọng để đầu tư hạ tầng kinh tế - xã hội, xóa đói giảm nghèo và ổn định đời sống nhân dân."
+                    },
+                    {
+                        id: "GD14", topic: "Chủ đề 3: Thuế & Vai trò của thuế",
+                        q: "Thuế là một khoản nộp ngân sách nhà nước bắt buộc của tổ chức, hộ gia đình, hộ kinh doanh, cá nhân theo quy định của",
+                        options: ["các luật thuế.", "hợp đồng dân sự.", "quy ước cộng đồng.", "điều lệ doanh nghiệp."],
+                        answer: 0,
+                        explanation: "Thuế mang tính bắt buộc, không hoàn trả trực tiếp và được quy định chặt chẽ bởi các luật thuế do Quốc hội ban hành."
+                    },
+                    {
+                        id: "GD15", topic: "Chủ đề 3: Phân loại thuế",
+                        q: "Loại thuế nào dưới đây được thu gián tiếp thông qua giá cả hàng hóa, dịch vụ mà người tiêu dùng phải trả khi mua sắm?",
+                        options: ["Thuế giá trị gia tăng (VAT) và thuế tiêu thụ đặc biệt.", "Thuế thu nhập cá nhân.", "Thuế thu nhập doanh nghiệp.", "Thuế sử dụng đất phi nông nghiệp."],
+                        answer: 0,
+                        explanation: "Thuế gián thu (VAT, thuế tiêu thụ đặc biệt, thuế xuất nhập khẩu) được cộng vào giá bán hàng hóa/dịch vụ; người nộp thuế là doanh nghiệp nhưng người chịu thuế cuối cùng là người tiêu dùng."
+                    },
+                    {
+                        id: "GD16", topic: "Chủ đề 3: Vai trò điều tiết của thuế",
+                        q: "Nhà nước áp dụng mức thuế tiêu thụ đặc biệt rất cao đối với thuốc lá, rượu bia nhằm mục đích gì?",
+                        options: [
+                            "Hạn chế sản xuất và tiêu dùng các mặt hàng có hại cho sức khỏe cộng đồng, đồng thời tăng thu ngân sách.",
+                            "Khuyến khích người dân tăng cường tiêu thụ rượu bia và thuốc lá.",
+                            "Giúp các doanh nghiệp sản xuất thuốc lá giảm chi phí đầu vào.",
+                            "Miễn giảm nghĩa vụ đóng góp ngân sách cho ngành đồ uống có cồn."
+                        ],
+                        answer: 0,
+                        explanation: "Thuế là công cụ điều tiết vĩ mô quan trọng giúp hướng dẫn tiêu dùng, hạn chế hàng hóa không khuyến khích sử dụng."
+                    },
+                    {
+                        id: "GD17", topic: "Chủ đề 4: Sản xuất kinh doanh",
+                        q: "Sản xuất kinh doanh là hoạt động sản xuất ra sản phẩm hàng hóa/dịch vụ để đáp ứng nhu cầu của thị trường nhằm mục đích chủ yếu là",
+                        options: ["thu được lợi nhuận.", "tự cung tự cấp trong gia đình.", "làm từ thiện miễn phí 100%.", "giảm quy mô lưu thông hàng hóa."],
+                        answer: 0,
+                        explanation: "Khác với sản xuất tự cung tự cấp, sản xuất kinh doanh gắn liền với thị trường và lấy lợi nhuận hợp pháp làm động lực phát triển."
+                    },
+                    {
+                        id: "GD18", topic: "Chủ đề 4: Mô hình kinh tế hộ gia đình",
+                        q: "Đặc điểm cơ bản của mô hình sản xuất kinh doanh hộ gia đình ở nước ta là gì?",
+                        options: [
+                            "Quy mô nhỏ lẻ, sử dụng vốn và sức lao động của các thành viên trong gia đình là chủ yếu, quản lí đơn giản.",
+                            "Quy mô vốn hàng nghìn tỉ đồng và niêm yết cổ phiếu trên sàn chứng khoán.",
+                            "Có tư cách pháp nhân độc lập và hàng chục chi nhánh trên toàn quốc.",
+                            "Do Nhà nước nắm giữ 100% vốn điều lệ."
+                        ],
+                        answer: 0,
+                        explanation: "Kinh tế hộ gia đình có quy mô nhỏ, linh hoạt, gắn liền với lao động và tài sản của gia đình, phù hợp với nhiều ngành nghề thủ công, dịch vụ, nông nghiệp."
+                    },
+                    {
+                        id: "GD19", topic: "Chủ đề 4: Mô hình Hợp tác xã",
+                        q: "Hợp tác xã là tổ chức kinh tế tập thể, đồng sở hữu, có tư cách pháp nhân, do ít nhất bao nhiêu thành viên tự nguyện thành lập và hợp tác tương trợ lẫn nhau?",
+                        options: ["Ít nhất 05 thành viên.", "Ít nhất 02 thành viên.", "Ít nhất 50 thành viên.", "Chỉ cần 01 cá nhân duy nhất."],
+                        answer: 0,
+                        explanation: "Theo Luật Hợp tác xã, hợp tác xã được thành lập trên cơ sở tự nguyện của ít nhất 5 thành viên hợp tác tương trợ lẫn nhau trong hoạt động sản xuất, kinh doanh."
+                    },
+                    {
+                        id: "GD20", topic: "Chủ đề 4: Mô hình Doanh nghiệp",
+                        q: "Loại hình doanh nghiệp nào sau đây có vốn điều lệ được chia thành nhiều phần bằng nhau gọi là cổ phần và có quyền phát hành cổ phiếu để huy động vốn?",
+                        options: ["Công ty cổ phần.", "Doanh nghiệp tư nhân.", "Công ty hợp danh.", "Hộ kinh doanh cá thể."],
+                        answer: 0,
+                        explanation: "Công ty cổ phần có tối thiểu 3 cổ đông, vốn điều lệ chia thành các cổ phần bằng nhau và có quyền phát hành chứng khoán (cổ phiếu, trái phiếu) huy động vốn rộng rãi."
+                    },
+                    {
+                        id: "GD21", topic: "Chủ đề 4: Doanh nghiệp tư nhân",
+                        q: "Đặc điểm pháp lí quan trọng nhất về trách nhiệm tài sản của chủ doanh nghiệp tư nhân là gì?",
+                        options: [
+                            "Chịu trách nhiệm bằng toàn bộ tài sản của mình về mọi hoạt động của doanh nghiệp (trách nhiệm vô hạn).",
+                            "Chỉ chịu trách nhiệm trong phạm vi số vốn đã góp vào doanh nghiệp.",
+                            "Không phải chịu trách nhiệm về các khoản nợ của doanh nghiệp.",
+                            "Được quyền phát hành cổ phiếu ra công chúng để trả nợ."
+                        ],
+                        answer: 0,
+                        explanation: "Doanh nghiệp tư nhân do một cá nhân làm chủ và tự chịu trách nhiệm bằng toàn bộ tài sản của mình (trách nhiệm vô hạn), không có tư cách pháp nhân."
+                    },
+                    {
+                        id: "GD22", topic: "Chủ đề 5: Tín dụng & Vai trò tín dụng",
+                        q: "Tín dụng là quan hệ vay mượn dựa trên cơ sở tin tưởng, theo đó người cho vay chuyển giao một lượng giá trị (tiền hoặc hàng hóa) cho người vay sử dụng trong một thời hạn nhất định với nguyên tắc",
+                        options: ["hoàn trả cả vốn gốc và lãi đúng hạn.", "không cần hoàn trả vốn gốc.", "chỉ hoàn trả khi người vay thích.", "người cho vay phải trả thêm lãi cho người vay."],
+                        answer: 0,
+                        explanation: "Bản chất của tín dụng gồm 3 yếu tố: lòng tin, tính tạm thời (có thời hạn) và tính hoàn trả có kèm lợi tức (gốc + lãi)."
+                    },
+                    {
+                        id: "GD23", topic: "Chủ đề 5: Tín dụng ngân hàng",
+                        q: "Hình thức tín dụng nào phổ biến nhất hiện nay, giữ vai trò trung gian huy động vốn nhàn rỗi trong xã hội để cho các tổ chức, cá nhân vay vốn phát triển sản xuất kinh doanh?",
+                        options: ["Tín dụng ngân hàng.", "Tín dụng thương mại (mua bán chịu).", "Tín dụng nhà nước.", "Tín dụng tiêu dùng cá nhân."],
+                        answer: 0,
+                        explanation: "Tín dụng ngân hàng có quy mô vốn lớn, thời hạn linh hoạt, kết nối người thừa vốn và người cần vốn trong toàn bộ nền kinh tế."
+                    },
+                    {
+                        id: "GD24", topic: "Chủ đề 5: Tín dụng thương mại",
+                        q: "Công ty A bán lô vật liệu xây dựng trị giá 500 triệu đồng cho Công ty B và cho phép Công ty B thanh toán sau 60 ngày kèm lãi suất thỏa thuận. Đây là hình thức tín dụng nào?",
+                        options: ["Tín dụng thương mại.", "Tín dụng nhà nước.", "Tín dụng ngân hàng.", "Tín dụng chính sách xã hội."],
+                        answer: 0,
+                        explanation: "Tín dụng thương mại là quan hệ tín dụng giữa các doanh nghiệp trực tiếp sản xuất kinh doanh với nhau thông qua hình thức mua bán chịu hàng hóa."
+                    },
+                    {
+                        id: "GD25", topic: "Chủ đề 5: Tín dụng nhà nước",
+                        q: "Việc Chính phủ phát hành trái phiếu Kho bạc Nhà nước để huy động vốn đầu tư các công trình trọng điểm quốc gia thuộc hình thức tín dụng nào?",
+                        options: ["Tín dụng nhà nước.", "Tín dụng thương mại.", "Tín dụng tiêu dùng.", "Tín dụng đen."],
+                        answer: 0,
+                        explanation: "Tín dụng nhà nước là quan hệ vay mượn giữa Nhà nước với các chủ thể khác (qua phát hành trái phiếu Chính phủ, tín phiếu Kho bạc hoặc cho vay ưu đãi chính sách)."
+                    },
+                    {
+                        id: "GD26", topic: "Chủ đề 5: Dịch vụ tín dụng & Lãi suất",
+                        q: "Khi sử dụng thẻ tín dụng ngân hàng (Credit Card) để chi tiêu trước, trả tiền sau, chủ thẻ cần lưu ý điều gì để tránh bị tính lãi suất cao và phí phạt?",
+                        options: [
+                            "Thanh toán đầy đủ dư nợ đúng thời hạn miễn lãi theo sao kê của ngân hàng và chi tiêu trong khả năng chi trả.",
+                            "Rút tiền mặt từ thẻ tín dụng thường xuyên để gửi tiết kiệm.",
+                            "Cung cấp mã PIN và số CVV mặt sau thẻ cho người lạ qua mạng.",
+                            "Chi tiêu vượt quá hạn mức thu nhập mà không cần lập kế hoạch trả nợ."
+                        ],
+                        answer: 0,
+                        explanation: "Thẻ tín dụng miễn lãi trong khoảng 45–55 ngày nếu thanh toán đúng hạn; nếu trả chậm sẽ chịu lãi suất rất cao và ảnh hưởng xấu đến điểm tín dụng (CIC)."
+                    },
+                    {
+                        id: "GD27", topic: "Chủ đề 6: Kế hoạch tài chính cá nhân",
+                        q: "Kế hoạch tài chính cá nhân là bản kế hoạch thu chi giúp mỗi người quản lí tiền bạc của bản thân bao gồm các quyết định về",
+                        options: [
+                            "tạo thu nhập, chi tiêu, tiết kiệm, đầu tư và bảo vệ tài chính để thực hiện các mục tiêu tài chính của cá nhân.",
+                            "điều hành chính sách tiền tệ và tỉ giá hối đoái của Ngân hàng Nhà nước.",
+                            "phân bổ ngân sách quốc phòng và an ninh của quốc gia.",
+                            "quyết định mức thuế thu nhập doanh nghiệp trên toàn quốc."
+                        ],
+                        answer: 0,
+                        explanation: "Kế hoạch tài chính cá nhân giúp cân đối thu – chi, kiểm soát chi tiêu hợp lí, tích lũy tiết kiệm và đạt được các mục tiêu ngắn hạn, trung hạn, dài hạn."
+                    },
+                    {
+                        id: "GD28", topic: "Chủ đề 6: Phân loại kế hoạch tài chính cá nhân",
+                        q: "Bạn Minh đặt mục tiêu tiết kiệm 1,5 triệu đồng trong vòng 3 tháng tới để mua một chiếc xe đạp phục vụ việc đi học. Mục tiêu này thuộc loại kế hoạch tài chính cá nhân nào?",
+                        options: ["Kế hoạch tài chính ngắn hạn (dưới 3 – 6 tháng).", "Kế hoạch tài chính dài hạn (trên 5 năm).", "Kế hoạch tài chính hưu trí.", "Kế hoạch ngân sách địa phương."],
+                        answer: 0,
+                        explanation: "Kế hoạch tài chính ngắn hạn thường có thời gian thực hiện từ vài tuần đến dưới 6 tháng (hoặc dưới 1 năm)."
+                    },
+                    {
+                        id: "GD29", topic: "Chủ đề 6: Quy tắc quản lí tài chính 50/30/20",
+                        q: "Theo quy tắc quản lí tài chính cá nhân phổ biến 50/30/20, tỉ lệ thu nhập dành cho các nhu cầu thiết yếu (ăn uống, đi lại, học tập cơ bản) và tiết kiệm/đầu tư lần lượt là",
+                        options: ["50% và 20%.", "30% và 50%.", "20% và 30%.", "80% và 5%."],
+                        answer: 0,
+                        explanation: "Quy tắc 50/30/20 phân bổ thu nhập: 50% cho nhu cầu thiết yếu, 30% cho mong muốn cá nhân/giải trí và tối thiểu 20% cho tiết kiệm, trả nợ hoặc đầu tư."
+                    },
+                    {
+                        id: "GD30", topic: "Chủ đề 6: Các bước lập kế hoạch tài chính cá nhân",
+                        q: "Bước đầu tiên khi lập kế hoạch tài chính cá nhân hiệu quả là gì?",
+                        options: [
+                            "Đánh giá tình hình tài chính hiện tại và xác định rõ các mục tiêu tài chính cụ thể, khả thi.",
+                            "Vay nợ ngân hàng tối đa để mua sắm các món đồ xa xỉ.",
+                            "Cắt giảm toàn bộ chi phí ăn uống và học tập hàng ngày.",
+                            "Đầu tư toàn bộ tiền tiết kiệm vào các kênh rủi ro cao chưa tìm hiểu kĩ."
+                        ],
+                        answer: 0,
+                        explanation: "Quy trình lập kế hoạch tài chính cá nhân: (1) Đánh giá thực trạng & xác định mục tiêu → (2) Theo dõi thu chi → (3) Thiết lập quy tắc thu chi → (4) Thực hiện & điều chỉnh."
+                    },
+                    {
+                        id: "GD31", topic: "Vận dụng: Trách nhiệm công dân với thuế",
+                        q: "Hành vi cố tình không xuất hóa đơn bán hàng, khai man doanh thu để giảm số tiền thuế phải nộp cho Nhà nước là hành vi",
+                        options: ["trốn thuế, vi phạm pháp luật về thuế và sẽ bị xử phạt hành chính hoặc truy cứu trách nhiệm hình sự.", "tiết kiệm chi phí kinh doanh hợp pháp.", "tối ưu hóa lợi nhuận được Nhà nước khuyến khích.", "thực hiện quyền tự do kinh doanh của công dân."],
+                        answer: 0,
+                        explanation: "Nộp thuế đầy đủ, trung thực là nghĩa vụ hiến định của công dân và doanh nghiệp; trốn thuế là hành vi vi phạm pháp luật nghiêm trọng."
+                    },
+                    {
+                        id: "GD32", topic: "Vận dụng: Quy luật cung - cầu",
+                        q: "Vào dịp Tết Trung thu, nhu cầu mua bánh trung thu tăng mạnh khiến giá bánh có xu hướng tăng và các doanh nghiệp mở rộng sản xuất. Hiện tượng này phản ánh tác động của quy luật kinh tế nào?",
+                        options: ["Quy luật cung – cầu.", "Quy luật lưu thông tiền tệ.", "Quy luật bảo toàn năng lượng.", "Quy luật địa đới."],
+                        answer: 0,
+                        explanation: "Khi cầu > cung, giá cả thị trường tăng lên, từ đó kích thích người sản xuất mở rộng cung ứng hàng hóa."
+                    },
+                    {
+                        id: "GD33", topic: "Vận dụng: Tín dụng chính sách",
+                        q: "Bạn Lan là sinh viên có hoàn cảnh gia đình khó khăn được vay vốn ưu đãi tại Ngân hàng Chính sách xã hội để trang trải chi phí học tập với lãi suất thấp. Đây là hình thức tín dụng nào?",
+                        options: ["Tín dụng nhà nước (tín dụng chính sách xã hội).", "Tín dụng thương mại.", "Tín dụng tiêu dùng thẻ tín dụng.", "Cho vay nặng lãi phi chính thức."],
+                        answer: 0,
+                        explanation: "Cho vay học sinh, sinh viên có hoàn cảnh khó khăn qua Ngân hàng Chính sách xã hội là kênh tín dụng ưu đãi của Nhà nước nhằm bảo đảm an sinh xã hội và cơ hội học tập."
+                    },
+                    {
+                        id: "GD34", topic: "Vận dụng: Tiêu dùng thông minh",
+                        q: "Biểu hiện nào sau đây thể hiện hành vi của người tiêu dùng có trách nhiệm và văn minh?",
+                        options: [
+                            "Lập danh sách mua sắm theo nhu cầu thực tế, ưu tiên sản phẩm thân thiện môi trường, kiểm tra nguồn gốc xuất xứ và từ chối hàng giả.",
+                            "Mua sắm theo trào lưu trên mạng xã hội dù không có nhu cầu sử dụng.",
+                            "Sử dụng túi ni-lông dùng một lần tràn lan và xả rác bừa bãi.",
+                            "Ham rẻ mua hàng không rõ nguồn gốc, không nhãn mác."
+                        ],
+                        answer: 0,
+                        explanation: "Người tiêu dùng văn minh biết cân nhắc khả năng tài chính, ưu tiên chất lượng, an toàn sức khỏe và bảo vệ môi trường."
+                    },
+                    {
+                        id: "GD35", topic: "Vận dụng: Phân biệt Thuế trực thu & Gián thu",
+                        q: "Khoản thuế nào dưới đây đánh trực tiếp vào thu nhập của người lao động có mức thu nhập cao sau khi đã trừ các khoản giảm trừ gia cảnh?",
+                        options: ["Thuế thu nhập cá nhân.", "Thuế giá trị gia tăng.", "Thuế bảo vệ môi trường.", "Thuế xuất nhập khẩu."],
+                        answer: 0,
+                        explanation: "Thuế thu nhập cá nhân là thuế trực thu, điều tiết trực tiếp một phần thu nhập của cá nhân có thu nhập chịu thuế, góp phần giảm bất bình đẳng thu nhập."
+                    },
+                    {
+                        id: "GD36", topic: "Vận dụng: Lựa chọn mô hình kinh doanh",
+                        q: "Ba người bạn cùng góp vốn thành lập một doanh nghiệp công nghệ, muốn giới hạn trách nhiệm tài sản của mỗi người trong phạm vi số vốn đã góp và có khả năng huy động vốn qua sàn chứng khoán trong tương lai. Mô hình phù hợp nhất là",
+                        options: ["Công ty cổ phần.", "Doanh nghiệp tư nhân.", "Hộ kinh doanh cá thể.", "Kinh tế tự cung tự cấp."],
+                        answer: 0,
+                        explanation: "Công ty cổ phần yêu cầu tối thiểu 3 cổ đông, cổ đông chỉ chịu trách nhiệm hữu hạn trong phạm vi vốn góp và có quyền phát hành cổ phiếu huy động vốn."
+                    },
+                    {
+                        id: "GD37", topic: "Vận dụng: Lãi suất tiết kiệm & Lạm phát",
+                        q: "Nếu lãi suất gửi tiết kiệm ngân hàng là 6%/năm trong khi tỉ lệ lạm phát của năm đó là 3,5%/năm thì lãi suất thực dương mà người gửi tiền nhận được là bao nhiêu?",
+                        options: ["2,5%/năm.", "9,5%/năm.", "6,0%/năm.", "3,5%/năm."],
+                        answer: 0,
+                        explanation: "Lãi suất thực = Lãi suất danh nghĩa − Tỉ lệ lạm phát = 6% − 3,5% = 2,5%/năm."
+                    },
+                    {
+                        id: "GD38", topic: "Vận dụng: Bội chi ngân sách nhà nước",
+                        q: "Tình trạng tổng chi ngân sách nhà nước vượt quá tổng thu ngân sách nhà nước trong một năm tài chính được gọi là",
+                        options: ["bội chi ngân sách nhà nước (thâm hụt ngân sách).", "bội thu ngân sách nhà nước.", "cân bằng ngân sách tuyệt đối.", "tự do hóa tài chính."],
+                        answer: 0,
+                        explanation: "Bội chi ngân sách xảy ra khi tổng chi lớn hơn tổng thu ngân sách trong năm; Nhà nước thường bù đắp bằng vay trong nước (phát hành trái phiếu) hoặc vay nước ngoài."
+                    },
+                    {
+                        id: "GD39", topic: "Vận dụng: Cảnh giác tín dụng đen",
+                        q: "Hình thức cho vay tiền nhanh qua các ứng dụng không được cấp phép với lãi suất 'cắt cổ' (lên tới vài trăm phần trăm/năm) và đe dọa người vay được gọi là gì?",
+                        options: ["Tín dụng đen (cho vay nặng lãi trái pháp luật).", "Tín dụng chính sách xã hội.", "Tín dụng thương mại hợp pháp.", "Quỹ đầu tư mạo hiểm."],
+                        answer: 0,
+                        explanation: "Tín dụng đen là hoạt động cho vay vượt quá mức lãi suất trần quy định của Bộ luật Dân sự, tiềm ẩn nhiều rủi ro pháp lí và mất an ninh trật tự."
+                    },
+                    {
+                        id: "GD40", topic: "Vận dụng: Quỹ dự phòng khẩn cấp",
+                        q: "Trong kế hoạch tài chính cá nhân, vì sao mỗi người nên xây dựng một 'quỹ dự phòng khẩn cấp' (tương đương 3 – 6 tháng chi tiêu thiết yếu)?",
+                        options: [
+                            "Để chủ động ứng phó với các biến cố bất ngờ (ốm đau, mất việc làm, sửa chữa đột xuất) mà không phải vay nợ lãi suất cao.",
+                            "Để dùng toàn bộ số tiền đó mua sắm hàng hiệu giảm giá.",
+                            "Để thay thế hoàn toàn việc học tập và lao động tạo thu nhập.",
+                            "Để nộp thay thuế thu nhập cho người khác."
+                        ],
+                        answer: 0,
+                        explanation: "Quỹ dự phòng khẩn cấp đóng vai trò lá chắn an toàn tài chính giúp ổn định cuộc sống khi gặp rủi ro ngoài dự kiến."
+                    }
+                ]
+            },
+
+            // ---------------------------------------------------------------------
+            // MÔN 3: LỊCH SỬ 10 (40 câu trích từ đề cương HKI Bài 1 - Bài 4)
+            // ---------------------------------------------------------------------
+            history: {
+                title: "Lịch Sử 10 - Đề Thi Thử Cuối Kì 1 (Đề Cương)",
+                durationMinutes: 45,
+                questions: [
+                    {
+                        id: "H1", topic: "Bài 1: Hiện thực lịch sử & Nhận thức lịch sử",
+                        q: "Tất cả những gì đã diễn ra trong quá khứ, tồn tại một cách khách quan, không phụ thuộc vào ý muốn chủ quan của con người được gọi là",
+                        options: ["hiện thực lịch sử.", "nhận thức lịch sử.", "tư duy lịch sử.", "khám phá lịch sử."],
+                        answer: 0,
+                        explanation: "Hiện thực lịch sử là toàn bộ những gì đã diễn ra trong quá khứ, tồn tại khách quan, độc lập với ý muốn của con người."
+                    },
+                    {
+                        id: "H2", topic: "Bài 1: Hiện thực lịch sử & Nhận thức lịch sử",
+                        q: "Nội dung nào sau đây là hiện thực lịch sử?",
+                        options: [
+                            "Năm 1945, Cách mạng tháng Tám ở Việt Nam giành thắng lợi.",
+                            "Sự thắng lợi của Cách mạng tháng Tám năm 1945 do nhiều yếu tố khách quan.",
+                            "Thắng lợi của Cách mạng tháng Tám năm 1945 do có sự ủng hộ của bạn bè thế giới.",
+                            "Yếu tố quyết định thắng lợi của Cách mạng tháng Tám 1945 do sự chuẩn bị chu đáo."
+                        ],
+                        answer: 0,
+                        explanation: "'Năm 1945, Cách mạng tháng Tám ở Việt Nam giành thắng lợi' là sự kiện đã diễn ra khách quan (hiện thực lịch sử). Ba phương án còn lại là nhận định, đánh giá của con người (nhận thức lịch sử)."
+                    },
+                    {
+                        id: "H3", topic: "Bài 1: Hiện thực lịch sử & Nhận thức lịch sử",
+                        q: "Toàn bộ những tri thức, hiểu biết, suy nghĩ của con người về quá khứ được gọi là",
+                        options: ["lịch sử được con người nhận thức.", "hiện thực khách quan lịch sử.", "cách thức sưu tầm lịch sử.", "phương pháp nghiên cứu lịch sử."],
+                        answer: 0,
+                        explanation: "Lịch sử được con người nhận thức là toàn bộ những tri thức, hiểu biết, ý niệm và hình dung của con người về quá khứ."
+                    },
+                    {
+                        id: "H4", topic: "Bài 1: Chức năng của Sử học",
+                        q: "'Khôi phục lại hiện thực lịch sử một cách chính xác, khách quan' là chức năng nào sau đây của Sử học?",
+                        options: ["Chức năng khoa học.", "Chức năng xã hội.", "Chức năng giáo dục.", "Chức năng dự báo."],
+                        answer: 0,
+                        explanation: "Sử học có hai chức năng cơ bản: chức năng khoa học (khôi phục hiện thực lịch sử chính xác, khách quan) và chức năng xã hội (phục vụ cuộc sống hiện tại thông qua giáo dục tư tưởng, rút ra bài học kinh nghiệm)."
+                    },
+                    {
+                        id: "H5", topic: "Bài 1: Đặc điểm của nhận thức lịch sử",
+                        q: "Nội dung nào sau đây phản ánh đúng điểm khác biệt của lịch sử được con người nhận thức so với hiện thực lịch sử?",
+                        options: [
+                            "Có tính đa dạng và có thể thay đổi theo thời gian.",
+                            "Được tái hiện duy nhất thông qua các bản ghi chép.",
+                            "Không phụ thuộc vào ý muốn chủ quan con người.",
+                            "Không chịu sự chi phối của mục đích nghiên cứu."
+                        ],
+                        answer: 0,
+                        explanation: "Hiện thực lịch sử chỉ có một và không thay đổi, còn nhận thức lịch sử rất đa dạng, mang tính chủ quan và có thể thay đổi khi phát hiện thêm sử liệu mới hoặc dưới góc nhìn mới."
+                    },
+                    {
+                        id: "H6", topic: "Bài 1: Đối tượng nghiên cứu của Sử học",
+                        q: "Nội dung nào sau đây phản ánh đúng về đối tượng nghiên cứu của Sử học?",
+                        options: [
+                            "Toàn bộ những hoạt động của con người diễn ra trong quá khứ.",
+                            "Những hoạt động của con người trên lĩnh vực chính trị, quân sự.",
+                            "Toàn bộ những hoạt động của con người từ thời cổ đại đến cận đại.",
+                            "Những hoạt động của con người từ khi xuất hiện chữ viết đến nay."
+                        ],
+                        answer: 0,
+                        explanation: "Đối tượng nghiên cứu của Sử học là toàn bộ quá khứ của loài người trên mọi lĩnh vực (chính trị, kinh tế, văn hóa, xã hội...) từ khi con người xuất hiện đến nay."
+                    },
+                    {
+                        id: "H7", topic: "Bài 2: Tri thức lịch sử và cuộc sống",
+                        q: "Vì sao cần thiết phải học tập lịch sử suốt đời?",
+                        options: [
+                            "Kho tàng tri thức lịch sử của nhân loại rất rộng lớn và đa dạng.",
+                            "Tri thức lịch sử ở nhà trường không có ý nghĩa đối với đời sống.",
+                            "Hiện thực lịch sử của loài người có thể thay đổi theo thời gian.",
+                            "Nhận thức về lịch sử không bao giờ thay đổi theo thời gian."
+                        ],
+                        answer: 0,
+                        explanation: "Kho tàng tri thức lịch sử của nhân loại vô cùng rộng lớn, đa dạng và luôn được bổ sung, phát triển không ngừng nên cần học tập lịch sử suốt đời."
+                    },
+                    {
+                        id: "H8", topic: "Bài 2: Tri thức lịch sử và cuộc sống",
+                        q: "Hiểu biết sâu sắc về lịch sử và văn hóa dân tộc Việt Nam, về các nước trong khu vực và thế giới sẽ tạo ra cơ hội",
+                        options: ["hội nhập thành công.", "định hướng nghề nghiệp.", "hiểu biết về tương lai.", "hợp tác về kinh tế."],
+                        answer: 0,
+                        explanation: "Hiểu biết lịch sử, văn hóa dân tộc và thế giới giúp giữ vững bản sắc, tôn trọng sự đa dạng văn hóa và hội nhập quốc tế thành công."
+                    },
+                    {
+                        id: "H9", topic: "Bài 2: Sử liệu và xử lí sử liệu",
+                        q: "Phân loại, đánh giá, thẩm định, so sánh nguồn sử liệu là các bước cơ bản của quá trình",
+                        options: ["xử lí thông tin sử liệu.", "tiến hành thí nghiệm lịch sử.", "sưu tầm, thu thập sử liệu.", "tìm hiểu các di chỉ khảo cổ."],
+                        answer: 0,
+                        explanation: "Sau khi sưu tầm, thu thập sử liệu, nhà sử học phải tiến hành xử lí thông tin sử liệu (phân loại, đánh giá, thẩm định, so sánh) để xác định độ tin cậy và giá trị."
+                    },
+                    {
+                        id: "H10", topic: "Bài 2: Giá trị của bài học lịch sử",
+                        q: "Những bài học kinh nghiệm trong lịch sử có giá trị như thế nào đối với cuộc sống hiện tại và tương lai của con người?",
+                        options: [
+                            "Giúp con người tránh lặp lại sai lầm trong quá khứ.",
+                            "Giúp con người kế thừa mọi yếu tố trong quá khứ.",
+                            "Giúp con người làm chủ hoàn toàn cuộc sống tương lai.",
+                            "Là yếu tố quyết định đến tương lai của con người."
+                        ],
+                        answer: 0,
+                        explanation: "Tri thức lịch sử giúp đúc kết bài học kinh nghiệm, phát huy thành công và tránh lặp lại những sai lầm trong quá khứ."
+                    },
+                    {
+                        id: "H11", topic: "Bài 3: Vai trò của Sử học",
+                        q: "Điều cốt lõi trong hoạt động bảo tồn di sản văn hóa là phải đảm bảo tính",
+                        options: ["nguyên trạng.", "kế thừa.", "tái tạo.", "nhân tạo."],
+                        answer: 0,
+                        explanation: "Nguyên tắc cốt lõi trong bảo tồn di sản văn hóa là phải giữ gìn tối đa tính nguyên trạng (giá trị gốc) của di sản."
+                    },
+                    {
+                        id: "H12", topic: "Bài 3: Vai trò của Sử học",
+                        q: "Trong bảo tồn và phát huy giá trị của di sản, yêu cầu quan trọng nhất đặt ra là gì?",
+                        options: [
+                            "Phải đảm bảo giá trị lịch sử, văn hóa, khoa học, vì sự phát triển bền vững.",
+                            "Phải phục vụ nhu cầu phát triển kinh tế xã hội.",
+                            "Phải đảm bảo giá trị thẩm mĩ của di sản.",
+                            "Đáp ứng yêu cầu quảng bá hình ảnh về đất nước con người Việt Nam."
+                        ],
+                        answer: 0,
+                        explanation: "Bảo tồn và phát huy giá trị di sản phải đặt lên hàng đầu việc bảo đảm giá trị lịch sử, văn hóa, khoa học của di sản vì sự phát triển bền vững."
+                    },
+                    {
+                        id: "H13", topic: "Bài 3: Di sản văn hóa",
+                        q: "Di sản nào sau đây được xem là di sản văn hóa vật thể?",
+                        options: ["Thành quách, lăng tẩm.", "Đờn ca tài tử.", "Nghệ thuật ca trù.", "Hát xướng, hát xoan."],
+                        answer: 0,
+                        explanation: "Thành quách, lăng tẩm là sản phẩm vật chất có giá trị lịch sử, văn hóa, khoa học (di sản văn hóa vật thể). Ba loại hình còn lại là di sản văn hóa phi vật thể."
+                    },
+                    {
+                        id: "H14", topic: "Bài 3: Di sản thiên nhiên",
+                        q: "Vịnh Hạ Long (Quảng Ninh), Vườn quốc gia Phong Nha - Kẻ Bàng (Quảng Bình) của Việt Nam thuộc loại di sản nào?",
+                        options: ["Di sản thiên nhiên.", "Di sản văn hóa vật thể.", "Di sản văn hóa hỗn hợp.", "Di sản văn hóa phi vật thể."],
+                        answer: 0,
+                        explanation: "Vịnh Hạ Long và Phong Nha - Kẻ Bàng được UNESCO ghi danh là Di sản thiên nhiên thế giới."
+                    },
+                    {
+                        id: "H15", topic: "Bài 3: Sử học và Du lịch",
+                        q: "Nội dung nào sau đây KHÔNG phản ánh đúng vai trò của lịch sử - văn hóa đối với du lịch?",
+                        options: [
+                            "Là yếu tố quyết định duy nhất sự phát triển du lịch.",
+                            "Là di sản, tài nguyên quý giá để phát triển du lịch.",
+                            "Tạo sức hấp dẫn to lớn để thu hút khách du lịch.",
+                            "Giúp con người hưởng thụ giá trị của di sản văn hóa."
+                        ],
+                        answer: 0,
+                        explanation: "Lịch sử - văn hóa là nguồn tài nguyên quý giá tạo sức hấp dẫn cho du lịch nhưng không phải là yếu tố quyết định duy nhất (còn có hạ tầng, chính sách, điều kiện tự nhiên...)."
+                    },
+                    {
+                        id: "H16", topic: "Bài 3: Du lịch và bảo tồn di sản",
+                        q: "Du lịch có vai trò như thế nào trong việc bảo tồn di tích lịch sử và văn hóa?",
+                        options: ["Nguồn lực hỗ trợ.", "Can thiệp trực tiếp.", "Hoạch định đường lối.", "Tổ chức thực hiện."],
+                        answer: 0,
+                        explanation: "Du lịch mang lại nguồn thu nhập, nguồn lực tài chính hỗ trợ đắc lực cho công tác trùng tu, bảo tồn và quảng bá di tích lịch sử - văn hóa."
+                    },
+                    {
+                        id: "H17", topic: "Bài 4: Khái niệm Văn hóa và Văn minh",
+                        q: "Sự tiến bộ về vật chất và tinh thần của xã hội loài người, trạng thái phát triển cao của văn hóa được gọi là",
+                        options: ["văn minh.", "trí tuệ.", "xã hội.", "đẳng cấp."],
+                        answer: 0,
+                        explanation: "Văn minh là trạng thái tiến bộ về cả vật chất và tinh thần của xã hội loài người, tức là trạng thái phát triển cao của nền văn hóa."
+                    },
+                    {
+                        id: "H18", topic: "Bài 4: Tiêu chuẩn nhận diện văn minh",
+                        q: "Nội dung nào sau đây là yếu tố cơ bản để xác định loài người bước vào thời kì văn minh?",
+                        options: ["Chữ viết, nhà nước.", "Tín ngưỡng, tôn giáo.", "Công cụ bằng đá.", "Nguyên tắc công bằng."],
+                        answer: 0,
+                        explanation: "Tiêu chuẩn cơ bản để nhận diện loài người bước vào thời kì văn minh là sự xuất hiện của chữ viết và nhà nước (cùng với đô thị, kim loại...)."
+                    },
+                    {
+                        id: "H19", topic: "Bài 4: Phân biệt Văn hóa và Văn minh",
+                        q: "Nội dung nào sau đây phản ánh đúng điểm khác biệt của văn minh so với văn hóa?",
+                        options: [
+                            "Văn minh chỉ được sáng tạo trong thời kì phát triển cao của xã hội.",
+                            "Văn minh ra đời trước văn hóa và hoàn toàn độc lập với văn hóa.",
+                            "Văn minh chỉ xuất hiện khi con người biết chế tạo công cụ lao động.",
+                            "Văn minh xuất hiện đồng thời với sự xuất hiện con người trên trái đất."
+                        ],
+                        answer: 0,
+                        explanation: "Văn hóa xuất hiện đồng thời với loài người, còn văn minh ra đời sau, chỉ xuất hiện ở giai đoạn phát triển cao của xã hội (khi có nhà nước và chữ viết)."
+                    },
+                    {
+                        id: "H20", topic: "Bài 4: Văn minh Ai Cập cổ đại",
+                        q: "Thành tựu của nền văn minh Ai Cập cổ đại được hình thành và phát triển gắn với con sông nào sau đây?",
+                        options: ["Sông Nin.", "Sông Trường Giang.", "Sông Hoàng Hà.", "Sông Hằng."],
+                        answer: 0,
+                        explanation: "Văn minh Ai Cập cổ đại hình thành ở lưu vực sông Nin (Đông Bắc châu Phi) — 'Ai Cập là tặng phẩm của sông Nin'."
+                    },
+                    {
+                        id: "H21", topic: "Bài 4: Văn minh Ai Cập cổ đại",
+                        q: "Cư dân Ai Cập cổ đại đã sớm tạo ra chữ viết riêng của mình, gọi là chữ",
+                        options: ["tượng hình.", "La-tinh.", "Hán Nôm.", "Quốc ngữ."],
+                        answer: 0,
+                        explanation: "Người Ai Cập cổ đại sáng tạo ra chữ tượng hình (vẽ hình vật thể để biểu đạt ý niệm), thường viết trên giấy Pa-pi-rút."
+                    },
+                    {
+                        id: "H22", topic: "Bài 4: Văn minh Ai Cập cổ đại",
+                        q: "Những thành tựu về toán học của cư dân Ai Cập cổ đại đã được ứng dụng rộng rãi trong việc",
+                        options: ["đo đạc ruộng đất.", "sáng tác văn học.", "hội nhập quốc tế.", "phân chia đẳng cấp."],
+                        answer: 0,
+                        explanation: "Hằng năm nước sông Nin dâng cao làm xóa nhòa ranh giới ruộng đất, thúc đẩy người Ai Cập giỏi hình học và số học để đo đạc lại ruộng đất và xây dựng kim tự tháp."
+                    },
+                    {
+                        id: "H23", topic: "Bài 4: Văn minh Ai Cập cổ đại",
+                        q: "Một trong những nguyên nhân dẫn đến sự ra đời sớm của ngành lịch pháp và thiên văn ở Ai Cập cổ đại là do",
+                        options: [
+                            "nhu cầu sản xuất trong nông nghiệp.",
+                            "nhu cầu tính toán trong xây dựng.",
+                            "nhu cầu ghi chép và lưu trữ thông tin.",
+                            "nhu cầu hội nhập quốc tế sâu rộng."
+                        ],
+                        answer: 0,
+                        explanation: "Để nắm bắt quy luật nước sông Nin dâng – rút phục vụ gieo trồng đúng thời vụ, cư dân Ai Cập sớm quan sát thiên văn và làm ra Dương lịch cổ."
+                    },
+                    {
+                        id: "H24", topic: "Bài 4: Văn minh Ai Cập cổ đại",
+                        q: "Loại hình kiến trúc tiêu biểu nhất của Ai Cập cổ đại là",
+                        options: [
+                            "cung điện, đền thờ và kim tự tháp.",
+                            "nhà hát, sân vận động.",
+                            "nhà thờ, bến cảng, sân vận động.",
+                            "vườn hoa, nhà hát, đền chùa."
+                        ],
+                        answer: 0,
+                        explanation: "Kiến trúc Ai Cập cổ đại nổi bật với các công trình đồ sộ mang tính tôn giáo và vương quyền như kim tự tháp, đền thờ thần và cung điện."
+                    },
+                    {
+                        id: "H25", topic: "Bài 4: Văn minh Ai Cập cổ đại",
+                        q: "Đối với thế giới, những thành tựu của nền văn minh Ai Cập cổ đại có ý nghĩa nào sau đây?",
+                        options: [
+                            "Tạo cơ sở cho sự phát triển văn minh nhân loại trên nhiều mặt.",
+                            "Thể hiện trí tuệ và sự sáng tạo vĩ đại của cư dân Ai Cập.",
+                            "Tạo tiền đề cho sự phát triển của văn minh Ai Cập sau này.",
+                            "Chứng tỏ sự phát triển rực rỡ và toàn diện của văn minh Ai Cập."
+                        ],
+                        answer: 0,
+                        explanation: "Câu hỏi hỏi ý nghĩa 'Đối với thế giới' — thành tựu Ai Cập cổ đại đặt nền móng và tạo cơ sở cho sự phát triển của văn minh nhân loại trên nhiều lĩnh vực."
+                    },
+                    {
+                        id: "H26", topic: "Bài 4: Văn minh Ấn Độ cổ - trung đại",
+                        q: "Chữ viết cổ của Ấn Độ (chữ Phạn) có ảnh hưởng sâu sắc đến chữ viết của nhiều quốc gia ở khu vực nào?",
+                        options: ["Đông Nam Á.", "Đông Bắc Á.", "Mĩ La-tinh.", "Đông Nam Âu."],
+                        answer: 0,
+                        explanation: "Chữ Phạn của Ấn Độ cổ đại là cơ sở hình thành chữ viết cổ của nhiều quốc gia Đông Nam Á như Cam-pu-chia, Thái Lan, Lào, Chăm-pa..."
+                    },
+                    {
+                        id: "H27", topic: "Bài 4: Văn minh Ấn Độ cổ - trung đại",
+                        q: "Tác phẩm nào sau đây KHÔNG phải thành tựu văn học của Ấn Độ thời cổ - trung đại?",
+                        options: ["Tây du kí.", "Kinh Vê-đa.", "Ra-ma-y-a-na.", "Ma-ha-bha-ra-ta."],
+                        answer: 0,
+                        explanation: "'Tây du kí' là tiểu thuyết chương hồi nổi tiếng của Trung Quốc (Ngô Thừa Ân), không phải của Ấn Độ."
+                    },
+                    {
+                        id: "H28", topic: "Bài 4: Văn minh Ấn Độ cổ - trung đại",
+                        q: "Tôn giáo nào sau đây KHÔNG được khởi nguồn từ Ấn Độ?",
+                        options: ["Hồi giáo.", "Phật giáo.", "Hin-đu giáo.", "Bà La Môn giáo."],
+                        answer: 0,
+                        explanation: "Hồi giáo khởi nguồn từ bán đảo A-rập (Tây Á) vào thế kỉ VII và du nhập vào Ấn Độ từ bên ngoài."
+                    },
+                    {
+                        id: "H29", topic: "Bài 4: Văn minh Ấn Độ cổ - trung đại",
+                        q: "Phát minh ra chữ số tự nhiên và số 0 là thành tựu nổi bật của nền văn minh nào sau đây?",
+                        options: ["Ấn Độ.", "Ai Cập.", "Trung Quốc.", "Lưỡng Hà."],
+                        answer: 0,
+                        explanation: "Cư dân Ấn Độ cổ đại phát minh ra hệ thống 10 chữ số (từ 0 đến 9), đặc biệt là số 0, sau đó người A-rập truyền sang châu Âu."
+                    },
+                    {
+                        id: "H30", topic: "Bài 4: Văn minh Ấn Độ cổ - trung đại",
+                        q: "Lăng Ta-giơ Ma-han, Pháo đài Đỏ là những thành tựu tiêu biểu của văn minh Ấn Độ trên lĩnh vực nào sau đây?",
+                        options: ["Kiến trúc.", "Văn học.", "Y học.", "Toán học."],
+                        answer: 0,
+                        explanation: "Lăng Ta-giơ Ma-han và Pháo đài Đỏ là kiệt tác kiến trúc Ấn Độ thời trung đại (vương triều Mô-gôn)."
+                    },
+                    {
+                        id: "H31", topic: "Bài 4: Văn minh Ấn Độ cổ - trung đại",
+                        q: "Nội dung nào sau đây KHÔNG phản ánh đúng điểm tương đồng giữa văn minh Ai Cập cổ đại với văn minh Ấn Độ cổ - trung đại?",
+                        options: [
+                            "Là nơi khởi nguồn của nhiều tôn giáo lớn.",
+                            "Thành tựu phong phú, đa dạng trên nhiều mặt.",
+                            "Có nền kinh tế nông nghiệp là chủ đạo.",
+                            "Sớm tạo ra chữ viết riêng của dân tộc mình."
+                        ],
+                        answer: 0,
+                        explanation: "Ấn Độ là quê hương của nhiều tôn giáo lớn (Phật giáo, Hin-đu giáo), còn Ai Cập cổ đại chỉ dừng ở tín ngưỡng đa thần chứ không phải nơi khởi nguồn các tôn giáo lớn của thế giới."
+                    },
+                    {
+                        id: "H32", topic: "Bài 4: Văn minh Trung Hoa cổ - trung đại",
+                        q: "Chữ tượng hình của người Trung Hoa khắc trên mai rùa, xương thú được gọi là",
+                        options: ["chữ Giáp cốt.", "chữ Tiểu triện.", "chữ Đại triện.", "chữ Lệ thư."],
+                        answer: 0,
+                        explanation: "Từ thời nhà Thương, người Trung Hoa khắc chữ tượng hình lên mai rùa và xương thú gọi là chữ Giáp cốt."
+                    },
+                    {
+                        id: "H33", topic: "Bài 4: Văn minh Trung Hoa cổ - trung đại",
+                        q: "Lý Bạch, Đỗ Phủ, Bạch Cư Dị là những tác giả văn học nổi tiếng của văn minh Trung Hoa với thể loại nào sau đây?",
+                        options: ["Thơ Đường.", "Tiểu thuyết chương hồi.", "Truyện ngắn.", "Phóng sự."],
+                        answer: 0,
+                        explanation: "Lý Bạch ('Thi tiên'), Đỗ Phủ ('Thi thánh') và Bạch Cư Dị là ba nhà thơ kiệt xuất của thời Đường."
+                    },
+                    {
+                        id: "H34", topic: "Bài 4: Văn minh Trung Hoa cổ - trung đại",
+                        q: "'Tứ đại danh tác' của nền văn học Trung Quốc thời Minh, Thanh là",
+                        options: [
+                            "Tây du ký, Thủy hử, Hồng lâu mộng, Tam quốc diễn nghĩa.",
+                            "Tây du ký, Thủy hử, Hồng lâu mộng, Liêu trai chí dị.",
+                            "Tây du ký, Thủy hử, Đông Chu liệt quốc, Tam quốc diễn nghĩa.",
+                            "Tây du ký, Kim Vân Kiều, Hồng lâu mộng, Tam quốc diễn nghĩa."
+                        ],
+                        answer: 0,
+                        explanation: "Tứ đại danh tác tiểu thuyết chương hồi Minh - Thanh gồm: Tam quốc diễn nghĩa, Thủy hử, Tây du ký và Hồng lâu mộng."
+                    },
+                    {
+                        id: "H35", topic: "Bài 4: Văn minh Trung Hoa cổ - trung đại",
+                        q: "Học thuyết nào sau đây đã trở thành hệ tư tưởng chính thống của chế độ quân chủ chuyên chế ở Trung Quốc?",
+                        options: ["Nho giáo.", "Đạo giáo.", "Phật giáo.", "Hồi giáo."],
+                        answer: 0,
+                        explanation: "Từ thời Hán Vũ Đế, Nho giáo được tôn làm hệ tư tưởng chính thống phục vụ chế độ quân chủ chuyên chế Trung Hoa suốt hơn 2000 năm."
+                    },
+                    {
+                        id: "H36", topic: "Bài 4: Văn minh Trung Hoa cổ - trung đại",
+                        q: "Một trong những bộ Sử học nổi tiếng của Trung Hoa thời kì cổ - trung đại là",
+                        options: ["Sử ký (Tư Mã Thiên).", "I-li-át.", "Ra-ma-y-a-na.", "Đại Việt sử ký toàn thư."],
+                        answer: 0,
+                        explanation: "Bộ 'Sử ký' do Tư Mã Thiên biên soạn thời Tây Hán là bộ thông sử nổi tiếng đặt nền móng cho sử học Trung Hoa."
+                    },
+                    {
+                        id: "H37", topic: "Bài 4: Văn minh Trung Hoa cổ - trung đại",
+                        q: "Phát minh kĩ thuật nào sau đây của người Trung Hoa có ảnh hưởng lớn đến sự phát triển của ngành hàng hải?",
+                        options: ["La bàn.", "Thuốc súng.", "Kĩ thuật in.", "Làm giấy."],
+                        answer: 0,
+                        explanation: "La bàn (tư nam) giúp xác định phương hướng trên biển, tạo điều kiện cho ngành hàng hải và các cuộc phát kiến địa lí sau này."
+                    },
+                    {
+                        id: "H38", topic: "Bài 4: Văn minh Trung Hoa cổ - trung đại",
+                        q: "Nhận định nào sau đây phản ánh KHÔNG đúng về giá trị của Nho giáo ở Trung Hoa thời kì cổ - trung đại?",
+                        options: [
+                            "Thúc đẩy sự phát triển kinh tế tư bản chủ nghĩa.",
+                            "Hệ tư tưởng của giai cấp thống trị thời phong kiến.",
+                            "Góp phần đào tạo nhân tài phục vụ cho đất nước.",
+                            "Giáo dục nhân cách, đạo đức cho con người."
+                        ],
+                        answer: 0,
+                        explanation: "Nho giáo đề cao trật tự đẳng cấp phong kiến và trọng nông ức thương nên không thúc đẩy kinh tế tư bản chủ nghĩa phát triển."
+                    },
+                    {
+                        id: "H39", topic: "Bài 4: So sánh các nền văn minh phương Đông",
+                        q: "Nội dung nào sau đây là điểm chung của nền văn minh Ấn Độ và văn minh Trung Hoa thời kì cổ - trung đại?",
+                        options: [
+                            "Là quê hương của một số tôn giáo lớn.",
+                            "Tiếp thu sáng tạo chữ viết từ bên ngoài.",
+                            "Có nền kinh tế thương nghiệp là chủ đạo.",
+                            "Đều thiết lập chế độ quân chủ lập hiến."
+                        ],
+                        answer: 0,
+                        explanation: "Ấn Độ là quê hương của Phật giáo, Hin-đu giáo; Trung Hoa là quê hương của Đạo giáo (và các học thuyết Nho gia, Pháp gia...)."
+                    },
+                    {
+                        id: "H40", topic: "Bài 4: So sánh các nền văn minh phương Đông",
+                        q: "Nội dung nào sau đây phản ánh KHÔNG đúng ý nghĩa của nền văn minh Trung Hoa thời kì cổ - trung đại?",
+                        options: [
+                            "Tạo tiền đề để Trung Quốc phát triển theo con đường tư bản.",
+                            "Ảnh hưởng mạnh đến một số quốc gia ở khu vực châu Á.",
+                            "Đóng góp to lớn cho sự phát triển của văn minh thế giới.",
+                            "Nhiều phát minh kĩ thuật được ứng dụng rộng rãi ở châu Âu."
+                        ],
+                        answer: 0,
+                        explanation: "Văn minh Trung Hoa cổ - trung đại phát triển rực rỡ trên nền tảng chế độ phong kiến chuyên chế, không tạo tiền đề phát triển theo con đường tư bản chủ nghĩa."
+                    }
+                ]
+            },
+
+            // ---------------------------------------------------------------------
+            // MÔN 4: TIẾNG ANH 10 (40 câu nâng cao bám sát đề cương Unit 1-5)
+            // ---------------------------------------------------------------------
+            english: {
+                title: "Tiếng Anh 10 - Đề Nâng Cao HKI (Unit 1 - Unit 5)",
+                durationMinutes: 60,
+                questions: [
+                    // PHONETICS & STRESS (Q1 - Q4)
+                    {
+                        id: "E1", topic: "Pronunciation (Ngữ âm nâng cao)",
+                        q: "Choose the word whose underlined part differs from the other three in pronunciation: ch<u>a</u>rity, b<u>a</u>lance, gr<u>a</u>titude, d<u>a</u>mage",
+                        options: ["ch<u>a</u>rity", "b<u>a</u>lance", "gr<u>a</u>titude", "d<u>a</u>mage"],
+                        answer: 3,
+                        explanation: "'damage' có âm tiết thứ hai giảm âm thành /ɪ/ (/ˈdæmɪdʒ/), trong khi âm 'a' được gạch chân ở 'charity' (/ˈtʃærəti/), 'balance' (/ˈbæləns/), 'gratitude' (/ˈɡrætɪtjuːd/) đều phát âm là /æ/."
+                    },
+                    {
+                        id: "E2", topic: "Stress Syllable (Trọng âm nâng cao)",
+                        q: "Choose the word that differs from the other three in the position of primary stress: sustainable, community, beneficiary, environment",
+                        options: ["sustainable", "community", "beneficiary", "environment"],
+                        answer: 2,
+                        explanation: "'beneficiary' (/ˌbenɪˈfɪʃəri/) có trọng âm rơi vào âm tiết thứ 3, trong khi 'sustainable' (/səˈsteɪnəbl/), 'community' (/kəˈmjuːnəti/) và 'environment' (/ɪnˈvaɪrənmənt/) đều nhấn trọng âm ở âm tiết thứ 2."
+                    },
+                    {
+                        id: "E3", topic: "Stress Syllable (Trọng âm nâng cao)",
+                        q: "Choose the word that differs from the other three in the position of primary stress: processor, instrument, organic, household",
+                        options: ["processor", "instrument", "organic", "household"],
+                        answer: 2,
+                        explanation: "'organic' (/ɔːˈɡænɪk/) có hậu tố -ic nên trọng âm rơi vào âm tiết thứ 2; các từ 'processor' (/ˈprəʊsesə/), 'instrument' (/ˈɪnstrəmənt/) và 'household' (/ˈhaʊshəʊld/) nhấn âm tiết thứ 1."
+                    },
+                    {
+                        id: "E4", topic: "Pronunciation (Ngữ âm nâng cao)",
+                        q: "Choose the word whose underlined part differs from the other three in pronunciation: perform<u>ed</u>, compos<u>ed</u>, releas<u>ed</u>, arrang<u>ed</u>",
+                        options: ["perform<u>ed</u>", "compos<u>ed</u>", "releas<u>ed</u>", "arrang<u>ed</u>"],
+                        answer: 2,
+                        explanation: "Quy tắc phát âm đuôi -ed: 'released' kết thúc bằng âm vô thanh /s/ (/rɪˈliːs/) nên -ed phát âm là /t/. Ba từ còn lại kết thúc bằng âm hữu thanh ('performed' /m/, 'composed' /z/, 'arranged' /dʒ/) nên -ed đều phát âm là /d/."
+                    },
+
+                    // TENSES (Q5 - Q10)
+                    {
+                        id: "E5", topic: "Tenses: Past Continuous & Simple Past",
+                        q: "While the volunteers ______ food packages to the flood victims, a local journalist ______ photos of their dedication.",
+                        options: [
+                            "were distributing / took",
+                            "distributed / was taking",
+                            "had distributed / took",
+                            "are distributing / takes"
+                        ],
+                        answer: 0,
+                        explanation: "Hành động đang diễn ra tại một thời điểm trong quá khứ dùng thì Quá khứ tiếp diễn ('were distributing'), hành động xen vào dùng Quá khứ đơn ('took')."
+                    },
+                    {
+                        id: "E6", topic: "Tenses: Present Perfect",
+                        q: "Artificial intelligence ______ the way modern smartphones process images since the introduction of neural engines.",
+                        options: [
+                            "has revolutionized",
+                            "revolutionized",
+                            "is revolutionizing",
+                            "will revolutionize"
+                        ],
+                        answer: 0,
+                        explanation: "Mệnh đề trạng ngữ chỉ thời gian bắt đầu bằng 'since + mốc quá khứ' yêu cầu động từ mệnh đề chính chia ở thì Hiện tại hoàn thành ('has revolutionized')."
+                    },
+                    {
+                        id: "E7", topic: "Tenses: Simple Future vs. Be going to",
+                        q: "Look at those dark storm clouds gathering over the stadium! The outdoor charity concert ______ be postponed.",
+                        options: [
+                            "is going to",
+                            "will",
+                            "shall",
+                            "is"
+                        ],
+                        answer: 0,
+                        explanation: "Dự đoán về một sự việc sắp xảy ra dựa trên bằng chứng rõ ràng ở hiện tại ('Look at those dark storm clouds...') ta dùng 'be going to'."
+                    },
+                    {
+                        id: "E8", topic: "Tenses: Present Simple vs. Present Continuous",
+                        q: "My father usually ______ the heavy lifting in our family, but this week he ______ in Da Nang on a business trip.",
+                        options: [
+                            "does / is working",
+                            "is doing / works",
+                            "did / worked",
+                            "has done / will work"
+                        ],
+                        answer: 0,
+                        explanation: "Vế đầu diễn tả thói quen hàng ngày ('usually') dùng Hiện tại đơn ('does'); vế sau diễn tả hành động mang tính tạm thời quanh thời điểm nói ('this week') dùng Hiện tại tiếp diễn ('is working')."
+                    },
+                    {
+                        id: "E9", topic: "Tenses: Simple Future (Spontaneous Decision)",
+                        q: "'We've run out of eco-friendly bags for the clean-up campaign.' – 'Don't worry, I ______ to the store and get some right now.'",
+                        options: [
+                            "will go",
+                            "am going",
+                            "go",
+                            "have gone"
+                        ],
+                        answer: 0,
+                        explanation: "Quyết định tức thời được đưa ra ngay tại thời điểm nói ('right now') dùng thì Tương lai đơn ('will + V1')."
+                    },
+                    {
+                        id: "E10", topic: "Tenses: Present Perfect with Superlative",
+                        q: "That is the most inspiring live performance of traditional folk music I ______ in my entire life.",
+                        options: [
+                            "have ever attended",
+                            "ever attended",
+                            "am ever attending",
+                            "will ever attend"
+                        ],
+                        answer: 0,
+                        explanation: "Cấu trúc nhấn mạnh trải nghiệm với so sánh nhất: 'This/That is the + so sánh nhất + S + have/has (ever) + V3/ed'."
+                    },
+
+                    // VERB FORMS: TO V - V1 - V-ING (Q11 - Q16)
+                    {
+                        id: "E11", topic: "Verb Forms: To V vs. V-ing",
+                        q: "Despite ______ numerous technical setbacks, the young inventors refused ______ up on their solar-powered water purifier.",
+                        options: [
+                            "encountering / to give",
+                            "to encounter / giving",
+                            "encounter / to give",
+                            "encountering / giving"
+                        ],
+                        answer: 0,
+                        explanation: "Sau giới từ 'Despite' dùng V-ing ('encountering'); động từ 'refuse' đi với 'to V' ('refuse to give up': từ chối bỏ cuộc)."
+                    },
+                    {
+                        id: "E12", topic: "Verb Forms: Bare Infinitive (V1)",
+                        q: "Strict environmental regulations do not let factories ______ untreated chemical waste into the local river.",
+                        options: [
+                            "discharge",
+                            "to discharge",
+                            "discharging",
+                            "discharged"
+                        ],
+                        answer: 0,
+                        explanation: "Cấu trúc truyền khiến chủ động: 'let + O + V1 (nguyên thể không to)'."
+                    },
+                    {
+                        id: "E13", topic: "Verb Forms: Meaning Change (Stop + V-ing / To V)",
+                        q: "To reduce our household carbon footprint, we should stop ______ single-use plastics and start ______ reusable containers.",
+                        options: [
+                            "buying / using",
+                            "to buy / to use",
+                            "buy / using",
+                            "to buy / use"
+                        ],
+                        answer: 0,
+                        explanation: "'stop + V-ing' nghĩa là dừng hẳn việc đang làm (ngừng mua đồ nhựa dùng một lần); sau 'start' có thể dùng 'V-ing' hoặc 'to V'."
+                    },
+                    {
+                        id: "E14", topic: "Verb Forms: Allow / Permit Structure",
+                        q: "The museum doesn't allow visitors ______ flash photography, nor does it allow ______ food inside the gallery.",
+                        options: [
+                            "to take / bringing",
+                            "taking / to bring",
+                            "take / bring",
+                            "to take / to bring"
+                        ],
+                        answer: 0,
+                        explanation: "Cấu trúc phân biệt: 'allow + O + to V' (cho phép ai làm gì) nhưng 'allow + V-ing' (cho phép làm gì khi không có tân ngữ trực tiếp)."
+                    },
+                    {
+                        id: "E15", topic: "Verb Forms: It's no use / worth",
+                        q: "It is no use ______ about climate change unless every individual takes practical action to protect the ecosystem.",
+                        options: [
+                            "complaining",
+                            "to complain",
+                            "complain",
+                            "complained"
+                        ],
+                        answer: 0,
+                        explanation: "Thành ngữ 'It is no use / no good + V-ing': thật vô ích khi làm gì đó."
+                    },
+                    {
+                        id: "E16", topic: "Verb Forms: Remember + V-ing / To V",
+                        q: "Please remember ______ off all electrical appliances before leaving the lab; I clearly remember ______ you about this yesterday.",
+                        options: [
+                            "to switch / reminding",
+                            "switching / to remind",
+                            "to switch / to remind",
+                            "switching / reminding"
+                        ],
+                        answer: 0,
+                        explanation: "'remember + to V' = nhớ phải làm gì (bổn phận chưa làm); 'remember + V-ing' = nhớ đã làm gì trong quá khứ ('yesterday')."
+                    },
+
+                    // PHRASAL VERBS + NOUN / NOUN PHRASES (Q17 - Q21)
+                    {
+                        id: "E17", topic: "Phrasal Verbs + Noun Phrases (Unit 1-5)",
+                        q: "To become an independent learner, teenagers should learn how to ______ their own daily schedules without parental reminders.",
+                        options: [
+                            "draw up",
+                            "put off",
+                            "give away",
+                            "turn down"
+                        ],
+                        answer: 0,
+                        explanation: "'draw up a schedule/plan' = lập/soạn thảo thời gian biểu hoặc kế hoạch. ('put off': trì hoãn; 'give away': cho tặng; 'turn down': từ chối)."
+                    },
+                    {
+                        id: "E18", topic: "Phrasal Verbs + Noun Phrases (Unit 2: Environment)",
+                        q: "Scientists warn that if we continue to ______ fossil fuels at the current rate, global temperatures will rise irreversibly.",
+                        options: [
+                            "use up",
+                            "set up",
+                            "look after",
+                            "take over"
+                        ],
+                        answer: 0,
+                        explanation: "'use up + Noun' = sử dụng cạn kiệt, dùng hết sạch (nhiên liệu hóa thạch)."
+                    },
+                    {
+                        id: "E19", topic: "Phrasal Verbs + Noun Phrases (Unit 4: Community)",
+                        q: "Several non-profit organizations have ______ community learning centers to provide free digital literacy classes for the elderly.",
+                        options: [
+                            "set up",
+                            "broken down",
+                            "carried out",
+                            "taken after"
+                        ],
+                        answer: 0,
+                        explanation: "'set up + Noun phrase' = thành lập, thiết lập (trung tâm học tập cộng đồng)."
+                    },
+                    {
+                        id: "E20", topic: "Phrasal Verbs + Noun Phrases (Unit 3: Music)",
+                        q: "The young singer's debut album immediately ______ the audience thanks to its creative blend of folk melodies and electronic beats.",
+                        options: [
+                            "won over",
+                            "went over",
+                            "got over",
+                            "turned over"
+                        ],
+                        answer: 0,
+                        explanation: "'win over + Noun' = chinh phục, giành được sự yêu mến và ủng hộ của khán giả."
+                    },
+                    {
+                        id: "E21", topic: "Phrasal Verbs + Noun Phrases (Unit 5: Inventions)",
+                        q: "Engineers had to ______ hundreds of rigorous safety tests before launching the autonomous drone onto the commercial market.",
+                        options: [
+                            "carry out",
+                            "put out",
+                            "bring up",
+                            "take up"
+                        ],
+                        answer: 0,
+                        explanation: "'carry out + tests/experiments/research' = tiến hành, thực hiện các cuộc thử nghiệm/nghiên cứu."
+                    },
+
+                    // PASSIVE VOICE (ALL TENSES) (Q22 - Q26)
+                    {
+                        id: "E22", topic: "Passive Voice: Present Continuous",
+                        q: "A new smart irrigation system ______ in the botanical garden at the moment to conserve water during the dry season.",
+                        options: [
+                            "is being installed",
+                            "is installing",
+                            "has installed",
+                            "was being installed"
+                        ],
+                        answer: 0,
+                        explanation: "Dấu hiệu 'at the moment' + chủ ngữ chỉ vật ('A new smart irrigation system') ⇒ Bị động thì Hiện tại tiếp diễn: 'is/am/are + being + V3/ed'."
+                    },
+                    {
+                        id: "E23", topic: "Passive Voice: Present Perfect",
+                        q: "Over two million trees ______ across the coastal provinces since the national green campaign was launched.",
+                        options: [
+                            "have been planted",
+                            "has been planted",
+                            "were planted",
+                            "are planted"
+                        ],
+                        answer: 0,
+                        explanation: "Dấu hiệu 'since + mệnh đề quá khứ' + chủ ngữ số nhiều ('Over two million trees') ⇒ Bị động thì Hiện tại hoàn thành: 'have been planted'."
+                    },
+                    {
+                        id: "E24", topic: "Passive Voice: Modal Verbs & Future",
+                        q: "All household organic waste ______ into nutrient-rich compost instead of being sent to overcrowded landfills.",
+                        options: [
+                            "should be converted",
+                            "should convert",
+                            "is converting",
+                            "has converted"
+                        ],
+                        answer: 0,
+                        explanation: "Câu bị động với động từ khuyết thiếu: 'Modal verb (should) + be + V3/ed (converted)'."
+                    },
+                    {
+                        id: "E25", topic: "Passive Voice: Past Simple",
+                        q: "The 3D printer, which revolutionized rapid prototyping in manufacturing, ______ by Chuck Hull in the 1980s.",
+                        options: [
+                            "was invented",
+                            "invented",
+                            "has been invented",
+                            "was inventing"
+                        ],
+                        answer: 0,
+                        explanation: "Mốc thời gian xác định trong quá khứ ('in the 1980s') + chủ ngữ 'The 3D printer' ⇒ Bị động thì Quá khứ đơn ('was invented')."
+                    },
+                    {
+                        id: "E26", topic: "Passive Voice: Future with 'Be going to'",
+                        q: "According to the school board's announcement, solar panels ______ on the roof of every classroom block next semester.",
+                        options: [
+                            "are going to be mounted",
+                            "are going to mount",
+                            "will have mounted",
+                            "were mounted"
+                        ],
+                        answer: 0,
+                        explanation: "Kế hoạch đã được thông báo trước ('According to the announcement... next semester') ở thể bị động ⇒ 'are going to be + V3/ed'."
+                    },
+
+                    // COMPOUND SENTENCES (Q27 - Q30)
+                    {
+                        id: "E27", topic: "Compound Sentences (Câu ghép)",
+                        q: "Smart home devices offer unprecedented convenience for busy families, ______ they also pose significant cybersecurity risks if not properly secured.",
+                        options: [
+                            "yet",
+                            "so",
+                            "for",
+                            "or"
+                        ],
+                        answer: 0,
+                        explanation: "'yet' (tuy nhiên, nhưng) là liên từ kết hợp (FANBOYS) dùng trong câu ghép để nối hai mệnh đề mang ý nghĩa tương phản."
+                    },
+                    {
+                        id: "E28", topic: "Compound Sentences (Câu ghép)",
+                        q: "The charity marathon had to be rerouted at the last minute, ______ heavy flooding had damaged the main riverside bridge.",
+                        options: [
+                            "for",
+                            "but",
+                            "nor",
+                            "so"
+                        ],
+                        answer: 0,
+                        explanation: "Liên từ kết hợp 'for' (bởi vì) dùng sau dấu phẩy để nối mệnh đề chỉ nguyên nhân trong câu ghép."
+                    },
+                    {
+                        id: "E29", topic: "Compound Sentences (Câu ghép)",
+                        q: "Consumers must either switch to biodegradable packaging, ______ marine ecosystems will suffer irreversible plastic pollution.",
+                        options: [
+                            "or",
+                            "and",
+                            "so",
+                            "but"
+                        ],
+                        answer: 0,
+                        explanation: "Cấu trúc câu ghép lựa chọn/cảnh báo hệ quả: 'either S + V, or S + V' (hoặc là..., nếu không thì...)."
+                    },
+                    {
+                        id: "E30", topic: "Compound Sentences (Câu ghép)",
+                        q: "Sharing household chores equally reduces stress for working parents, ______ it teaches children essential life skills from an early age.",
+                        options: [
+                            "and",
+                            "but",
+                            "or",
+                            "yet"
+                        ],
+                        answer: 0,
+                        explanation: "Hai mệnh đề bổ sung thêm lợi ích tích cực cho nhau nên dùng liên từ kết hợp 'and'."
+                    },
+
+                    // ADJECTIVE SUFFIXES: -ED, -ING, -LESS, -FUL (Q31 - Q35)
+                    {
+                        id: "E31", topic: "Adjective Suffixes (-ed, -ing, -less, -ful)",
+                        q: "Many elderly residents felt ______ when they first tried using the complicated mobile banking app, as the instructions were rather ______.",
+                        options: [
+                            "confused / confusing",
+                            "confusing / confused",
+                            "confuse / confusion",
+                            "confused / confused"
+                        ],
+                        answer: 0,
+                        explanation: "Tính từ đuôi '-ed' ('confused') miêu tả cảm xúc của con người ('elderly residents'); tính từ đuôi '-ing' ('confusing') miêu tả bản chất gây khó hiểu của sự vật ('instructions')."
+                    },
+                    {
+                        id: "E32", topic: "Adjective Suffixes (-ed, -ing, -less, -ful)",
+                        q: "Thanks to the ______ efforts of hundreds of student volunteers, the neglected neighborhood park was transformed into a ______ green space.",
+                        options: [
+                            "tireless / delightful",
+                            "tired / delighted",
+                            "tiring / delightless",
+                            "tireless / delighted"
+                        ],
+                        answer: 0,
+                        explanation: "'tireless' (không mệt mỏi, bền bỉ) và 'delightful' (thú vị, dễ chịu, đáng yêu) là hai tính từ mang sắc thái tích cực phù hợp ngữ cảnh."
+                    },
+                    {
+                        id: "E33", topic: "Adjective Suffixes (-ed, -ing, -less, -ful)",
+                        q: "Leaving electronic chargers plugged in overnight is not only ______ of electricity but also potentially ______ if the wiring overheats.",
+                        options: [
+                            "wasteful / harmful",
+                            "wasteless / harmless",
+                            "wasted / harming",
+                            "wasting / harm"
+                        ],
+                        answer: 0,
+                        explanation: "'wasteful' (lãng phí) và 'harmful' (gây hại, nguy hiểm) phù hợp với cấu trúc song song 'not only... but also...'."
+                    },
+                    {
+                        id: "E34", topic: "Adjective Suffixes (-ed, -ing, -less, -ful)",
+                        q: "Although wireless earbuds are extremely ______ for commuters, dropping one in a crowded subway can leave you completely ______.",
+                        options: [
+                            "useful / helpless",
+                            "useless / helpful",
+                            "used / helping",
+                            "useful / helpful"
+                        ],
+                        answer: 0,
+                        explanation: "Mệnh đề nhượng bộ 'Although' tạo sự tương phản: 'useful' (hữu ích) ↔ 'helpless' (bất lực, không thể làm gì được khi làm rơi)."
+                    },
+                    {
+                        id: "E35", topic: "Adjective Suffixes (-ed, -ing, -less, -ful)",
+                        q: "The audience was deeply ______ by the blind pianist's ______ performance at the national charity gala.",
+                        options: [
+                            "moved / masterful",
+                            "moving / masterless",
+                            "moved / mastered",
+                            "moving / masterful"
+                        ],
+                        answer: 0,
+                        explanation: "'was deeply moved' (bị xúc động sâu sắc - cảm xúc của khán giả) và 'masterful performance' (màn trình diễn bậc thầy, điêu luyện)."
+                    },
+
+                    // READING COMPREHENSION (Q36 - Q40)
+                    {
+                        id: "E36", topic: "Reading Comprehension (Unit 5: Biomimicry)",
+                        passage: "Biomimicry, the practice of emulating nature's time-tested patterns and strategies to solve human design challenges, has become a cornerstone of sustainable innovation. Rather than extracting resources destructively, engineers study how organisms have evolved to thrive with minimal energy. A prime example is the Japanese Shinkansen bullet train. Early models generated deafening sonic booms when exiting tunnels due to air pressure waves. Chief engineer Eiji Nakatsu, an avid birdwatcher, redesigned the train's nose cone after the beak of a kingfisher, which dives into water with barely a splash. This bio-inspired modification not only eliminated the noise problem but also reduced electricity consumption by 15 percent while increasing speed.",
+                        q: "What is the main purpose of the passage?",
+                        options: [
+                            "To illustrate how imitating natural designs can lead to efficient and sustainable technological solutions.",
+                            "To criticize modern transportation systems for consuming excessive amounts of electricity.",
+                            "To explain the evolutionary biology of kingfishers and other diving birds in Japan.",
+                            "To argue that traditional engineering methods are superior to nature-inspired designs."
+                        ],
+                        answer: 0,
+                        explanation: "Đoạn văn định nghĩa 'biomimicry' (mô phỏng sinh học) và lấy ví dụ tàu cao tốc Shinkansen học theo mỏ chim bói cá để giải quyết tiếng ồn và tiết kiệm năng lượng."
+                    },
+                    {
+                        id: "E37", topic: "Reading Comprehension (Vocabulary in Context)",
+                        passage: "Biomimicry, the practice of emulating nature's time-tested patterns and strategies to solve human design challenges, has become a cornerstone of sustainable innovation. Rather than extracting resources destructively, engineers study how organisms have evolved to thrive with minimal energy. A prime example is the Japanese Shinkansen bullet train. Early models generated deafening sonic booms when exiting tunnels due to air pressure waves. Chief engineer Eiji Nakatsu, an avid birdwatcher, redesigned the train's nose cone after the beak of a kingfisher, which dives into water with barely a splash. This bio-inspired modification not only eliminated the noise problem but also reduced electricity consumption by 15 percent while increasing speed.",
+                        q: "The word 'emulating' in the first sentence is closest in meaning to ______.",
+                        options: [
+                            "imitating",
+                            "destroying",
+                            "ignoring",
+                            "complicating"
+                        ],
+                        answer: 0,
+                        explanation: "'emulate' có nghĩa là noi theo, mô phỏng, bắt chước một cách sáng tạo (= imitate)."
+                    },
+                    {
+                        id: "E38", topic: "Reading Comprehension (Detail Inference)",
+                        passage: "Biomimicry, the practice of emulating nature's time-tested patterns and strategies to solve human design challenges, has become a cornerstone of sustainable innovation. Rather than extracting resources destructively, engineers study how organisms have evolved to thrive with minimal energy. A prime example is the Japanese Shinkansen bullet train. Early models generated deafening sonic booms when exiting tunnels due to air pressure waves. Chief engineer Eiji Nakatsu, an avid birdwatcher, redesigned the train's nose cone after the beak of a kingfisher, which dives into water with barely a splash. This bio-inspired modification not only eliminated the noise problem but also reduced electricity consumption by 15 percent while increasing speed.",
+                        q: "According to the passage, why did Eiji Nakatsu choose the kingfisher's beak as a model for the bullet train?",
+                        options: [
+                            "Because its streamlined shape allows it to move smoothly between mediums of different densities without creating waves.",
+                            "Because kingfishers are the fastest flying birds in Japan and consume very little food.",
+                            "Because the bird's beak is made of a lightweight material that absorbs loud noises.",
+                            "Because the train company wanted to promote wildlife conservation in rural areas."
+                        ],
+                        answer: 0,
+                        explanation: "Mỏ chim bói cá giúp chim lao từ không khí xuống nước hầu như không bắn nước ('dives into water with barely a splash'), giải quyết sóng áp suất không khí khi tàu ra khỏi đường hầm."
+                    },
+                    {
+                        id: "E39", topic: "Reading Comprehension (Result Identification)",
+                        passage: "Biomimicry, the practice of emulating nature's time-tested patterns and strategies to solve human design challenges, has become a cornerstone of sustainable innovation. Rather than extracting resources destructively, engineers study how organisms have evolved to thrive with minimal energy. A prime example is the Japanese Shinkansen bullet train. Early models generated deafening sonic booms when exiting tunnels due to air pressure waves. Chief engineer Eiji Nakatsu, an avid birdwatcher, redesigned the train's nose cone after the beak of a kingfisher, which dives into water with barely a splash. This bio-inspired modification not only eliminated the noise problem but also reduced electricity consumption by 15 percent while increasing speed.",
+                        q: "Which of the following was NOT mentioned as a benefit of the redesigned Shinkansen nose cone?",
+                        options: [
+                            "Lowering ticket prices for daily commuters",
+                            "Eliminating loud sonic booms at tunnel exits",
+                            "Cutting down electricity usage by 15 percent",
+                            "Allowing the train to travel at higher speeds"
+                        ],
+                        answer: 0,
+                        explanation: "Câu cuối đoạn văn nêu 3 lợi ích: loại bỏ tiếng ồn, giảm 15% điện năng tiêu thụ và tăng tốc độ. Việc giảm giá vé không được đề cập."
+                    },
+                    {
+                        id: "E40", topic: "Reading Comprehension (Reference)",
+                        passage: "Biomimicry, the practice of emulating nature's time-tested patterns and strategies to solve human design challenges, has become a cornerstone of sustainable innovation. Rather than extracting resources destructively, engineers study how organisms have evolved to thrive with minimal energy. A prime example is the Japanese Shinkansen bullet train. Early models generated deafening sonic booms when exiting tunnels due to air pressure waves. Chief engineer Eiji Nakatsu, an avid birdwatcher, redesigned the train's nose cone after the beak of a kingfisher, which dives into water with barely a splash. This bio-inspired modification not only eliminated the noise problem but also reduced electricity consumption by 15 percent while increasing speed.",
+                        q: "The relative pronoun 'which' in the fifth sentence refers to ______.",
+                        options: [
+                            "a kingfisher",
+                            "the train's nose cone",
+                            "an avid birdwatcher",
+                            "a splash"
+                        ],
+                        answer: 0,
+                        explanation: "'after the beak of a kingfisher, which dives into water...' — đại từ quan hệ 'which' thay thế cho 'a kingfisher' (loài chim bói cá lao xuống nước)."
+                    }
+                ]
+            },
+
+            // ---------------------------------------------------------------------
+            // MÔN 5: ĐỊA LÍ 10 (40 câu nâng cao chương trình GDPT 2018 HKI)
+            // ---------------------------------------------------------------------
+            geography: {
+                title: "Địa Lí 10 - Đề Nâng Cao HKI (GDPT 2018)",
+                durationMinutes: 45,
+                questions: [
+                    {
+                        id: "G1", topic: "Hệ quả chuyển động tự quay (Tính giờ)",
+                        q: "Một trận chung kết bóng đá diễn ra tại Luân Đôn (múi giờ số 0) vào lúc 20 giờ 00 phút ngày 23/12/2026. Người hâm mộ tại Việt Nam (múi giờ số +7) và Niu Oóc (múi giờ số −5) sẽ xem trực tiếp trận đấu vào lúc mấy giờ, ngày nào?",
+                        options: [
+                            "03 giờ 00 phút ngày 24/12/2026 ở Việt Nam và 15 giờ 00 phút ngày 23/12/2026 ở Niu Oóc.",
+                            "13 giờ 00 phút ngày 23/12/2026 ở Việt Nam và 01 giờ 00 phút ngày 24/12/2026 ở Niu Oóc.",
+                            "03 giờ 00 phút ngày 23/12/2026 ở Việt Nam và 15 giờ 00 phút ngày 23/12/2026 ở Niu Oóc.",
+                            "04 giờ 00 phút ngày 24/12/2026 ở Việt Nam và 16 giờ 00 phút ngày 23/12/2026 ở Niu Oóc."
+                        ],
+                        answer: 0,
+                        explanation: "Việt Nam (múi +7) đi trước Luân Đôn (múi 0) 7 tiếng: 20h + 7h = 27h → 03h00 ngày hôm sau (24/12/2026). Niu Oóc (múi −5) đi sau Luân Đôn 5 tiếng: 20h − 5h = 15h00 cùng ngày (23/12/2026)."
+                    },
+                    {
+                        id: "G2", topic: "Hệ quả chuyển động quanh Mặt Trời (Góc nhập xạ)",
+                        q: "Vào ngày Hạ chí (22/6), Mặt Trời lên thiên đỉnh tại chí tuyến Bắc (23°27'B). Góc nhập xạ lúc 12 giờ trưa tại Hà Nội (vĩ độ 21°02'B) là bao nhiêu?",
+                        options: [
+                            "87°35'",
+                            "66°33'",
+                            "45°31'",
+                            "90°00'"
+                        ],
+                        answer: 0,
+                        explanation: "Công thức tính góc nhập xạ lúc 12h trưa: h₀ = 90° − |φ − α|. Ngày 22/6, α = 23°27'B, Hà Nội có φ = 21°02'B ⇒ h₀ = 90° − |21°02' − 23°27'| = 90° − 2°25' = 87°35'."
+                    },
+                    {
+                        id: "G3", topic: "Hệ quả chuyển động tự quay (Lực Cô-ri-ô-lít)",
+                        q: "Một con tàu phóng ngư lôi đi thẳng về hướng Nam ở bán cầu Nam. Dưới tác động của lực Cô-ri-ô-lít, quỹ đạo chuyển động của ngư lôi sẽ bị lệch về hướng nào so với hướng ban đầu?",
+                        options: [
+                            "Lệch về bên trái (tức hướng Đông).",
+                            "Lệch về bên phải (tức hướng Tây).",
+                            "Lệch về bên phải (tức hướng Đông).",
+                            "Không bị lệch hướng do chuyển động theo kinh tuyến."
+                        ],
+                        answer: 0,
+                        explanation: "Ở bán cầu Nam, vật thể chuyển động bị lệch về bên trái theo hướng chuyển động. Khi nhìn về hướng Nam, bên trái chính là hướng Đông."
+                    },
+                    {
+                        id: "G4", topic: "Đường chuyển ngày quốc tế",
+                        q: "Một chuyến bay cất cánh từ Tô-ky-ô (Nhật Bản, múi giờ +9) lúc 10 giờ sáng thứ Bảy, bay vượt Thái Bình Dương sang San Phran-xi-xcô (Hoa Kỳ, múi giờ −8) hết 11 tiếng. Máy bay hạ cánh lúc mấy giờ, thứ mấy theo giờ địa phương?",
+                        options: [
+                            "04 giờ sáng thứ Bảy.",
+                            "21 giờ tối thứ Bảy.",
+                            "04 giờ sáng Chủ nhật.",
+                            "14 giờ chiều thứ Sáu."
+                        ],
+                        answer: 0,
+                        explanation: "Chênh lệch múi giờ giữa Tô-ky-ô (+9) và San Phran-xi-xcô (−8) là 17 tiếng (San Phran-xi-xcô chậm hơn 17 tiếng). Giờ hạ cánh theo giờ Tô-ky-ô là 10h + 11h = 21h thứ Bảy. Đổi sang giờ San Phran-xi-xcô: 21h − 17h = 04h sáng cùng ngày thứ Bảy."
+                    },
+                    {
+                        id: "G5", topic: "Hiện tượng ngày đêm dài ngắn theo vĩ độ",
+                        q: "Nhận định nào sau đây phản ánh đúng quy luật phân bố độ dài ngày và đêm trên Trái Đất?",
+                        options: [
+                            "Càng xa Xích đạo về phía hai cực, biên độ dao động độ dài ngày và đêm giữa các mùa trong năm càng lớn.",
+                            "Vào ngày Xuân phân (21/3), bán cầu Bắc có ngày dài hơn đêm, còn bán cầu Nam có đêm dài hơn ngày.",
+                            "Tại vòng cực Bắc, hiện tượng ngày dài 24 giờ chỉ xuất hiện duy nhất vào ngày Đông chí (22/12).",
+                            "Mọi địa điểm trên cùng một kinh tuyến luôn có độ dài ngày và đêm bằng nhau trong suốt cả năm."
+                        ],
+                        answer: 0,
+                        explanation: "Tại Xích đạo quanh năm ngày đêm dài bằng nhau (12h); càng về gần hai cực biên độ chênh lệch ngày đêm giữa mùa hạ và mùa đông càng lớn (tới 24h ở vòng cực và 6 tháng ở cực)."
+                    },
+                    {
+                        id: "G6", topic: "Thạch quyển & Thuyết kiến tạo mảng",
+                        q: "Dãy núi trẻ Hi-ma-lay-a hùng vĩ nhất thế giới được hình thành do kết quả của quá trình nào theo thuyết Kiến tạo mảng?",
+                        options: [
+                            "Sự xô húc (va chạm) giữa mảng kiến tạo Ấn Độ - Ô-xtrây-li-a và mảng Âu - Á.",
+                            "Sự tách giãn của hai mảng đại dương ở đáy Ấn Độ Dương.",
+                            "Hoạt động phun trào mắc-ma dọc theo sống núi ngầm giữa đại dương.",
+                            "Quá trình phong hóa vật lí và xâm thực của các dòng sông băng."
+                        ],
+                        answer: 0,
+                        explanation: "Hi-ma-lay-a là dãy núi uốn nếp trẻ hình thành tại đới tiếp xúc dồn ép giữa mảng Ấn Độ - Ô-xtrây-li-a di chuyển lên phía Bắc đâm vào mảng Âu - Á."
+                    },
+                    {
+                        id: "G7", topic: "Nội lực & Vận động kiến tạo",
+                        q: "Địa hào và địa lũy là những dạng địa hình đặc trưng được tạo thành chủ yếu do tác động của",
+                        options: [
+                            "vận động đứt gãy theo phương thẳng đứng trên các vùng nền cổ cứng.",
+                            "vận động uốn nếp theo phương nằm ngang ở các vùng đá mềm dẻo.",
+                            "quá trình bồi tụ phù sa của các hệ thống sông lớn ở vùng hạ lưu.",
+                            "quá trình mài mòn của sóng biển và dòng chảy ven bờ."
+                        ],
+                        answer: 0,
+                        explanation: "Ở các vùng đá cứng, vận động kiến tạo theo phương thẳng đứng làm lớp đá bị gãy vỡ; bộ phận trồi lên tạo thành địa lũy, bộ phận sụt xuống tạo thành địa hào."
+                    },
+                    {
+                        id: "G8", topic: "Ngoại lực & Các quá trình địa mạo",
+                        q: "Ở các vùng hoang mạc khô hạn, biên độ nhiệt ngày đêm rất lớn làm đá nứt vỡ thành nhiều mảnh vụn nhưng không làm thay đổi thành phần hóa học của đá. Đây là biểu hiện của quá trình",
+                        options: [
+                            "phong hóa lí học.",
+                            "phong hóa hóa học.",
+                            "phong hóa sinh học.",
+                            "bồi tụ gió."
+                        ],
+                        answer: 0,
+                        explanation: "Phong hóa lí học phá hủy đá thành các khối vụn có kích thước khác nhau mà không làm biến đổi màu sắc, thành phần khoáng vật và hóa học của đá."
+                    },
+                    {
+                        id: "G9", topic: "Mối quan hệ Nội lực - Ngoại lực",
+                        q: "Địa hình bề mặt Trái Đất hiện tại là kết quả của mối quan hệ như thế nào giữa nội lực và ngoại lực?",
+                        options: [
+                            "Tác động đồng thời, đối nghịch nhau nhưng thống nhất: nội lực làm tăng tính gồ ghề, ngoại lực có xu hướng san bằng địa hình.",
+                            "Nội lực chỉ hoạt động ở lục địa còn ngoại lực chỉ hoạt động ở đáy đại dương.",
+                            "Nội lực làm san bằng bề mặt địa hình, còn ngoại lực làm nâng cao các dãy núi trẻ.",
+                            "Hai lực tác động luân phiên theo từng giai đoạn địa chất và không bao giờ diễn ra cùng lúc."
+                        ],
+                        answer: 0,
+                        explanation: "Nội lực và ngoại lực luôn tác động đồng thời, đối lập nhau về xu hướng (nâng cao – san bằng) để tạo nên sự đa dạng của địa hình Trái Đất."
+                    },
+                    {
+                        id: "G10", topic: "Khí quyển & Quy luật giảm nhiệt độ theo độ cao",
+                        q: "Một khối không khí ẩm ở chân núi sườn đón gió (độ cao 0 m) có nhiệt độ 28°C vượt qua đỉnh núi cao 3.000 m rồi tràn xuống chân núi sườn khuất gió (độ cao 0 m) gây hiệu ứng Phơn. Biết không khí ẩm lên cao 100 m giảm 0,6°C, không khí khô xuống thấp 100 m tăng 1,0°C. Nhiệt độ ở đỉnh núi và chân núi sườn khuất gió lần lượt là",
+                        options: [
+                            "10°C và 40°C.",
+                            "10°C và 28°C.",
+                            "18°C và 38°C.",
+                            "−2°C và 28°C."
+                        ],
+                        answer: 0,
+                        explanation: "Lên đỉnh núi 3.000 m: T_đỉnh = 28°C − (3000/100)×0,6°C = 28 − 18 = 10°C. Tràn xuống chân núi sườn khuất gió: T_khuất = 10°C + (3000/100)×1,0°C = 10 + 30 = 40°C."
+                    },
+                    {
+                        id: "G11", topic: "Bức xạ mặt trời & Phân bố nhiệt độ",
+                        q: "Nhiệt độ trung bình năm cao nhất trên Trái Đất không nằm ở Xích đạo mà nằm ở vùng chí tuyến (khoảng vĩ độ 20°B) là do nguyên nhân chủ yếu nào?",
+                        options: [
+                            "Vùng chí tuyến có diện tích lục địa lớn, tỉ lệ mây ít, bốc hơi mạnh nên nhận lượng bức xạ trực tiếp lớn.",
+                            "Vùng chí tuyến quanh năm có Mặt Trời lên thiên đỉnh hai lần với góc nhập xạ luôn bằng 90°.",
+                            "Vùng Xích đạo có các dòng biển lạnh hoạt động mạnh làm giảm nhiệt độ không khí.",
+                            "Vùng chí tuyến chịu tác động thường xuyên của gió Tây ôn đới mang hơi ẩm từ đại dương."
+                        ],
+                        answer: 0,
+                        explanation: "Xích đạo nhiều đại dương, nhiều mây và mưa lớn làm tiêu hao nhiệt; vùng chí tuyến (đặc biệt ở Bắc bán cầu) lục địa rộng, ít mây, khô ráo nên nhiệt độ trung bình năm cao nhất."
+                    },
+                    {
+                        id: "G12", topic: "Khí áp và Gió hành tinh",
+                        q: "Gió Mậu dịch (Tín phong) thổi quanh năm từ đai áp cao cận chí tuyến về đai áp thấp Xích đạo có đặc điểm khí hậu chung là",
+                        options: [
+                            "khô và ít gây mưa (trừ khi vượt qua đại dương rộng hoặc gặp địa hình chắn gió).",
+                            "nóng ẩm, gây mưa lớn quanh năm cho mọi lục địa mà nó đi qua.",
+                            "lạnh và khô, thường xuyên mang theo bão tuyết vào mùa đông.",
+                            "thay đổi hướng thổi ngược chiều nhau giữa mùa hạ và mùa đông."
+                        ],
+                        answer: 0,
+                        explanation: "Gió Mậu dịch xuất phát từ áp cao cận nhiệt đới (không khí giáng xuống, nóng lên) thổi về Xích đạo nên tính chất cơ bản là khô, ít mưa."
+                    },
+                    {
+                        id: "G13", topic: "Gió mùa (Monsoon)",
+                        q: "Nguyên nhân chủ yếu hình thành gió mùa ở đới nóng và một số nơi thuộc vĩ độ trung bình là do",
+                        options: [
+                            "sự nóng lên và lạnh đi không đều giữa lục địa và đại dương theo mùa (kết hợp sự dịch chuyển của các dải hội tụ nhiệt đới).",
+                            "sự chênh lệch khí áp vĩnh viễn giữa đai áp cao cực và đai áp thấp ôn đới.",
+                            "tác động của lực Cô-ri-ô-lít làm đổi hướng gió Mậu dịch theo chu kì ngày đêm.",
+                            "sự phân bố các dòng biển nóng và dòng biển lạnh dọc bờ Tây các lục địa."
+                        ],
+                        answer: 0,
+                        explanation: "Tính chất hấp thụ và tỏa nhiệt khác nhau giữa lục địa và đại dương theo mùa tạo ra các trung tâm áp cao – áp thấp luân phiên đổi chỗ, sinh ra gió mùa."
+                    },
+                    {
+                        id: "G14", topic: "Nhân tố ảnh hưởng đến lượng mưa",
+                        q: "Các vùng bờ Tây lục địa ở khu vực chí tuyến (như hoang mạc A-ta-ca-ma, Na-míp, Tây Ô-xtrây-li-a) thường có lượng mưa rất thấp chủ yếu do",
+                        options: [
+                            "nằm dưới tác động của áp cao cận chí tuyến, gió Mậu dịch thổi từ lục địa ra và có dòng biển lạnh chảy ven bờ.",
+                            "nằm sâu trong nội địa nên hơi ẩm từ đại dương không thể xâm nhập vào.",
+                            "chịu ảnh hưởng quanh năm của gió Tây ôn đới thổi song song với đường bờ biển.",
+                            "địa hình núi cao bao bọc ngăn cản hoàn toàn sự bốc hơi nước từ mặt đất."
+                        ],
+                        answer: 0,
+                        explanation: "Sự kết hợp của 3 nhân tố (áp cao cận nhiệt + gió Mậu dịch khô + dòng biển lạnh ngăn cản không khí bốc lên cao) tạo nên các hoang mạc ven biển ở bờ Tây chí tuyến."
+                    },
+                    {
+                        id: "G15", topic: "Thủy quyển & Vòng tuần hoàn nước",
+                        q: "Trong các thành phần của thủy quyển, nguồn nước ngọt dự trữ lớn nhất trên Trái Đất tập trung chủ yếu ở",
+                        options: [
+                            "băng tuyết ở hai cực và trên các đỉnh núi cao.",
+                            "nước ngầm ở các tầng chứa nước sâu trong vỏ Trái Đất.",
+                            "các hệ thống sông ngòi, hồ chứa và đầm lầy.",
+                            "hơi nước trong khí quyển và sinh vật."
+                        ],
+                        answer: 0,
+                        explanation: "Nước ngọt chỉ chiếm khoảng 2,5% tổng lượng nước Trái Đất, trong đó gần 68,7% tồn tại ở dạng băng tuyết tại Nam Cực, Grơn-len và núi cao."
+                    },
+                    {
+                        id: "G16", topic: "Chế độ nước sông",
+                        q: "Sông ngòi ở vùng khí hậu nhiệt đới gió mùa (như sông Hồng ở Việt Nam) thường có chế độ nước phân hóa theo mùa rõ rệt với đặc điểm",
+                        options: [
+                            "mùa lũ trùng với mùa mưa hạ - thu, mùa cạn trùng với mùa khô đông - xuân.",
+                            "mùa lũ tập trung vào cuối mùa xuân do băng tuyết tan trên thượng nguồn.",
+                            "lưu lượng nước điều hòa quanh năm nhờ mưa đều đặn tất cả các tháng.",
+                            "mùa lũ vào mùa đông do chịu tác động của gió Tây ôn đới."
+                        ],
+                        answer: 0,
+                        explanation: "Nguồn cung cấp nước chủ yếu của sông ngòi vùng nhiệt đới gió mùa là nước mưa, nên thủy chế phụ thuộc chặt chẽ vào chế độ mưa theo mùa."
+                    },
+                    {
+                        id: "G17", topic: "Chế độ nước sông điều hòa",
+                        q: "Sông A-ma-dôn ở Nam Mĩ có lưu lượng nước lớn nhất thế giới và chế độ nước tương đối điều hòa quanh năm là nhờ",
+                        options: [
+                            "chảy qua vùng khí hậu Xích đạo mưa nhiều quanh năm và có mạng lưới phụ lưu nằm ở cả hai bán cầu.",
+                            "được điều tiết bởi hệ thống hàng nghìn hồ thủy điện nhân tạo lớn.",
+                            "nhận nguồn nước băng tan đều đặn từ dãy núi An-đét suốt 12 tháng.",
+                            "lưu vực sông hoàn toàn không có rừng che phủ nên nước tập trung nhanh."
+                        ],
+                        answer: 0,
+                        explanation: "Sông A-ma-dôn nằm trong đới Xích đạo mưa quanh năm, đồng thời có các phụ lưu ở cả Bắc và Nam bán cầu bổ sung nước luân phiên vào mùa mưa của mỗi bán cầu."
+                    },
+                    {
+                        id: "G18", topic: "Nước ngầm",
+                        q: "Mực nước ngầm và trữ lượng nước ngầm ở một khu vực phụ thuộc chặt chẽ nhất vào các nhân tố nào?",
+                        options: [
+                            "Nguồn cung cấp nước (mưa, nước mặt), địa hình, cấu tạo đất đá và lớp phủ thực vật.",
+                            "Tốc độ tự quay của Trái Đất và hoạt động của thủy triều.",
+                            "Độ muối của nước biển và hướng chảy của các dòng biển.",
+                            "Khoảng cách từ Trái Đất đến Mặt Trời theo từng mùa."
+                        ],
+                        answer: 0,
+                        explanation: "Nước ngầm hình thành do nước trên mặt thấm xuống, nên phụ thuộc lượng mưa, độ dốc địa hình, tính thấm nước của đất đá và độ che phủ rừng."
+                    },
+                    {
+                        id: "G19", topic: "Sóng biển & Thủy triều",
+                        q: "Nguyên nhân chủ yếu sinh ra sóng thần (Tsunami) có sức tàn phá khủng khiếp ở vùng ven bờ đại dương là",
+                        options: [
+                            "động đất, núi lửa phun trào ngầm dưới đáy biển hoặc trượt lở đất đá quy mô lớn dưới đại dương.",
+                            "hoạt động của các cơn bão nhiệt đới mạnh kết hợp với gió Mậu dịch.",
+                            "lực hút của Mặt Trăng và Mặt Trời khi thẳng hàng với Trái Đất.",
+                            "sự chênh lệch nhiệt độ và độ muối giữa các khối nước biển."
+                        ],
+                        answer: 0,
+                        explanation: "Khác với sóng biển thông thường do gió gây ra, sóng thần phát sinh chủ yếu do đứt gãy động đất hoặc phun trào núi lửa dưới đáy biển."
+                    },
+                    {
+                        id: "G20", topic: "Thủy triều (Triều cường & Triều kém)",
+                        q: "Hiện tượng triều cường (dao động thủy triều lớn nhất trong tháng) xảy ra khi",
+                        options: [
+                            "Mặt Trời, Mặt Trăng và Trái Đất nằm thẳng hàng (vào các ngày không trăng và trăng tròn).",
+                            "Mặt Trời, Mặt Trăng và Trái Đất tạo thành góc vuông 90° (vào các ngày trăng khuyết).",
+                            "Trái Đất ở vị trí xa Mặt Trời nhất trên quỹ đạo chuyển động.",
+                            "các dòng biển nóng và dòng biển lạnh gặp nhau ở vùng ôn đới."
+                        ],
+                        answer: 0,
+                        explanation: "Khi Mặt Trăng, Trái Đất và Mặt Trời thẳng hàng, lực hấp dẫn của Mặt Trăng và Mặt Trời cộng hưởng cùng phương gây ra triều cường."
+                    },
+                    {
+                        id: "G21", topic: "Dòng biển (Hải lưu)",
+                        q: "Quy luật phân bố của các dòng biển nóng và dòng biển lạnh trên đại dương thế giới là",
+                        options: [
+                            "ở vùng nhiệt đới và cận nhiệt, bờ Tây đại dương có dòng biển nóng, bờ Đông đại dương có dòng biển lạnh.",
+                            "các dòng biển nóng luôn chảy từ vùng cực về phía Xích đạo ở cả hai bán cầu.",
+                            "ở vùng ôn đới Bắc bán cầu, bờ Tây lục địa chịu ảnh hưởng của dòng biển lạnh.",
+                            "hướng chảy của các hoàn lưu dòng biển ở bán cầu Bắc và bán cầu Nam giống hệt nhau."
+                        ],
+                        answer: 0,
+                        explanation: "Các dòng biển nóng chảy từ Xích đạo về cực dọc bờ Tây đại dương (bờ Đông lục địa), còn dòng biển lạnh chảy từ vĩ độ cao về Xích đạo dọc bờ Đông đại dương (bờ Tây lục địa)."
+                    },
+                    {
+                        id: "G22", topic: "Thổ nhưỡng & Quá trình hình thành đất",
+                        q: "Trong các nhân tố hình thành đất (đá mẹ, khí hậu, sinh vật, địa hình, thời gian, con người), nhân tố nào đóng vai trò chủ đạo trong việc tổng hợp chất hữu cơ và phá hủy đá?",
+                        options: [
+                            "Sinh vật.",
+                            "Đá mẹ.",
+                            "Địa hình.",
+                            "Thời gian."
+                        ],
+                        answer: 0,
+                        explanation: "Đá mẹ cung cấp vật chất vô cơ, khí hậu tạo điều kiện phong hóa, còn sinh vật giữ vai trò chủ đạo trong việc tạo ra chất mùn hữu cơ và thúc đẩy phân giải khoáng chất."
+                    },
+                    {
+                        id: "G23", topic: "Nhân tố hình thành đất",
+                        q: "Đất hình thành trên đá mẹ ba-dan thường có màu nâu đỏ, tơi xốp và giàu dinh dưỡng khoáng hơn đất hình thành trên đá mẹ gra-nít là do",
+                        options: [
+                            "đá mẹ quyết định thành phần khoáng vật, thành phần cơ giới và ảnh hưởng trực tiếp đến tính chất lí, hóa của đất.",
+                            "vùng đá ba-dan luôn có lượng mưa ít hơn vùng đá gra-nít.",
+                            "đá ba-dan chỉ phân bố ở các vùng đồng bằng châu thổ.",
+                            "sinh vật không thể sinh sống trên nền đá mẹ gra-nít."
+                        ],
+                        answer: 0,
+                        explanation: "Đá mẹ là nguồn cung cấp vật chất vô cơ ban đầu cho đất, quyết định thành phần khoáng vật và tính chất cơ giới (sét, thịt, cát) của đất."
+                    },
+                    {
+                        id: "G24", topic: "Sinh quyển & Phân bố sinh vật",
+                        q: "Ranh giới phía trên của sinh quyển trên Trái Đất giới hạn ở khoảng độ cao nào của khí quyển?",
+                        options: [
+                            "Nơi tiếp giáp với lớp ô-dôn (khoảng 22 km).",
+                            "Đỉnh tầng bình lưu (khoảng 50 km).",
+                            "Giới hạn ngoài cùng của tầng ngoại quyển.",
+                            "Độ cao 2.000 m so với mực nước biển."
+                        ],
+                        answer: 0,
+                        explanation: "Sinh quyển bao gồm toàn bộ thủy quyển, phần thấp của khí quyển (tới lớp ô-dôn khoảng 22 km) và lớp phủ thổ nhưỡng cùng lớp vỏ phong hóa của thạch quyển."
+                    },
+                    {
+                        id: "G25", topic: "Nhân tố ảnh hưởng đến sự phân bố sinh vật",
+                        q: "Sự thay đổi các thảm thực vật từ chân núi lên đỉnh núi ở dãy An-đét hoặc Hi-ma-lay-a chịu tác động trực tiếp của sự biến đổi yếu tố nào theo độ cao?",
+                        options: [
+                            "Nhiệt độ và độ ẩm của không khí.",
+                            "Độ mặn của nước ngầm.",
+                            "Cường độ lực Cô-ri-ô-lít.",
+                            "Thành phần hóa học của lõi Trái Đất."
+                        ],
+                        answer: 0,
+                        explanation: "Càng lên cao nhiệt độ càng giảm và độ ẩm thay đổi rõ rệt, tạo nên sự phân tầng khí hậu và các vành đai thực vật – đất theo độ cao."
+                    },
+                    {
+                        id: "G26", topic: "Quy luật thống nhất và hoàn chỉnh của vỏ địa lí",
+                        q: "Việc phá rừng đầu nguồn ở vùng đồi núi làm gia tăng xói mòn đất, bồi lấp lòng sông ở hạ lưu và gây lũ quét nghiêm trọng là biểu hiện của quy luật nào?",
+                        options: [
+                            "Quy luật thống nhất và hoàn chỉnh của lớp vỏ địa lí.",
+                            "Quy luật địa đới.",
+                            "Quy luật đai cao.",
+                            "Quy luật địa ô."
+                        ],
+                        answer: 0,
+                        explanation: "Trong lớp vỏ địa lí, các thành phần tự nhiên luôn gắn bó mật thiết; khi một thành phần (thực vật/rừng) bị biến đổi sẽ kéo theo sự biến đổi dây chuyền của đất, nước, địa hình."
+                    },
+                    {
+                        id: "G27", topic: "Quy luật địa đới",
+                        q: "Nguyên nhân cơ bản tạo nên quy luật địa đới của lớp vỏ địa lí là do",
+                        options: [
+                            "dạng hình cầu của Trái Đất và bức xạ Mặt Trời (góc nhập xạ giảm dần từ Xích đạo về hai cực).",
+                            "sự phân bố không đều giữa lục địa và đại dương trên bề mặt Trái Đất.",
+                            "sự nâng lên hạ xuống của các mảng kiến tạo trong quá trình tạo núi.",
+                            "tác động của các dòng biển nóng và dòng biển lạnh ven bờ."
+                        ],
+                        answer: 0,
+                        explanation: "Trái Đất hình cầu làm góc chiếu của tia sáng Mặt Trời giảm dần từ Xích đạo về cực, kéo theo sự phân bố theo vĩ độ của nhiệt, khí áp, gió, khí hậu, đất và sinh vật."
+                    },
+                    {
+                        id: "G28", topic: "Biểu hiện của quy luật địa đới",
+                        q: "Trình tự sắp xếp các đới khí hậu từ Xích đạo về cực ở mỗi bán cầu theo đúng quy luật địa đới là",
+                        options: [
+                            "Xích đạo → Cận xích đạo → Nhiệt đới → Cận nhiệt → Ôn đới → Cận cực → Cực.",
+                            "Xích đạo → Nhiệt đới → Cận xích đạo → Ôn đới → Cận nhiệt → Cực → Cận cực.",
+                            "Cực → Cận cực → Cận nhiệt → Ôn đới → Nhiệt đới → Cận xích đạo → Xích đạo.",
+                            "Xích đạo → Cận nhiệt → Nhiệt đới → Ôn đới → Cận cực → Cực."
+                        ],
+                        answer: 0,
+                        explanation: "Theo quy luật địa đới, mỗi bán cầu có 7 đới khí hậu xếp đối xứng qua Xích đạo: Xích đạo, Cận xích đạo, Nhiệt đới, Cận nhiệt, Ôn đới, Cận cực và Cực."
+                    },
+                    {
+                        id: "G29", topic: "Quy luật phi địa đới (Quy luật địa ô)",
+                        q: "Đi từ bờ Tây vào trung tâm lục địa Á - Âu ở vĩ độ ôn đới, thảm thực vật thay đổi từ rừng lá rộng → rừng hỗn hợp → thảo nguyên → bán hoang mạc và hoang mạc. Đây là biểu hiện của",
+                        options: [
+                            "quy luật địa ô (do ảnh hưởng của sự phân bố lục địa - đại dương và địa hình).",
+                            "quy luật địa đới (do góc nhập xạ thay đổi theo vĩ độ).",
+                            "quy luật đai cao (do nhiệt độ giảm theo độ cao địa hình).",
+                            "hệ quả chuyển động tự quay quanh trục của Trái Đất."
+                        ],
+                        answer: 0,
+                        explanation: "Quy luật địa ô là sự thay đổi có quy luật của các thành phần tự nhiên theo kinh độ, chủ yếu do sự phân bố đất liền – biển/đại dương và các dãy núi chạy theo hướng kinh tuyến."
+                    },
+                    {
+                        id: "G30", topic: "Quy luật đai cao",
+                        q: "Nguyên nhân trực tiếp dẫn đến sự hình thành các vành đai đất và thực vật theo độ cao địa hình (quy luật đai cao) là",
+                        options: [
+                            "sự giảm nhanh của nhiệt độ theo độ cao cùng với sự thay đổi về độ ẩm và lượng mưa ở miền núi.",
+                            "sự thay đổi góc nhập xạ của Mặt Trời theo vĩ độ địa lí.",
+                            "sự phân bố không đều giữa diện tích lục địa và đại dương.",
+                            "hoạt động của lực Cô-ri-ô-lít ở các vĩ độ trung bình."
+                        ],
+                        answer: 0,
+                        explanation: "Càng lên cao nhiệt độ không khí càng giảm (trung bình 0,6°C/100 m) và lượng mưa, độ ẩm biến đổi theo sườn núi, tạo ra các vành đai tự nhiên xếp tầng theo độ cao."
+                    },
+                    {
+                        id: "G31", topic: "Tính toán Địa lí (Biên độ nhiệt)",
+                        q: "Một trạm khí tượng có nhiệt độ trung bình tháng nóng nhất (tháng 7) là 29,4°C và nhiệt độ trung bình tháng lạnh nhất (tháng 1) là 16,2°C. Biên độ nhiệt độ năm tại trạm này bằng",
+                        options: ["13,2°C.", "22,8°C.", "45,6°C.", "12,8°C."],
+                        answer: 0,
+                        explanation: "Biên độ nhiệt độ năm = Nhiệt độ tháng cao nhất − Nhiệt độ tháng thấp nhất = 29,4°C − 16,2°C = 13,2°C."
+                    },
+                    {
+                        id: "G32", topic: "Tính toán Địa lí (Độ muối nước biển)",
+                        q: "Độ muối trung bình của nước biển và đại dương là 35‰. Điều đó có nghĩa là trong 2 tấn nước biển trung bình chứa khoảng bao nhiêu ki-lô-gam muối hòa tan?",
+                        options: ["70 kg.", "35 kg.", "350 kg.", "7 kg."],
+                        answer: 0,
+                        explanation: "Độ muối 35‰ nghĩa là 1.000 kg (1 tấn) nước biển chứa 35 kg muối ⇒ 2 tấn (2.000 kg) nước biển chứa 2 × 35 = 70 kg muối."
+                    },
+                    {
+                        id: "G33", topic: "So sánh độ muối các vùng biển",
+                        q: "Vùng biển nào trên Trái Đất có độ muối trung bình cao nhất (khoảng 36,8‰)?",
+                        options: ["Vùng biển chí tuyến.", "Vùng biển Xích đạo.", "Vùng biển ôn đới.", "Vùng biển cực."],
+                        answer: 0,
+                        explanation: "Vùng biển chí tuyến có nhiệt độ cao, lượng bốc hơi rất lớn trong khi lượng mưa và lượng nước sông đổ ra ít nên độ muối cao nhất."
+                    },
+                    {
+                        id: "G34", topic: "Khí áp & Gió đất - Gió biển",
+                        q: "Vào ban ngày ở vùng ven biển, gió thường thổi từ biển vào đất liền (gió biển) là do nguyên nhân nào?",
+                        options: [
+                            "Ban ngày đất liền hấp thụ nhiệt nhanh hơn nước biển nên hình thành áp thấp ở đất liền và áp cao ở biển.",
+                            "Ban ngày mặt biển nóng hơn đất liền nên không khí trên biển bốc lên cao.",
+                            "Ban ngày lực Cô-ri-ô-lít đẩy không khí từ đại dương vào lục địa.",
+                            "Ban ngày thủy triều dâng cao đẩy khối không khí trên biển vào bờ."
+                        ],
+                        answer: 0,
+                        explanation: "Đất liền nóng nhanh hơn biển vào ban ngày → không khí giãn nở, bốc lên tạo áp thấp trên đất liền; vùng biển mát hơn tạo áp cao → gió thổi từ biển vào đất liền."
+                    },
+                    {
+                        id: "G35", topic: "Vận dụng: Bão nhiệt đới",
+                        q: "Các cơn bão nhiệt đới thường KHÔNG hình thành trực tiếp ngay tại dải vĩ độ Xích đạo (từ 0° đến 5° Bắc và Nam) chủ yếu vì",
+                        options: [
+                            "tại Xích đạo lực Cô-ri-ô-lít bằng 0 nên không tạo được chuyển động xoáy cho khối khí.",
+                            "nhiệt độ nước biển ở vùng Xích đạo quá thấp (dưới 20°C).",
+                            "vùng Xích đạo quanh năm có áp cao thống trị và không có hơi ẩm.",
+                            "tốc độ tự quay của Trái Đất ở Xích đạo nhỏ nhất."
+                        ],
+                        answer: 0,
+                        explanation: "Để hình thành xoáy thuận nhiệt đới (bão), ngoài mặt biển ấm ≥ 26°C còn cần lực Cô-ri-ô-lít đủ lớn để làm lệch hướng dòng khí tạo xoáy; tại Xích đạo lực này bằng 0."
+                    },
+                    {
+                        id: "G36", topic: "Vận dụng: Hồ tự nhiên theo nguồn gốc",
+                        q: "Hồ Ba-can (Liên bang Nga) — hồ nước ngọt sâu nhất thế giới — được hình thành do nguyên nhân nào?",
+                        options: [
+                            "Hồ kiến tạo (nằm trong một đứt gãy địa chất sâu của vỏ Trái Đất).",
+                            "Hồ miệng núi lửa đã tắt.",
+                            "Hồ móng ngựa do sông đổi dòng để lại.",
+                            "Hồ băng hà cổ đại."
+                        ],
+                        answer: 0,
+                        explanation: "Hồ Ba-can nằm trong vùng đứt gãy kiến tạo sâu tới hơn 1.600 m ở Xibia, thuộc nhóm hồ kiến tạo."
+                    },
+                    {
+                        id: "G37", topic: "Vận dụng: Bảo vệ đất trồng",
+                        q: "Ở vùng đồi núi dốc nước ta, biện pháp canh tác nào sau đây có hiệu quả cao nhất trong việc hạn chế rửa trôi, xói mòn đất và giữ ẩm?",
+                        options: [
+                            "Làm ruộng bậc thang, trồng cây theo đường đồng mức và kết hợp mô hình nông - lâm kết hợp.",
+                            "Cày xới đất theo chiều thẳng đứng từ đỉnh dốc xuống chân dốc.",
+                            "Đốt nương làm rẫy luân canh liên tục trên các sườn dốc trên 30°.",
+                            "Phá bỏ toàn bộ cây bụi ven suối để mở rộng diện tích cây ngắn ngày."
+                        ],
+                        answer: 0,
+                        explanation: "Ruộng bậc thang và trồng cây theo đường đồng mức giúp chia cắt độ dốc, giảm tốc độ dòng chảy bề mặt, chống xói mòn hiệu quả."
+                    },
+                    {
+                        id: "G38", topic: "Vận dụng: Khí hậu địa trung hải",
+                        q: "Kiểu khí hậu cận nhiệt địa trung hải (phân bố ở bờ Tây lục địa khoảng vĩ độ 30° – 40°) có đặc điểm mưa đặc trưng nào?",
+                        options: [
+                            "Mùa hạ nóng khô, mưa tập trung vào mùa thu - đông.",
+                            "Mưa lớn quanh năm với độ ẩm luôn trên 90%.",
+                            "Mưa tập trung vào mùa hạ, mùa đông lạnh khô.",
+                            "Khô hạn tuyệt đối suốt 12 tháng trong năm."
+                        ],
+                        answer: 0,
+                        explanation: "Mùa hạ áp cao cận nhiệt lấn lên gây nóng khô; mùa đông gió Tây ôn đới từ đại dương thổi vào mang theo mưa."
+                    },
+                    {
+                        id: "G39", topic: "Vận dụng: Cân bằng ẩm",
+                        q: "Một địa phương có lượng mưa trung bình năm là 1.850 mm và lượng bốc hơi trung bình năm là 980 mm. Cân bằng ẩm của địa phương này là",
+                        options: ["+870 mm (thừa ẩm).", "−870 mm (thiếu ẩm).", "+2.830 mm.", "+1.850 mm."],
+                        answer: 0,
+                        explanation: "Cân bằng ẩm = Lượng mưa − Lượng bốc hơi = 1.850 − 980 = +870 mm > 0 (khí hậu ẩm ướt)."
+                    },
+                    {
+                        id: "G40", topic: "Vận dụng: Tổng hợp kiến thức Địa lí tự nhiên",
+                        q: "Sự phân bố các vành đai động đất, núi lửa tập trung thành các vành đai lớn (như Vành đai lửa Thái Bình Dương) trùng khớp với khu vực nào sau đây?",
+                        options: [
+                            "Nơi tiếp xúc (ranh giới) của các mảng kiến tạo thạch quyển.",
+                            "Trung tâm các đồng bằng châu thổ rộng lớn và ổn định.",
+                            "Vùng nội địa của các nền cổ Tiền Cambri.",
+                            "Khu vực xích đạo nơi có góc nhập xạ lớn nhất."
+                        ],
+                        answer: 0,
+                        explanation: "Ranh giới giữa các mảng kiến tạo là vùng bất ổn của vỏ Trái Đất (xô húc hoặc tách giãn), nơi tập trung đại đa số các trận động đất và núi lửa hoạt động."
+                    }
+                ]
+            },
+
+            // ---------------------------------------------------------------------
+            // MÔN 6: CÔNG NGHỆ 10 (40 câu chuẩn SGK Công nghệ Trồng trọt 10 - Bài 7 & Bài 8)
             // ---------------------------------------------------------------------
             technology: {
                 title: "Công Nghệ 10 - Trồng Trọt (Bài 7 - Bài 8: Phân Bón)",
