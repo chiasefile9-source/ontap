@@ -770,67 +770,44 @@
                 <!-- Alert Box thông báo lỗi / khóa tài khoản -->
                 <div id="login-status-banner" class="hidden mb-5 p-4 rounded-2xl text-xs sm:text-sm leading-relaxed"></div>
 
-                <!-- Form Đăng Nhập -->
+                <!-- Form Đăng Nhập (Chỉ yêu cầu Email + Mã đăng nhập cấp riêng) -->
                 <form id="focus-login-form" onsubmit="handleFocusLogin(event)" class="space-y-4">
                     <div>
-                        <label class="block text-xs font-semibold text-slate-300 mb-1.5">Tên đăng nhập / Mã học sinh <span class="text-rose-400">*</span></label>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1.5">Email học sinh <span class="text-rose-400">*</span></label>
                         <div class="relative">
-                            <i data-lucide="user" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
-                            <input type="text" id="login-username" required placeholder="Ví dụ: hs10a1_minh hoặc 261001"
+                            <i data-lucide="mail" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                            <input type="email" id="login-email" required autocomplete="off" placeholder="Nhập email được cấp riêng cho bạn"
                                 class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-900/90 border border-white/15 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-500 transition">
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                        <div>
-                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Họ và tên học sinh <span class="text-rose-400">*</span></label>
-                            <input type="text" id="login-fullname" required placeholder="Nguyễn Văn A"
-                                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/15 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-500 transition">
-                        </div>
-                        <div>
-                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Lớp <span class="text-rose-400">*</span></label>
-                            <input type="text" id="login-class" required placeholder="10A1"
-                                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-white/15 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-500 transition">
                         </div>
                     </div>
 
                     <div>
-                        <label class="block text-xs font-semibold text-slate-300 mb-1.5">Mật khẩu truy cập <span class="text-rose-400">*</span></label>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1.5">Mã đăng nhập cá nhân <span class="text-rose-400">*</span></label>
                         <div class="relative">
                             <i data-lucide="key-round" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
-                            <input type="password" id="login-password" required placeholder="Nhập mật khẩu (tối thiểu 4 kí tự)"
-                                class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-900/90 border border-white/15 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-500 transition">
+                            <input type="password" id="login-access-code" required autocomplete="off" placeholder="Nhập mã bí mật đã phát riêng"
+                                class="w-full pl-10 pr-11 py-2.5 rounded-xl bg-slate-900/90 border border-white/15 font-mono text-sm text-amber-200 uppercase placeholder-slate-500 focus:outline-none focus:border-purple-500 transition">
+                            <button type="button" onclick="toggleAccessCodeVisibility()" class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white p-1" title="Ẩn / Hiện mã">
+                                <i id="toggle-code-icon" data-lucide="eye" class="w-4 h-4"></i>
+                            </button>
                         </div>
                     </div>
 
-                    <!-- Cấu hình Google Sheet Apps Script URL -->
-                    <div class="pt-1">
-                        <button type="button" onclick="toggleSheetConfigPanel()" class="text-xs text-purple-300 hover:text-purple-200 flex items-center gap-1.5 underline">
-                            <i data-lucide="sheet" class="w-3.5 h-3.5"></i>
-                            <span>Cấu hình kết nối Google Sheet Webhook (Apps Script)</span>
-                        </button>
-                        <div id="sheet-config-panel" class="hidden mt-3 p-3.5 rounded-2xl bg-slate-950/90 border border-purple-500/25 space-y-2.5">
-                            <label class="block text-[11px] font-semibold text-slate-300">URL Web App Google Apps Script (POST JSON):</label>
-                            <input type="url" id="google-sheet-webhook-url" placeholder="https://script.google.com/macros/s/.../exec"
-                                class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-white/15 text-xs text-cyan-200 placeholder-slate-500 focus:outline-none focus:border-cyan-500">
-                            <div class="flex items-center justify-between gap-2">
-                                <span class="text-[11px] text-slate-400">Dữ liệu tài khoản, Device ID, thời gian & trạng thái khóa sẽ được gửi thẳng về Google Sheet.</span>
-                                <button type="button" onclick="openAppsScriptGuideModal()" class="px-2.5 py-1 rounded-lg bg-purple-500/20 text-purple-300 border border-purple-500/30 text-[11px] font-semibold whitespace-nowrap hover:bg-purple-500/30">
-                                    Xem mã Script
-                                </button>
-                            </div>
-                        </div>
+                    <!-- Thông báo bảo mật: Không hiển thị danh sách mã công khai -->
+                    <div class="p-3 rounded-2xl bg-slate-900/75 border border-indigo-500/25 flex items-center gap-2.5 text-xs text-slate-300">
+                        <i data-lucide="shield-alert" class="w-4 h-4 text-indigo-400 flex-shrink-0"></i>
+                        <span>Bảo mật riêng tư: Mỗi học sinh tự bảo quản <strong>Email</strong> và <strong>Mã đăng nhập</strong> được phát riêng. Không chia sẻ mã cho người khác.</span>
                     </div>
 
                     <button type="submit" id="btn-submit-focus-login" class="w-full py-3 rounded-xl font-bold text-sm text-white neon-btn flex items-center justify-center gap-2 mt-2">
                         <i data-lucide="shield-check" class="w-4 h-4"></i>
-                        <span>Xác Thực Thiết Bị & Vào Ôn Tập</span>
+                        <span>Xác Thực Mã & Vào Ôn Tập</span>
                     </button>
                 </form>
 
                 <!-- Công cụ mô phỏng kiểm tra khóa 3 thiết bị (Dành cho giáo viên/học sinh test nhanh) -->
                 <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
-                    <span>Cảnh báo: Thiết bị thứ 4 đăng nhập cùng 1 tài khoản sẽ <strong class="text-rose-400">KHÓA VĨNH VIỄN</strong> tài khoản đó.</span>
+                    <span>Cảnh báo: Thiết bị thứ 4 đăng nhập cùng 1 mã sẽ <strong class="text-rose-400">KHÓA VĨNH VIỄN</strong> mã đó.</span>
                     <button type="button" onclick="simulateNewDeviceTest()" class="text-amber-300 hover:underline flex items-center gap-1" title="Đổi sang mã thiết bị giả lập mới để kiểm tra tính năng khóa khi quá 3 thiết bị">
                         <i data-lucide="smartphone" class="w-3 h-3"></i> Đổi mã thiết bị (Test khóa >3)
                     </button>
@@ -1108,14 +1085,13 @@
             <textarea id="apps-script-code-area" readonly rows="11" class="w-full p-3.5 rounded-xl bg-slate-950 border border-white/15 font-mono text-[11px] text-emerald-300 focus:outline-none">function doPost(e) {
   var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
   if (sheet.getLastRow() === 0) {
-    sheet.appendRow(["Thời gian", "Tên đăng nhập", "Họ và tên", "Lớp", "Mã thiết bị (Device ID)", "Thông tin trình duyệt", "Số thiết bị đã dùng", "Trạng thái tài khoản"]);
+    sheet.appendRow(["Thời gian", "Email", "Mã đăng nhập", "Mã thiết bị (Device ID)", "Thông tin trình duyệt", "Số thiết bị đã dùng", "Trạng thái tài khoản"]);
   }
   var data = JSON.parse(e.postData.contents);
   sheet.appendRow([
     data.timestamp,
-    data.username,
-    data.fullName,
-    data.studentClass,
+    data.email,
+    data.accessCode,
     data.deviceId,
     data.userAgent,
     data.deviceCount + "/3",
@@ -4720,11 +4696,21 @@
 
         const MAX_VIOLATIONS = 3;
         const STORAGE_KEY = "eduexam10_hki_2026_history";
-        const FOCUS_AUTH_SESSION_KEY = "eduexam10_focus_session_v1";
-        const FOCUS_ACCOUNTS_DB_KEY = "eduexam10_focus_accounts_db_v1";
+        const FOCUS_AUTH_SESSION_KEY = "eduexam10_focus_session_v2";
+        const FOCUS_ACCOUNTS_DB_KEY = "eduexam10_focus_accounts_db_v2";
         const FOCUS_DEVICE_ID_KEY = "eduexam10_hardware_device_id_v1";
         const FOCUS_SHEET_URL_KEY = "eduexam10_google_sheet_webhook_v1";
-        const FOCUS_SYNC_LOGS_KEY = "eduexam10_sheet_sync_logs_v1";
+        const FOCUS_SYNC_LOGS_KEY = "eduexam10_sheet_sync_logs_v2";
+        const DEFAULT_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbw7N_6IvV5s2fpBywqb0M4pVBJPd_Yh0JZAl3iLnekqjEwGgXLoV0dX0RGPZ0-NeSuE/exec";
+
+        // DANH SÁCH 5 TÀI KHOẢN & 5 MÃ ĐĂNG NHẬP CẤP RIÊNG TỪNG NGƯỜI
+        const ISSUED_ACCOUNTS = [
+            { email: "hocsinh1@eduexam.vn", code: "EDU10-8392" },
+            { email: "hocsinh2@eduexam.vn", code: "EDU10-4715" },
+            { email: "hocsinh3@eduexam.vn", code: "EDU10-9264" },
+            { email: "hocsinh4@eduexam.vn", code: "EDU10-1580" },
+            { email: "hocsinh5@eduexam.vn", code: "EDU10-6037" }
+        ];
 
         // =========================================================================
         // 3. KHỞI TẠO & TIỆN ÍCH
@@ -4739,8 +4725,22 @@
         });
 
         // =========================================================================
-        // 3B. QUẢN LÝ ĐĂNG NHẬP, MÃ THIẾT BỊ (MAX 3) & ĐỒNG BỘ GOOGLE SHEET
+        // 3B. QUẢN LÝ ĐĂNG NHẬP (EMAIL + MÃ RIÊNG), MÃ THIẾT BỊ (MAX 3) & GOOGLE SHEET
         // =========================================================================
+        function toggleAccessCodeVisibility() {
+            const input = document.getElementById("login-access-code");
+            const icon = document.getElementById("toggle-code-icon");
+            if (!input || !icon) return;
+            if (input.type === "password") {
+                input.type = "text";
+                icon.setAttribute("data-lucide", "eye-off");
+            } else {
+                input.type = "password";
+                icon.setAttribute("data-lucide", "eye");
+            }
+            lucide.createIcons();
+        }
+
         function generateHardwareDeviceId() {
             const navInfo = [
                 navigator.userAgent,
@@ -4780,11 +4780,8 @@
                 platEl.textContent = isMobile ? "Thiết bị Di động" : "Máy tính / Laptop";
             }
 
-            const savedWebhook = localStorage.getItem(FOCUS_SHEET_URL_KEY) || "";
-            const urlInput = document.getElementById("google-sheet-webhook-url");
-            if (urlInput && savedWebhook) {
-                urlInput.value = savedWebhook;
-            }
+            // Tự động cố định URL Google Sheet Webhook trong mã nguồn
+            localStorage.setItem(FOCUS_SHEET_URL_KEY, DEFAULT_WEBHOOK_URL);
         }
 
         function simulateNewDeviceTest() {
@@ -4793,7 +4790,7 @@
             initDeviceFingerprint();
             showLoginBanner(
                 "info",
-                `Đã cấp mã thiết bị giả lập mới: <strong class="font-mono text-cyan-300">${newId}</strong>. Hãy đăng nhập lại cùng một tài khoản để kiểm tra bộ đếm thiết bị (tối đa 3 thiết bị — thiết bị thứ 4 sẽ tự động khóa tài khoản).`
+                `Đã cấp mã thiết bị giả lập mới: <strong class="font-mono text-cyan-300">${newId}</strong>. Hãy đăng nhập lại cùng một Email & Mã đăng nhập để kiểm tra bộ đếm thiết bị (tối đa 3 thiết bị — thiết bị thứ 4 sẽ tự động khóa mã).`
             );
         }
 
@@ -4823,8 +4820,8 @@
             const session = getActiveFocusSession();
             const ctaEl = document.getElementById("dashboard-focus-cta");
             if (!ctaEl) return;
-            if (session && session.username) {
-                ctaEl.textContent = `Vào Ôn tập trọng tâm (${session.fullName})`;
+            if (session && session.email) {
+                ctaEl.textContent = `Vào Ôn tập trọng tâm (${session.email})`;
             } else {
                 ctaEl.textContent = "Đăng nhập vào Ôn tập trọng tâm";
             }
@@ -4835,15 +4832,15 @@
             const currentDeviceId = getOrCreateDeviceId();
             const db = getFocusAccountsDB();
 
-            if (session && session.username && db[session.username]) {
-                const account = db[session.username];
+            if (session && session.email && db[session.email]) {
+                const account = db[session.email];
                 if (account.isLocked) {
                     localStorage.removeItem(FOCUS_AUTH_SESSION_KEY);
                     updateDashboardFocusCta();
                     showView("view-focus-login");
                     showLoginBanner(
                         "error",
-                        `<strong>TÀI KHOẢN ĐÃ BỊ KHÓA!</strong> Tài khoản <strong>${session.username}</strong> đã bị khóa do vượt quá giới hạn tối đa 3 thiết bị đăng nhập.`
+                        `<strong>MÃ ĐĂNG NHẬP ĐÃ BỊ KHÓA!</strong> Tài khoản <strong>${session.email}</strong> (Mã: <span class="font-mono">${session.accessCode}</span>) đã bị khóa do vượt quá giới hạn tối đa 3 thiết bị đăng nhập.`
                     );
                     return;
                 }
@@ -4873,18 +4870,14 @@
         }
 
         async function syncLoginToGoogleSheet(payload) {
-            // Lưu nhật ký đồng bộ cục bộ để hiển thị trong modal quản lí
             try {
                 const logs = JSON.parse(localStorage.getItem(FOCUS_SYNC_LOGS_KEY) || "[]");
                 logs.unshift(payload);
                 localStorage.setItem(FOCUS_SYNC_LOGS_KEY, JSON.stringify(logs.slice(0, 30)));
             } catch (e) {}
 
-            const webhookUrl = (document.getElementById("google-sheet-webhook-url")?.value || localStorage.getItem(FOCUS_SHEET_URL_KEY) || "").trim();
-            if (!webhookUrl) {
-                return { synced: false, reason: "Chưa cấu hình URL Google Apps Script (đã lưu cục bộ)" };
-            }
-
+            // Sử dụng trực tiếp URL Google Sheet Webhook đã tích hợp sẵn trong mã
+            const webhookUrl = DEFAULT_WEBHOOK_URL;
             localStorage.setItem(FOCUS_SHEET_URL_KEY, webhookUrl);
 
             try {
@@ -4894,7 +4887,7 @@
                     headers: { "Content-Type": "text/plain;charset=utf-8" },
                     body: JSON.stringify(payload)
                 });
-                return { synced: true, reason: "Đã gửi dữ liệu về Google Sheet thành công" };
+                return { synced: true, reason: "Đã lưu dữ liệu về Google Sheet" };
             } catch (err) {
                 return { synced: false, reason: "Lỗi kết nối mạng tới Google Sheet" };
             }
@@ -4903,57 +4896,66 @@
         async function handleFocusLogin(event) {
             event.preventDefault();
 
-            const username = document.getElementById("login-username").value.trim().toLowerCase();
-            const fullName = document.getElementById("login-fullname").value.trim();
-            const studentClass = document.getElementById("login-class").value.trim().toUpperCase();
-            const password = document.getElementById("login-password").value;
-
-            if (password.length < 4) {
-                showLoginBanner("warning", "Mật khẩu phải có ít nhất <strong>4 kí tự</strong>.");
-                return;
-            }
+            const email = document.getElementById("login-email").value.trim().toLowerCase();
+            const accessCode = document.getElementById("login-access-code").value.trim().toUpperCase();
 
             const btn = document.getElementById("btn-submit-focus-login");
             btn.disabled = true;
-            btn.innerHTML = `<i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i><span>Đang kiểm tra mã thiết bị & Google Sheet...</span>`;
+            btn.innerHTML = `<i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i><span>Đang xác thực mã & thiết bị...</span>`;
             lucide.createIcons();
 
             const deviceId = getOrCreateDeviceId();
             const nowStr = new Date().toLocaleString("vi-VN");
+
+            // Kiểm tra đối chiếu với danh sách 5 Email & 5 Mã đăng nhập đã cấp riêng
+            const matchedIssued = ISSUED_ACCOUNTS.find(item => item.email === email && item.code === accessCode);
+            if (!matchedIssued) {
+                const emailExists = ISSUED_ACCOUNTS.find(item => item.email === email);
+                await syncLoginToGoogleSheet({
+                    timestamp: nowStr,
+                    email,
+                    accessCode,
+                    deviceId,
+                    userAgent: navigator.userAgent.slice(0, 80),
+                    deviceCount: 0,
+                    status: emailExists ? "SAI MÃ ĐĂNG NHẬP CÁ NHÂN" : "EMAIL CHƯA ĐƯỢC CẤP QUYỀN"
+                });
+
+                btn.disabled = false;
+                btn.innerHTML = `<i data-lucide="shield-check" class="w-4 h-4"></i><span>Xác Thực Mã & Vào Ôn Tập</span>`;
+                lucide.createIcons();
+
+                showLoginBanner(
+                    "error",
+                    emailExists
+                        ? `<strong>Sai mã đăng nhập!</strong> Mã <span class="font-mono">${accessCode}</span> không khớp với email <strong>${email}</strong>.`
+                        : `<strong>Email chưa được cấp quyền!</strong> Chỉ 5 email trong danh sách được phát mã mới có thể truy cập.`
+                );
+                return;
+            }
+
             const db = getFocusAccountsDB();
+            let account = db[email];
 
-            let account = db[username];
-
-            // Trường hợp 1: Tài khoản đã tồn tại
             if (account) {
-                // Kiểm tra mật khẩu
-                if (account.password !== password) {
-                    btn.disabled = false;
-                    btn.innerHTML = `<i data-lucide="shield-check" class="w-4 h-4"></i><span>Xác Thực Thiết Bị & Vào Ôn Tập</span>`;
-                    lucide.createIcons();
-                    showLoginBanner("error", "<strong>Sai mật khẩu!</strong> Vui lòng kiểm tra lại mật khẩu của tài khoản này.");
-                    return;
-                }
-
                 // Kiểm tra tài khoản đã bị khóa trước đó chưa
                 if (account.isLocked) {
                     await syncLoginToGoogleSheet({
                         timestamp: nowStr,
-                        username,
-                        fullName: account.fullName,
-                        studentClass: account.studentClass,
+                        email,
+                        accessCode,
                         deviceId,
                         userAgent: navigator.userAgent.slice(0, 80),
                         deviceCount: account.devices.length,
-                        status: "BỊ TỪ CHỐI (TÀI KHOẢN ĐÃ KHÓA DO QUÁ 3 THIẾT BỊ)"
+                        status: "BỊ TỪ CHỐI (MÃ ĐÃ BỊ KHÓA DO QUÁ 3 THIẾT BỊ)"
                     });
 
                     btn.disabled = false;
-                    btn.innerHTML = `<i data-lucide="shield-check" class="w-4 h-4"></i><span>Xác Thực Thiết Bị & Vào Ôn Tập</span>`;
+                    btn.innerHTML = `<i data-lucide="shield-check" class="w-4 h-4"></i><span>Xác Thực Mã & Vào Ôn Tập</span>`;
                     lucide.createIcons();
                     showLoginBanner(
                         "error",
-                        `<strong>TÀI KHOẢN BỊ KHÓA VĨNH VIỄN!</strong><br>Tài khoản <strong>${username}</strong> đã vượt quá giới hạn tối đa <strong>3 thiết bị</strong>. Mọi truy cập mới đều bị chặn và đã ghi nhận lên Google Sheet.`
+                        `<strong>MÃ ĐĂNG NHẬP BỊ KHÓA VĨNH VIỄN!</strong><br>Email <strong>${email}</strong> (Mã: <span class="font-mono">${accessCode}</span>) đã vượt quá giới hạn tối đa <strong>3 thiết bị</strong>. Mọi truy cập mới đều bị chặn và đã ghi nhận lên Google Sheet.`
                     );
                     return;
                 }
@@ -4962,8 +4964,6 @@
                 const existingDevice = account.devices.find(d => d.deviceId === deviceId);
                 if (existingDevice) {
                     existingDevice.lastLogin = nowStr;
-                    account.fullName = fullName || account.fullName;
-                    account.studentClass = studentClass || account.studentClass;
                 } else {
                     // Thiết bị mới! Kiểm tra xem đã đủ 3 thiết bị chưa
                     if (account.devices.length >= 3) {
@@ -4976,18 +4976,17 @@
                             firstLogin: nowStr,
                             lastLogin: nowStr,
                             platform: /Android|iPhone|iPad/i.test(navigator.userAgent) ? "Mobile" : "Desktop",
-                            note: "Thiết bị thứ 4 gây khóa tài khoản"
+                            note: "Thiết bị thứ 4 gây khóa mã đăng nhập"
                         });
-                        db[username] = account;
+                        db[email] = account;
                         saveFocusAccountsDB(db);
                         localStorage.removeItem(FOCUS_AUTH_SESSION_KEY);
                         updateDashboardFocusCta();
 
                         await syncLoginToGoogleSheet({
                             timestamp: nowStr,
-                            username,
-                            fullName: account.fullName,
-                            studentClass: account.studentClass,
+                            email,
+                            accessCode,
                             deviceId,
                             userAgent: navigator.userAgent.slice(0, 80),
                             deviceCount: account.devices.length,
@@ -4995,16 +4994,15 @@
                         });
 
                         btn.disabled = false;
-                        btn.innerHTML = `<i data-lucide="shield-check" class="w-4 h-4"></i><span>Xác Thực Thiết Bị & Vào Ôn Tập</span>`;
+                        btn.innerHTML = `<i data-lucide="shield-check" class="w-4 h-4"></i><span>Xác Thực Mã & Vào Ôn Tập</span>`;
                         lucide.createIcons();
                         playWarningBeep();
                         showLoginBanner(
                             "error",
-                            `<strong>CẢNH BÁO BẢO MẬT — TÀI KHOẢN ĐÃ BỊ KHÓA!</strong><br>Tài khoản <strong>${username}</strong> đã đăng nhập trên <strong>4 thiết bị</strong> (vượt giới hạn tối đa 3 thiết bị). Hệ thống đã khóa tài khoản này và đồng bộ báo cáo vi phạm lên Google Sheet.`
+                            `<strong>CẢNH BÁO BẢO MẬT — MÃ ĐĂNG NHẬP ĐÃ BỊ KHÓA!</strong><br>Tài khoản <strong>${email}</strong> (Mã: <span class="font-mono">${accessCode}</span>) đã đăng nhập trên <strong>4 thiết bị</strong> (vượt giới hạn tối đa 3 thiết bị). Hệ thống đã khóa mã này và đồng bộ báo cáo lên Google Sheet.`
                         );
                         return;
                     } else {
-                        // Cho phép thêm thiết bị thứ 2 hoặc thứ 3
                         account.devices.push({
                             deviceId,
                             firstLogin: nowStr,
@@ -5015,12 +5013,10 @@
                     }
                 }
             } else {
-                // Trường hợp 2: Tạo mới tài khoản lần đầu & gắn thiết bị số 1
+                // Đăng nhập lần đầu tiên của email này -> gắn thiết bị số 1
                 account = {
-                    username,
-                    fullName,
-                    studentClass,
-                    password,
+                    email,
+                    accessCode,
                     isLocked: false,
                     createdAt: nowStr,
                     devices: [
@@ -5035,23 +5031,21 @@
                 };
             }
 
-            db[username] = account;
+            db[email] = account;
             saveFocusAccountsDB(db);
 
             // Lưu phiên đăng nhập hiện tại
             localStorage.setItem(FOCUS_AUTH_SESSION_KEY, JSON.stringify({
-                username: account.username,
-                fullName: account.fullName,
-                studentClass: account.studentClass,
+                email: account.email,
+                accessCode: account.accessCode,
                 deviceId
             }));
 
             // Đồng bộ thông tin đăng nhập lên Google Sheet
             const syncRes = await syncLoginToGoogleSheet({
                 timestamp: nowStr,
-                username: account.username,
-                fullName: account.fullName,
-                studentClass: account.studentClass,
+                email: account.email,
+                accessCode: account.accessCode,
                 deviceId,
                 userAgent: navigator.userAgent.slice(0, 80),
                 deviceCount: account.devices.length,
@@ -5059,7 +5053,7 @@
             });
 
             btn.disabled = false;
-            btn.innerHTML = `<i data-lucide="shield-check" class="w-4 h-4"></i><span>Xác Thực Thiết Bị & Vào Ôn Tập</span>`;
+            btn.innerHTML = `<i data-lucide="shield-check" class="w-4 h-4"></i><span>Xác Thực Mã & Vào Ôn Tập</span>`;
             updateDashboardFocusCta();
             enterFocusHub(account, syncRes.reason);
         }
@@ -5067,7 +5061,7 @@
         function enterFocusHub(account, syncNote = "") {
             const currentDeviceId = getOrCreateDeviceId();
             document.getElementById("focus-user-greeting").innerHTML =
-                `Học sinh: <strong class="text-white">${account.fullName}</strong> (Lớp <strong class="text-purple-300">${account.studentClass}</strong> • TK: <span class="font-mono text-xs">${account.username}</span>)` +
+                `Email: <strong class="text-white">${account.email}</strong> • Mã cấp riêng: <span class="font-mono font-bold text-amber-300">${account.accessCode}</span>` +
                 (syncNote ? ` • <span class="text-emerald-300 text-xs">${syncNote}</span>` : "");
 
             document.getElementById("focus-device-count-badge").textContent = `${account.devices.length} / 3`;
@@ -5112,12 +5106,12 @@
             const session = getActiveFocusSession();
             if (!session) return;
             const db = getFocusAccountsDB();
-            const account = db[session.username];
+            const account = db[session.email];
             if (!account) return;
 
             const currentDeviceId = getOrCreateDeviceId();
             document.getElementById("modal-device-account-info").textContent =
-                `Tài khoản: ${account.username} (${account.fullName} - ${account.studentClass}) • Đã dùng ${account.devices.length}/3 thiết bị`;
+                `Email: ${account.email} • Mã: ${account.accessCode} • Đã dùng ${account.devices.length}/3 thiết bị`;
 
             const devListEl = document.getElementById("registered-devices-list");
             devListEl.innerHTML = account.devices.map((d, index) => {
@@ -5138,7 +5132,7 @@
             }).join("");
 
             const logs = JSON.parse(localStorage.getItem(FOCUS_SYNC_LOGS_KEY) || "[]")
-                .filter(l => l.username === account.username);
+                .filter(l => l.email === account.email);
             const logsEl = document.getElementById("sheet-sync-logs-list");
             logsEl.innerHTML = logs.length === 0
                 ? `<div class="text-slate-400 text-xs">Chưa có bản ghi đồng bộ nào.</div>`
