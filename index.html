@@ -103,6 +103,7 @@
             -ms-user-select: none;
             user-select: none;
         }
+            input[type=text]{-webkit-user-select:text;user-select:text}
     </style>
 </head>
 <body class="antialiased selection:bg-purple-500/30 selection:text-purple-200">
@@ -886,14 +887,14 @@
                     </p>
                     <div class="bg-slate-900/60 p-3 rounded-xl border border-white/5 text-xs space-y-1.5 mb-5">
                         <div class="flex justify-between"><span class="text-slate-400">Phạm vi:</span><span class="text-white font-semibold">HKI Sách mới 10</span></div>
-                        <div class="flex justify-between"><span class="text-slate-400">Quy mô:</span><span class="text-indigo-300 font-semibold">40 câu • 90 phút</span></div>
+                        <div class="flex justify-between"><span class="text-slate-400">Quy mô:</span><span class="text-indigo-300 font-semibold">50 câu • 90 phút (Đúng/Sai + TLN)</span></div>
                     </div>
                 </div>
                 <div class="space-y-2">
-                    <button onclick="prepareExam('math', false)" class="w-full py-2.5 px-4 rounded-xl font-semibold text-xs sm:text-sm text-white bg-gradient-to-r from-indigo-600 to-blue-600 hover:brightness-110 flex items-center justify-center gap-2 transition">
+                    <button onclick="prepareExam('math_focus', false)" class="w-full py-2.5 px-4 rounded-xl font-semibold text-xs sm:text-sm text-white bg-gradient-to-r from-indigo-600 to-blue-600 hover:brightness-110 flex items-center justify-center gap-2 transition">
                         <i data-lucide="play" class="w-4 h-4"></i> Vào phòng thi Toán 10
                     </button>
-                    <button onclick="prepareExam('math', true)" class="w-full py-2 px-3 rounded-xl text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center gap-1.5 transition">
+                    <button onclick="prepareExam('math_focus', true)" class="w-full py-2 px-3 rounded-xl text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center gap-1.5 transition">
                         <i data-lucide="shuffle" class="w-3.5 h-3.5"></i> Thi đề trộn ngẫu nhiên
                     </button>
                 </div>
@@ -917,14 +918,14 @@
                     </p>
                     <div class="bg-slate-900/60 p-3 rounded-xl border border-white/5 text-xs space-y-1.5 mb-5">
                         <div class="flex justify-between"><span class="text-slate-400">Phạm vi:</span><span class="text-white font-semibold">Đọc hiểu & Tiếng Việt</span></div>
-                        <div class="flex justify-between"><span class="text-slate-400">Quy mô:</span><span class="text-rose-300 font-semibold">30 câu • 45 phút</span></div>
+                        <div class="flex justify-between"><span class="text-slate-400">Quy mô:</span><span class="text-rose-300 font-semibold">30 câu • 45 phút (Đúng/Sai + TLN)</span></div>
                     </div>
                 </div>
                 <div class="space-y-2">
-                    <button onclick="prepareExam('literature', false)" class="w-full py-2.5 px-4 rounded-xl font-semibold text-xs sm:text-sm text-white bg-gradient-to-r from-rose-600 to-pink-600 hover:brightness-110 flex items-center justify-center gap-2 transition">
+                    <button onclick="prepareExam('literature_focus', false)" class="w-full py-2.5 px-4 rounded-xl font-semibold text-xs sm:text-sm text-white bg-gradient-to-r from-rose-600 to-pink-600 hover:brightness-110 flex items-center justify-center gap-2 transition">
                         <i data-lucide="play" class="w-4 h-4"></i> Vào phòng thi Ngữ Văn 10
                     </button>
-                    <button onclick="prepareExam('literature', true)" class="w-full py-2 px-3 rounded-xl text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center gap-1.5 transition">
+                    <button onclick="prepareExam('literature_focus', true)" class="w-full py-2 px-3 rounded-xl text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center gap-1.5 transition">
                         <i data-lucide="shuffle" class="w-3.5 h-3.5"></i> Thi đề trộn ngẫu nhiên
                     </button>
                 </div>
@@ -948,14 +949,14 @@
                     </p>
                     <div class="bg-slate-900/60 p-3 rounded-xl border border-white/5 text-xs space-y-1.5 mb-5">
                         <div class="flex justify-between"><span class="text-slate-400">Phạm vi:</span><span class="text-white font-semibold">Global Success 10</span></div>
-                        <div class="flex justify-between"><span class="text-slate-400">Quy mô:</span><span class="text-purple-300 font-semibold">40 câu • 60 phút</span></div>
+                        <div class="flex justify-between"><span class="text-slate-400">Quy mô:</span><span class="text-purple-300 font-semibold">46 câu • 60 phút (Trả lời ngắn)</span></div>
                     </div>
                 </div>
                 <div class="space-y-2">
-                    <button onclick="prepareExam('english', false)" class="w-full py-2.5 px-4 rounded-xl font-semibold text-xs sm:text-sm text-white neon-btn flex items-center justify-center gap-2">
+                    <button onclick="prepareExam('english_focus', false)" class="w-full py-2.5 px-4 rounded-xl font-semibold text-xs sm:text-sm text-white neon-btn flex items-center justify-center gap-2">
                         <i data-lucide="play" class="w-4 h-4"></i> Vào phòng thi Tiếng Anh 10
                     </button>
-                    <button onclick="prepareExam('english', true)" class="w-full py-2 px-3 rounded-xl text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center gap-1.5 transition">
+                    <button onclick="prepareExam('english_focus', true)" class="w-full py-2 px-3 rounded-xl text-xs text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center gap-1.5 transition">
                         <i data-lucide="shuffle" class="w-3.5 h-3.5"></i> Thi đề trộn ngẫu nhiên
                     </button>
                 </div>
@@ -979,7 +980,7 @@
                     </p>
                     <div class="bg-slate-900/60 p-3 rounded-xl border border-white/5 text-xs space-y-1.5 mb-5">
                         <div class="flex justify-between"><span class="text-slate-400">Trọng tâm:</span><span class="text-emerald-300 font-semibold">Bài 6, 7, 8 SGK Mới</span></div>
-                        <div class="flex justify-between"><span class="text-slate-400">Quy mô:</span><span class="text-white font-semibold">30 câu • 45 phút</span></div>
+                        <div class="flex justify-between"><span class="text-slate-400">Quy mô:</span><span class="text-white font-semibold">40 câu • 45 phút (Đúng/Sai + TLN)</span></div>
                     </div>
                 </div>
                 <div class="space-y-2">
@@ -1010,7 +1011,7 @@
                     </p>
                     <div class="bg-slate-900/60 p-3 rounded-xl border border-white/5 text-xs space-y-1.5 mb-5">
                         <div class="flex justify-between"><span class="text-slate-400">Trọng tâm:</span><span class="text-cyan-300 font-semibold">Bài 11, 12, 14, 15</span></div>
-                        <div class="flex justify-between"><span class="text-slate-400">Quy mô:</span><span class="text-white font-semibold">30 câu • 45 phút</span></div>
+                        <div class="flex justify-between"><span class="text-slate-400">Quy mô:</span><span class="text-white font-semibold">40 câu • 45 phút (Đúng/Sai + TLN)</span></div>
                     </div>
                 </div>
                 <div class="space-y-2">
@@ -4668,6 +4669,153 @@
         EXAM_DATA.math.questions[30].options[3] = "C(−2; −3).";
         EXAM_DATA.math.questions[30].explanation = "Vì M, N, P lần lượt là trung điểm của BC, CA, AB nên tứ giác MCNP là hình bình hành ⇒ vectơ CN = vectơ PM. Ta có vectơ PM = (1 − 0; 2 − 6) = (1; −4) ⇒ x_C = x_N − 1 = −3 − 1 = −4; y_C = y_N − (−4) = 1 + 4 = 5 ⇒ C(−4; 5).";
 
+
+        // =========================================================================
+        // 1b. BỔ SUNG DẠNG CÂU ĐÚNG/SAI & TRẢ LỜI NGẮN CHO CÁC PHÒNG TRỌNG TÂM
+        //     TF(id, chuyên đề, đề dẫn, [[ý, đúng?, giải thích], ...x4])
+        //     SH(id, chuyên đề, câu hỏi, đáp án (chuỗi hoặc mảng), giải thích)
+        // =========================================================================
+        const TF = (id, topic, q, st) => ({ id, type: "tf", topic, q, statements: st.map(([text, correct, why]) => ({ text, correct, why })), explanation: "" });
+        const SH = (id, topic, q, answer, explanation, hint) => ({ id, type: "short", topic, q, answer, explanation, hint });
+
+        EXAM_DATA.math_focus = { ...EXAM_DATA.math, title: "Toán 10 - Tổng Ôn Trọng Tâm (Trắc nghiệm • Đúng/Sai • Trả lời ngắn)", questions: [...EXAM_DATA.math.questions,
+            TF("MF1", "Hệ thức lượng trong tam giác", "Cho tam giác ABC có AB = 3, AC = 4 và góc A = 60°. Xét tính đúng/sai của các khẳng định sau:", [
+                ["BC² = 13.", true, "Định lí côsin: BC² = 9 + 16 − 2·3·4·cos60° = 13."],
+                ["Diện tích tam giác ABC bằng 3√3.", true, "S = ½·3·4·sin60° = 3√3."],
+                ["Góc B là góc tù.", false, "cos B = (AB² + BC² − AC²)/(2·AB·BC) = 6/(6√13) > 0 nên B nhọn."],
+                ["Bán kính đường tròn ngoại tiếp tam giác bằng √39/3.", true, "R = BC/(2 sin A) = √13/√3 = √39/3."]]),
+            SH("MF2", "Tập hợp", "Cho A = (−3; 5] và B = [1; 8). Tính số phần tử là số nguyên của A ∩ B.", "5", "A ∩ B = [1; 5] nên có các số nguyên 1, 2, 3, 4, 5 ⇒ 5 phần tử."),
+            SH("MF3", "Vectơ", "Cho tam giác ABC vuông tại A có AB = 6, AC = 8. Tính độ dài vectơ AB + AC (vectơ).", "10", "Gọi M là trung điểm BC: AB + AC = 2·AM = BC = 10 (vì AM = BC/2).")] };
+
+        EXAM_DATA.english_focus = { ...EXAM_DATA.english, title: "Tiếng Anh 10 - Trọng Tâm HKI (Trắc nghiệm • Đúng/Sai • Trả lời ngắn)", questions: [...EXAM_DATA.english.questions,
+            TF("EF1", "Câu điều kiện", "Cho câu: \"If I had studied harder, I would have passed the exam.\" Xét các nhận định:", [
+                ["Đây là câu điều kiện loại 3.", true, "Mệnh đề if dùng quá khứ hoàn thành, mệnh đề chính dùng would have + V3."],
+                ["Câu diễn tả điều kiện không có thật trong quá khứ.", true, "Thực tế người nói đã không học chăm chỉ và đã không đỗ."],
+                ["Có thể đổi \"would have passed\" thành \"would pass\" mà nghĩa không đổi.", false, "Đổi như vậy thành giả định ở hiện tại, nghĩa khác đi."],
+                ["\"had studied\" là thì quá khứ hoàn thành.", true, "had + V3 là cấu trúc quá khứ hoàn thành."]]),
+            SH("EF2", "Thì hiện tại hoàn thành", "Điền dạng đúng của động từ: She ______ (live) in Ho Chi Minh City since 2015.", ["has lived", "has been living"], "Có \"since 2015\" ⇒ hiện tại hoàn thành: has lived.", "Nhập cụm động từ bằng tiếng Anh."),
+            SH("EF3", "Câu bị động", "Điền dạng đúng: This bridge ______ (build) in 1990.", "was built", "Câu bị động thì quá khứ đơn: was/were + V3 ⇒ was built.", "Nhập cụm động từ bằng tiếng Anh.")] };
+
+        EXAM_DATA.literature_focus = { ...EXAM_DATA.literature, title: "Ngữ Văn 10 - Trọng Tâm (Trắc nghiệm • Đúng/Sai • Trả lời ngắn)", questions: [...EXAM_DATA.literature.questions,
+            TF("LF1", "Sử thi", "Nhận định về thể loại sử thi:", [
+                ["Sử thi là tác phẩm tự sự dài, kể về những sự kiện lớn có ý nghĩa với cả cộng đồng.", true, "Đây là đặc điểm nội dung cơ bản của sử thi."],
+                ["Nhân vật sử thi thường là người anh hùng đại diện cho sức mạnh và phẩm chất của cộng đồng.", true, "Nhân vật mang tầm vóc phi thường, gắn với vận mệnh cộng đồng."],
+                ["Sử thi chỉ có trong văn học Hy Lạp.", false, "Sử thi có ở nhiều dân tộc (Ấn Độ, Hy Lạp, Tây Nguyên Việt Nam…)."],
+                ["Sử thi dân gian chỉ lưu truyền bằng văn bản, không được diễn xướng.", false, "Sử thi dân gian được lưu truyền truyền miệng và diễn xướng."]]),
+            SH("LF2", "Thơ Đường luật", "Một bài thơ thất ngôn bát cú Đường luật có tất cả bao nhiêu chữ (tiếng)?", "56", "8 câu × 7 chữ = 56 chữ."),
+            SH("LF3", "Thơ lục bát", "Một cặp câu lục bát (một câu sáu, một câu tám) gồm tất cả bao nhiêu tiếng?", "14", "6 + 8 = 14 tiếng.")] };
+
+        EXAM_DATA.economics_focus.questions.push(
+            TF("GF1", "Bài 7: Thuế", "Xét các nhận định về thuế:", [
+                ["Thuế trực thu là thuế mà người nộp thuế đồng thời là người chịu thuế.", true, "Đúng định nghĩa thuế trực thu."],
+                ["Thuế giá trị gia tăng (GTGT) thuộc loại thuế gián thu.", true, "Người tiêu dùng chịu thuế, doanh nghiệp nộp hộ."],
+                ["Thuế thu nhập cá nhân là thuế gián thu.", false, "Thuế thu nhập cá nhân là thuế trực thu."],
+                ["Thuế chỉ có vai trò tạo nguồn thu cho ngân sách, không có vai trò điều tiết kinh tế.", false, "Thuế còn điều tiết kinh tế, góp phần ổn định thị trường và công bằng xã hội."]]),
+            SH("GF2", "Bài 7: Thuế", "Một mặt hàng có giá chưa thuế là 200 nghìn đồng, thuế suất GTGT 10%. Giá bán đã gồm thuế là bao nhiêu nghìn đồng?", ["220", "220000"], "200 + 200 × 10% = 220 nghìn đồng.", "Nhập số (đơn vị: nghìn đồng)."),
+            SH("GF3", "Bài 7: Thuế", "Theo tính chất, thuế gồm thuế trực thu và thuế gì? (nhập 2 từ)", ["gián thu", "thuế gián thu"], "Thuế được chia thành thuế trực thu và thuế gián thu."));
+
+        EXAM_DATA.geography_focus.questions.push(
+            TF("DF1", "Bài 14: Đất trên Trái Đất", "Về các nhân tố hình thành đất:", [
+                ["Đá mẹ quyết định thành phần khoáng và thành phần cơ giới của đất.", true, "Đá mẹ là nguồn cung cấp vật chất vô cơ cho đất."],
+                ["Sinh vật là nhân tố quyết định nguồn gốc chất hữu cơ trong đất.", true, "Xác sinh vật phân giải tạo mùn cho đất."],
+                ["Khí hậu không ảnh hưởng đến quá trình hình thành đất.", false, "Khí hậu tác động qua nhiệt, ẩm đến phong hoá đá và phân giải chất hữu cơ."],
+                ["Đất là lớp vật chất mỏng, tơi xốp ở bề mặt lục địa, có độ phì.", true, "Đúng khái niệm đất."]]),
+            SH("DF2", "Bài 12: Nước biển và đại dương", "Độ muối trung bình của nước đại dương thế giới khoảng bao nhiêu ‰?", ["35", "35‰"], "Độ muối trung bình của đại dương thế giới khoảng 35‰.", "Nhập số (đơn vị ‰)."),
+            SH("DF3", "Bài 11: Thủy quyển", "Nước ngọt chiếm khoảng bao nhiêu % tổng lượng nước trên Trái Đất? (làm tròn đến một chữ số thập phân)", ["2.5", "2,5"], "Nước ngọt chiếm khoảng 2,5% tổng lượng nước trên Trái Đất.", "Nhập số, ví dụ 2,5."));
+
+        // ---- Mở rộng cho đủ cấu trúc: 4 câu Đúng/Sai + 6 câu Trả lời ngắn / phòng (Anh: chỉ Trả lời ngắn)
+        EXAM_DATA.math_focus.questions.push(
+            TF("MF4", "Mệnh đề", "Xét các mệnh đề sau:", [
+                ["Mệnh đề \"∀x ∈ ℝ, x² ≥ 0\" là mệnh đề đúng.", true, "Bình phương của mọi số thực đều không âm."],
+                ["Phủ định của mệnh đề trên là \"∃x ∈ ℝ, x² < 0\".", true, "Phủ định của ∀ là ∃ và đổi ≥ thành <."],
+                ["Mệnh đề đảo của \"Nếu a chia hết cho 6 thì a chia hết cho 3\" là mệnh đề đúng.", false, "Phản ví dụ: a = 3 chia hết cho 3 nhưng không chia hết cho 6."],
+                ["Mệnh đề \"x² = 4 ⇒ x = 2\" là mệnh đề đúng.", false, "x = −2 thỏa x² = 4 nhưng x ≠ 2."]]),
+            TF("MF5", "Bất phương trình bậc nhất hai ẩn", "Cho bất phương trình x + 2y ≤ 4. Xét các khẳng định:", [
+                ["Cặp (0; 0) là nghiệm.", true, "0 ≤ 4 đúng."],
+                ["Cặp (2; 2) là nghiệm.", false, "2 + 4 = 6 > 4."],
+                ["Cặp (4; 0) là nghiệm.", true, "4 ≤ 4 đúng."],
+                ["Miền nghiệm không chứa các điểm trên đường thẳng x + 2y = 4.", false, "Dấu ≤ nên miền nghiệm bao gồm cả đường thẳng bờ."]]),
+            TF("MF6", "Tích vô hướng", "Cho tam giác ABC đều cạnh a. Xét các khẳng định (vectơ):", [
+                ["AB · AC = a²/2.", true, "Góc giữa AB và AC là 60° nên a·a·cos60° = a²/2."],
+                ["AB · BC = a²/2.", false, "Góc giữa AB và BC là 120° nên AB · BC = −a²/2."],
+                ["|AB + AC| = a√3.", true, "AB + AC = 2AM với AM = a√3/2."],
+                ["(AB + AC) · BC = 0.", true, "AB + AC = 2AM mà AM ⊥ BC trong tam giác đều."]]),
+            SH("MF7", "Thống kê", "Tìm số trung bình của mẫu số liệu: 2; 4; 4; 6; 9.", "5", "(2 + 4 + 4 + 6 + 9)/5 = 25/5 = 5."),
+            SH("MF8", "Thống kê", "Tìm khoảng biến thiên của mẫu số liệu: 3; 8; 5; 12; 10.", "9", "R = 12 − 3 = 9."),
+            SH("MF9", "Định lí sin", "Tam giác ABC có BC = 6 và góc A = 30°. Tính bán kính đường tròn ngoại tiếp R.", "6", "R = BC/(2 sin A) = 6/(2·0,5) = 6."),
+            SH("MF10", "Định lí côsin", "Tam giác ABC có a = 7, b = 5, c = 8. Tính số đo góc A (độ).", "60", "cos A = (b² + c² − a²)/(2bc) = 40/80 = 1/2 ⇒ A = 60°."));
+
+        EXAM_DATA.literature_focus.questions.push(
+            TF("LF4", "Nghị luận xã hội", "Về bài văn nghị luận xã hội bàn về một vấn đề:", [
+                ["Bài viết cần có luận điểm rõ ràng, được làm sáng tỏ bằng lí lẽ và bằng chứng.", true, "Luận điểm – lí lẽ – bằng chứng là bộ khung của văn nghị luận."],
+                ["Bằng chứng nên tiêu biểu, xác thực và phù hợp với luận điểm.", true, "Bằng chứng thiếu chính xác làm yếu sức thuyết phục."],
+                ["Có thể chỉ nêu ý kiến cá nhân mà không cần lí lẽ.", false, "Thiếu lí lẽ thì ý kiến không có sức thuyết phục."],
+                ["Kết bài chỉ cần chép lại đề bài, không cần khẳng định hay mở rộng.", false, "Kết bài cần tóm lược, khẳng định vấn đề và có thể liên hệ, mở rộng."]]),
+            TF("LF5", "Nghị luận văn học", "Khi viết bài nghị luận phân tích một tác phẩm thơ:", [
+                ["Cần phân tích cả nội dung và những đặc sắc nghệ thuật.", true, "Hai mặt này gắn bó, không tách rời."],
+                ["Cần chú ý đặc trưng thể loại và hoàn cảnh sáng tác.", true, "Đây là căn cứ để hiểu đúng tác phẩm."],
+                ["Chỉ cần kể lại, diễn xuôi nội dung các câu thơ là đủ.", false, "Nghị luận phải phân tích, đánh giá chứ không chỉ diễn xuôi."],
+                ["Dẫn chứng thơ nên được trích chính xác và gắn với nhận xét.", true, "Dẫn chứng có phân tích mới làm rõ luận điểm."]]),
+            TF("LF6", "Thao tác lập luận", "Về các thao tác lập luận trong văn nghị luận:", [
+                ["Giải thích là làm rõ nghĩa của khái niệm, vấn đề.", true, "Đúng định nghĩa thao tác giải thích."],
+                ["Chứng minh là dùng dẫn chứng để làm sáng tỏ luận điểm.", true, "Dẫn chứng là cơ sở của chứng minh."],
+                ["Bình luận là chỉ nhắc lại sự việc mà không đánh giá.", false, "Bình luận là bàn bạc, đánh giá, nêu quan điểm."],
+                ["Phân tích là chia nhỏ đối tượng để xem xét từng mặt, từng yếu tố.", true, "Đúng định nghĩa thao tác phân tích."]]),
+            SH("LF7", "Văn nghị luận", "Ý kiến, quan điểm chính mà người viết đưa ra để bàn luận trong bài nghị luận gọi là gì?", "luận điểm", "Luận điểm là ý kiến thể hiện quan điểm của người viết."),
+            SH("LF8", "Văn nghị luận", "Điền từ: Một bài văn nghị luận gồm luận điểm, lí lẽ và ______ .", ["bằng chứng", "dẫn chứng"], "Bằng chứng (dẫn chứng) làm sáng tỏ luận điểm."),
+            SH("LF9", "Thao tác lập luận", "Thao tác dùng dẫn chứng cụ thể để làm sáng tỏ luận điểm gọi là thao tác gì?", "chứng minh", "Đó là thao tác chứng minh."),
+            SH("LF10", "Bố cục", "Phần nêu vấn đề cần nghị luận của bài văn gọi là phần nào (mở bài, thân bài hay kết bài)?", "mở bài", "Mở bài giới thiệu vấn đề nghị luận."));
+
+        EXAM_DATA.english_focus.questions = EXAM_DATA.english_focus.questions.filter(q => q.id !== "EF1");
+        EXAM_DATA.english_focus.title = "Tiếng Anh 10 - Trọng Tâm HKI (Trắc nghiệm • Trả lời ngắn)";
+        EXAM_DATA.english_focus.questions.push(
+            SH("EF4", "To V / V-ing", "Điền dạng đúng: I enjoy ______ (read) science fiction novels.", "reading", "enjoy + V-ing."),
+            SH("EF5", "To V / V-ing", "Điền dạng đúng: She decided ______ (study) abroad.", "to study", "decide + to V."),
+            SH("EF6", "Phrasal verbs", "Điền giới từ/trạng từ: Please look ______ the word in the dictionary.", "up", "look up = tra cứu."),
+            SH("EF7", "Phối hợp thì", "Điền dạng đúng: While I ______ (watch) TV, the phone rang.", "was watching", "Hành động đang diễn ra bị cắt ngang: quá khứ tiếp diễn."));
+
+        EXAM_DATA.economics_focus.questions.push(
+            TF("GF4", "Bài 6: Ngân sách nhà nước", "Về ngân sách nhà nước (NSNN):", [
+                ["NSNN là toàn bộ các khoản thu, chi của Nhà nước đã được cơ quan có thẩm quyền quyết định và thực hiện trong một năm.", true, "Đúng khái niệm NSNN."],
+                ["NSNN gồm ngân sách trung ương và ngân sách địa phương.", true, "Đúng cấu trúc NSNN."],
+                ["Nguồn thu của NSNN chỉ gồm thu từ thuế.", false, "Còn phí, lệ phí và các khoản thu khác theo luật."],
+                ["Chi đầu tư phát triển là một khoản chi của NSNN.", true, "Ví dụ chi xây dựng cầu, đường, trường học."]]),
+            TF("GF5", "Bài 7: Thuế", "Về nghĩa vụ và vai trò của thuế:", [
+                ["Nộp thuế đầy đủ là nghĩa vụ của công dân.", true, "Đây là nghĩa vụ theo quy định của pháp luật."],
+                ["Trốn thuế là hành vi vi phạm pháp luật.", true, "Hành vi này bị xử phạt theo quy định."],
+                ["Mọi khoản thuế đều do người nộp thuế trực tiếp chịu.", false, "Thuế gián thu do người tiêu dùng chịu, doanh nghiệp nộp hộ."],
+                ["Thuế góp phần điều tiết thu nhập và thực hiện công bằng xã hội.", true, "Đây là vai trò điều tiết của thuế."]]),
+            TF("GF6", "Bài 8: Loại hình doanh nghiệp", "Về các loại hình sản xuất, kinh doanh:", [
+                ["Công ty TNHH một thành viên do một tổ chức hoặc một cá nhân làm chủ sở hữu.", true, "Đúng đặc điểm loại hình này."],
+                ["Vốn điều lệ của công ty cổ phần được chia thành các cổ phần.", true, "Đúng đặc điểm công ty cổ phần."],
+                ["Doanh nghiệp tư nhân có tư cách pháp nhân.", false, "Doanh nghiệp tư nhân không có tư cách pháp nhân."],
+                ["Hộ kinh doanh có thể phát hành cổ phiếu để huy động vốn.", false, "Chỉ công ty cổ phần mới phát hành cổ phiếu."]]),
+            SH("GF7", "Bài 7: Thuế", "Hàng hóa có giá chưa thuế 500 nghìn đồng, thuế suất GTGT 8%. Giá đã gồm thuế là bao nhiêu nghìn đồng?", ["540", "540000"], "500 + 500 × 8% = 540 nghìn đồng.", "Nhập số (đơn vị: nghìn đồng)."),
+            SH("GF8", "Bài 6: Ngân sách nhà nước", "NSNN gồm ngân sách trung ương và ngân sách nào?", ["địa phương", "ngân sách địa phương"], "NSNN gồm ngân sách trung ương và ngân sách địa phương."),
+            SH("GF9", "Bài 8: Loại hình doanh nghiệp", "Loại hình doanh nghiệp mà chủ sở hữu chịu trách nhiệm vô hạn bằng toàn bộ tài sản là doanh nghiệp gì?", ["tư nhân", "doanh nghiệp tư nhân"], "Chủ doanh nghiệp tư nhân chịu trách nhiệm vô hạn."),
+            SH("GF10", "Bài 6: Ngân sách nhà nước", "Khoản chi xây dựng cầu, đường, trường học từ NSNN thuộc loại chi nào? (nhập 3 từ: chi ... phát triển)", ["chi đầu tư phát triển", "đầu tư phát triển"], "Đó là chi đầu tư phát triển."));
+
+        EXAM_DATA.geography_focus.questions.push(
+            TF("DF4", "Bài 11: Thủy quyển", "Về nước trên lục địa:", [
+                ["Băng tuyết là nguồn dự trữ nước ngọt lớn nhất trên Trái Đất.", true, "Phần lớn nước ngọt tồn tại ở dạng băng tuyết."],
+                ["Chế độ nước sông phụ thuộc vào nguồn cung cấp nước và đặc điểm lưu vực.", true, "Nguồn cấp nước và lưu vực quyết định chế độ nước sông."],
+                ["Hồ chỉ chứa nước mặn.", false, "Nhiều hồ là hồ nước ngọt."],
+                ["Nước ngầm không chịu ảnh hưởng của lượng mưa.", false, "Mưa là nguồn bổ sung quan trọng cho nước ngầm."]]),
+            TF("DF5", "Bài 12: Nước biển và đại dương", "Về nước biển và đại dương:", [
+                ["Độ muối của nước biển thay đổi theo từng vùng biển.", true, "Phụ thuộc vào bốc hơi, lượng mưa, nước sông đổ ra."],
+                ["Sóng biển chủ yếu do gió gây ra.", true, "Gió là nguyên nhân chính tạo sóng."],
+                ["Thủy triều chủ yếu do gió gây ra.", false, "Thủy triều do sức hút của Mặt Trăng và Mặt Trời."],
+                ["Dòng biển nóng thường chảy từ vĩ độ thấp lên vĩ độ cao.", true, "Dòng biển nóng mang nhiệt từ vùng thấp vĩ lên cao vĩ."]]),
+            TF("DF6", "Bài 15: Sinh quyển", "Về sinh quyển:", [
+                ["Sinh quyển là quyển của Trái Đất có sinh vật sinh sống.", true, "Đúng khái niệm sinh quyển."],
+                ["Sinh quyển chỉ gồm sinh vật trên lục địa, không gồm đại dương.", false, "Sinh quyển gồm cả sinh vật ở đại dương."],
+                ["Khí hậu ảnh hưởng đến sự phân bố của sinh vật.", true, "Nhiệt độ, lượng mưa quyết định sự phân bố sinh vật."],
+                ["Sinh vật không có vai trò gì trong quá trình hình thành đất.", false, "Sinh vật cung cấp chất hữu cơ cho đất."]]),
+            SH("DF7", "Bài 11: Thủy quyển", "Hệ thống sông gồm sông chính, phụ lưu và chi lưu. Hệ thống sông gồm mấy bộ phận?", "3", "Hệ thống sông gồm sông chính, phụ lưu và chi lưu: 3 bộ phận."),
+            SH("DF8", "Bài 12: Nước biển và đại dương", "Hiện tượng mực nước biển dâng lên, hạ xuống theo chu kì gọi là gì?", "thủy triều", "Đó là thủy triều."),
+            SH("DF9", "Bài 14: Đất", "Chất khoáng chiếm khoảng bao nhiêu % thể tích đất?", ["45", "45%"], "Chất khoáng khoảng 45%, không khí 25%, nước 25%, chất hữu cơ 5%.", "Nhập số (đơn vị %)."),
+            SH("DF10", "Bài 14: Đất", "Chất hữu cơ chiếm khoảng bao nhiêu % thể tích đất?", ["5", "5%"], "Chất hữu cơ chiếm khoảng 5% thể tích đất.", "Nhập số (đơn vị %)."));
+
         // =========================================================================
         // 2. STATE MANAGEMENT (QUẢN LÝ TRẠNG THÁI ỨNG DỤNG & PROCTORING)
         // =========================================================================
@@ -5317,6 +5465,81 @@
         // =========================================================================
         // 5. CHUẨN BỊ & VẬN HÀNH PHÒNG THI
         // =========================================================================
+        const TF_PTS = [0, 0.1, 0.25, 0.5, 1];
+        function qType(q) { return q.type || "mcq"; }
+        function normShort(v) { return String(v).trim().toLowerCase().replace(/\s+/g, " ").replace(/(\d),(\d)/g, "$1.$2"); }
+        function gradeQ(q, a) {
+            if (a === undefined) return { frac: 0, status: "blank" };
+            const t = qType(q);
+            if (t === "tf") {
+                const k = q.statements.filter((s, i) => a[i] === s.correct).length;
+                return { frac: TF_PTS[k], k, status: k === q.statements.length ? "correct" : "wrong" };
+            }
+            if (t === "short") {
+                const u = normShort(a);
+                const ok = [].concat(q.answer).map(normShort).some(x => x === u || (x !== "" && u !== "" && !isNaN(x) && !isNaN(u) && Number(x) === Number(u)));
+                return { frac: ok ? 1 : 0, status: ok ? "correct" : "wrong" };
+            }
+            return a === q.answer ? { frac: 1, status: "correct" } : { frac: 0, status: "wrong" };
+        }
+        function qWeight(q) { return qType(q) === "tf" ? 4 : 1; }
+        const PART_LABEL = { mcq: "Phần I • Trắc nghiệm", tf: "Phần II • Đúng/Sai", short: "Phần III • Trả lời ngắn" };
+
+        function setTF(i, val) {
+            if (currentExamState.isSubmitted) return;
+            const idx = currentExamState.currentIndex;
+            const a = { ...(currentExamState.userAnswers[idx] || {}) };
+            a[i] = val;
+            currentExamState.userAnswers[idx] = a;
+            renderQuestion(idx);
+            updateExamProgressUI();
+        }
+        function setShort(v) {
+            if (currentExamState.isSubmitted) return;
+            const idx = currentExamState.currentIndex;
+            if (v.trim() === "") delete currentExamState.userAnswers[idx];
+            else currentExamState.userAnswers[idx] = v;
+            renderQuestionPalette();
+            updateExamProgressUI();
+        }
+        function renderSpecial(q, index, total) {
+            const box = document.getElementById("q-options");
+            const a = currentExamState.userAnswers[index];
+            if (qType(q) === "tf") {
+                const btn = (i, val, label, on, cls) => `<button onclick="setTF(${i}, ${val})" class="px-4 py-1.5 rounded-xl border text-xs font-bold transition ${on ? cls : "bg-white/5 border-white/15 text-slate-300 hover:bg-white/10"}">${label}</button>`;
+                box.innerHTML = `<p class="text-xs text-slate-400">Chọn Đúng hoặc Sai cho từng ý a, b, c, d.</p>` + q.statements.map((st, i) => {
+                    const v = a ? a[i] : undefined;
+                    return `<div class="p-4 rounded-2xl border border-white/10 bg-slate-900/60 flex flex-col sm:flex-row sm:items-center gap-3">
+                        <div class="flex gap-3 flex-1 text-sm sm:text-base text-slate-200"><span class="font-bold text-purple-300">${"abcd"[i]})</span><span>${st.text}</span></div>
+                        <div class="flex gap-2">${btn(i, true, "Đúng", v === true, "bg-emerald-600 border-emerald-400 text-white")}${btn(i, false, "Sai", v === false, "bg-rose-600 border-rose-400 text-white")}</div></div>`;
+                }).join("");
+            } else {
+                box.innerHTML = `<input id="short-input" type="text" autocomplete="off" value="${String(a || "").replace(/"/g, "&quot;")}" oninput="setShort(this.value)" placeholder="Nhập đáp án của bạn..." class="w-full p-4 rounded-2xl bg-slate-900/60 border border-white/15 text-white text-base focus:outline-none focus:border-purple-500">
+                    <p class="text-xs text-slate-400 mt-2">${q.hint || "Nhập kết quả ngắn gọn (số hoặc cụm từ). Dấu phẩy và dấu chấm thập phân đều được chấp nhận."}</p>`;
+            }
+            document.getElementById("btn-prev-q").disabled = index === 0;
+            document.getElementById("btn-next-q").disabled = index === total - 1;
+            renderQuestionPalette();
+            lucide.createIcons();
+        }
+        function reviewSpecial(q, chosen, g) {
+            const pill = (ok) => ok ? "bg-emerald-500/15 border-emerald-500/50 text-emerald-200" : "bg-rose-500/15 border-rose-500/50 text-rose-200";
+            if (qType(q) === "tf") {
+                const rows = q.statements.map((st, i) => {
+                    const pick = chosen ? chosen[i] : undefined;
+                    const ok = pick === st.correct;
+                    return `<div class="p-3 rounded-xl border text-xs sm:text-sm ${pick === undefined ? "bg-slate-900/50 border-white/10 text-slate-300" : pill(ok)}">
+                        <div><strong>${"abcd"[i]})</strong> ${st.text}</div>
+                        <div class="mt-1 text-[11px]">Đáp án: <strong>${st.correct ? "Đúng" : "Sai"}</strong> • Bạn chọn: <strong>${pick === undefined ? "Bỏ trống" : pick ? "Đúng" : "Sai"}</strong></div>
+                        <div class="mt-1 text-[11px] opacity-80">${st.why || ""}</div></div>`;
+                }).join("");
+                const pts = chosen ? `Đúng ${g.k || 0}/4 ý → được ${g.frac * 100}% điểm câu này` : "Chưa trả lời";
+                return rows + `<div class="text-xs text-slate-400">${pts}</div>`;
+            }
+            return `<div class="p-3 rounded-xl border text-xs sm:text-sm ${chosen === undefined ? "bg-slate-900/50 border-white/10 text-slate-300" : pill(g.status === "correct")}">Bạn trả lời: <strong>${chosen === undefined ? "Bỏ trống" : String(chosen).replace(/</g, "&lt;")}</strong></div>
+                <div class="p-3 rounded-xl border text-xs sm:text-sm bg-emerald-500/15 border-emerald-500/50 text-emerald-200">Đáp án đúng: <strong>${[].concat(q.answer).join(" hoặc ")}</strong></div>`;
+        }
+
         function prepareExam(subjectKey, shouldShuffle) {
             const subject = EXAM_DATA[subjectKey];
             if (!subject || !Array.isArray(subject.questions)) {
@@ -5371,14 +5594,18 @@
             // Chuẩn bị danh sách câu hỏi và luôn đảo thứ tự đáp án A/B/C/D để chống học vẹt
             let rawQuestions = subject.questions.map(q => ({
                 ...q,
-                options: [...q.options]
+                options: q.options ? [...q.options] : undefined
             }));
 
-            if (shouldShuffle) {
-                rawQuestions = shuffleArray(rawQuestions);
-            }
+            // Giữ thứ tự Phần I → II → III; nếu chọn đề trộn thì xáo thứ tự câu trong từng phần
+            rawQuestions = ["mcq", "tf", "short"].flatMap(t => {
+                const group = rawQuestions.filter(q => qType(q) === t);
+                return shouldShuffle ? shuffleArray(group) : group;
+            });
 
             const preparedQuestions = rawQuestions.map(q => {
+                if (qType(q) === "tf") return { ...q, statements: shuffleArray(q.statements) };
+                if (qType(q) === "short") return q;
                 const indexedOpts = q.options.map((text, idx) => ({
                     text,
                     isCorrect: idx === q.answer
@@ -5470,7 +5697,7 @@
             const qObj = currentExamState.questions[index];
 
             document.getElementById("q-number-badge").textContent = `Câu ${index + 1} / ${total}`;
-            document.getElementById("q-topic-badge").textContent = qObj.topic || "Chuyên đề";
+            document.getElementById("q-topic-badge").textContent = (qType(qObj) === "mcq" ? "" : PART_LABEL[qType(qObj)] + " • ") + (qObj.topic || "Chuyên đề");
             document.getElementById("q-text").innerHTML = qObj.q;
 
             // Đoạn văn đọc hiểu (nếu có)
@@ -5496,6 +5723,7 @@
                 flagText.textContent = "Đánh dấu xem lại";
             }
 
+            if (qType(qObj) !== "mcq") { renderSpecial(qObj, index, total); return; }
             // Render các lựa chọn A, B, C, D
             const letters = ["A", "B", "C", "D"];
             const selectedOpt = currentExamState.userAnswers[index];
@@ -5534,6 +5762,7 @@
         function selectOption(optionIndex) {
             if (currentExamState.isSubmitted) return;
             const idx = currentExamState.currentIndex;
+            if (qType(currentExamState.questions[idx]) !== "mcq") return;
             currentExamState.userAnswers[idx] = optionIndex;
             renderQuestion(idx);
             updateExamProgressUI();
@@ -5622,6 +5851,7 @@
                 if (!examView || examView.classList.contains("hidden") || currentExamState.isSubmitted) {
                     return;
                 }
+                if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
                 const key = e.key.toUpperCase();
                 if (key === "A") selectOption(0);
                 else if (key === "B") selectOption(1);
@@ -5678,18 +5908,17 @@
             let wrongCount = 0;
             let unansweredCount = 0;
 
+            let rawPts = 0, maxPts = 0;
             currentExamState.questions.forEach((q, idx) => {
-                const chosen = currentExamState.userAnswers[idx];
-                if (chosen === undefined) {
-                    unansweredCount++;
-                } else if (chosen === q.answer) {
-                    correctCount++;
-                } else {
-                    wrongCount++;
-                }
+                const g = gradeQ(q, currentExamState.userAnswers[idx]);
+                maxPts += qWeight(q);
+                rawPts += qWeight(q) * g.frac;
+                if (g.status === "blank") unansweredCount++;
+                else if (g.status === "correct") correctCount++;
+                else wrongCount++;
             });
 
-            const score = Number(((correctCount / total) * 10).toFixed(2));
+            const score = Number(((rawPts / maxPts) * 10).toFixed(2));
             const timeSpentSec = Math.max(1, currentExamState.totalSeconds - currentExamState.remainingSeconds);
 
             // Lưu vào lịch sử trình duyệt
@@ -5816,7 +6045,7 @@
                     isFlagged: !!currentExamState.flagged[idx]
                 }))
                 .filter(item => {
-                    if (filterType === "wrong") return item.chosen !== item.q.answer;
+                    if (filterType === "wrong") return gradeQ(item.q, item.chosen).status !== "correct";
                     if (filterType === "flagged") return item.isFlagged;
                     return true;
                 });
@@ -5832,8 +6061,9 @@
 
             container.innerHTML = filteredItems
                 .map(({ q, idx, chosen, isFlagged }) => {
-                    const isCorrect = chosen === q.answer;
-                    const isUnanswered = chosen === undefined;
+                    const g = gradeQ(q, chosen);
+                    const isCorrect = g.status === "correct";
+                    const isUnanswered = g.status === "blank";
 
                     let statusBadge = `<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Đúng</span>`;
                     if (isUnanswered) {
@@ -5842,7 +6072,7 @@
                         statusBadge = `<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-500/30">Sai</span>`;
                     }
 
-                    const optionsHTML = q.options
+                    const optionsHTML = qType(q) !== "mcq" ? reviewSpecial(q, chosen, g) : q.options
                         .map((optText, optIdx) => {
                             const isRightAns = optIdx === q.answer;
                             const isUserPick = optIdx === chosen;
@@ -5888,7 +6118,7 @@
                             <div class="text-sm sm:text-base font-medium text-white mb-4 leading-relaxed">${q.q}</div>
                             <div class="space-y-2 mb-4">${optionsHTML}</div>
                             <div class="p-3.5 rounded-xl bg-cyan-950/30 border border-cyan-500/25 text-xs sm:text-sm text-cyan-100 leading-relaxed">
-                                <strong class="text-cyan-300">Giải thích chi tiết:</strong> ${q.explanation}
+                                <strong class="text-cyan-300">Giải thích chi tiết:</strong> ${q.explanation || "Xem giải thích từng ý ở phía trên."}
                             </div>
                         </div>
                     `;
